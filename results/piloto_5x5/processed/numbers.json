@@ -1,0 +1,475 @@
+{
+ "runs": 15,
+ "env": {
+  "re": "Python 3.14.10",
+  "regex": "2026.11.30",
+  "re2": "google-re2 1.1.20251105",
+  "pcre2": "10.49 2026-09-28",
+  "node": "Node v26.13.1"
+ },
+ "totals": {
+  "a": {
+   "n_regex": 411694,
+   "n_exec": 4836076,
+   "timeouts": 0,
+   "harness_timeouts": 0,
+   "rterr": 0
+  },
+  "b": {
+   "n_regex": 251720,
+   "n_exec": 2594906,
+   "timeouts": 218,
+   "harness_timeouts": 218,
+   "rterr": 3
+  },
+  "c": {
+   "n_regex": 136958,
+   "n_exec": 1410792,
+   "timeouts": 75,
+   "harness_timeouts": 237,
+   "rterr": 0
+  }
+ },
+ "rq1": {
+  "summary": [
+   {
+    "config": "a",
+    "unique_div_median": 49.0,
+    "unique_div_q1": 44.0,
+    "unique_div_q3": 51.0,
+    "unique_div_with_compile_median": 1133.0,
+    "unique_div_with_compile_q1": 1117.0,
+    "unique_div_with_compile_q3": 1185.0,
+    "unique_coarse_median": 7.0,
+    "unique_coarse_q1": 6.0,
+    "unique_coarse_q3": 8.0,
+    "unique_coarse_with_compile_median": 21.0,
+    "unique_coarse_with_compile_q1": 19.0,
+    "unique_coarse_with_compile_q3": 22.0,
+    "coverage_median": 22.0,
+    "coverage_q1": 21.0,
+    "coverage_q3": 22.0,
+    "valid_any_rate_median": 0.3648,
+    "valid_any_rate_q1": 0.3637,
+    "valid_any_rate_q3": 0.3652,
+    "valid_all_rate_median": 0.3327,
+    "valid_all_rate_q1": 0.3319,
+    "valid_all_rate_q3": 0.3337,
+    "exec_per_s_median": 3127.7,
+    "exec_per_s_q1": 3013.2,
+    "exec_per_s_q3": 3137.1,
+    "n_regex_median": 79889.0,
+    "n_regex_q1": 76947.0,
+    "n_regex_q3": 80138.0,
+    "t_first_div_median": 4.257,
+    "t_first_div_q1": 3.471,
+    "t_first_div_q3": 4.762
+   },
+   {
+    "config": "b",
+    "unique_div_median": 1752.0,
+    "unique_div_q1": 1750.0,
+    "unique_div_q3": 1922.0,
+    "unique_div_with_compile_median": 5695.0,
+    "unique_div_with_compile_q1": 5456.0,
+    "unique_div_with_compile_q3": 5923.0,
+    "unique_coarse_median": 17.0,
+    "unique_coarse_q1": 17.0,
+    "unique_coarse_q3": 17.0,
+    "unique_coarse_with_compile_median": 23.0,
+    "unique_coarse_with_compile_q1": 23.0,
+    "unique_coarse_with_compile_q3": 23.0,
+    "coverage_median": 31.0,
+    "coverage_q1": 31.0,
+    "coverage_q3": 31.0,
+    "valid_any_rate_median": 0.9994,
+    "valid_any_rate_q1": 0.9992,
+    "valid_any_rate_q3": 0.9994,
+    "valid_all_rate_median": 0.9157,
+    "valid_all_rate_q1": 0.9156,
+    "valid_all_rate_q3": 0.916,
+    "exec_per_s_median": 1702.9,
+    "exec_per_s_q1": 1581.9,
+    "exec_per_s_q3": 1709.5,
+    "n_regex_median": 49525.0,
+    "n_regex_q1": 46071.0,
+    "n_regex_q3": 49734.0,
+    "t_first_div_median": 0.749,
+    "t_first_div_q1": 0.699,
+    "t_first_div_q3": 0.774
+   },
+   {
+    "config": "c",
+    "unique_div_median": 1019.0,
+    "unique_div_q1": 995.0,
+    "unique_div_q3": 1085.0,
+    "unique_div_with_compile_median": 3158.0,
+    "unique_div_with_compile_q1": 3098.0,
+    "unique_div_with_compile_q3": 3385.0,
+    "unique_coarse_median": 15.0,
+    "unique_coarse_q1": 15.0,
+    "unique_coarse_q3": 15.0,
+    "unique_coarse_with_compile_median": 21.0,
+    "unique_coarse_with_compile_q1": 21.0,
+    "unique_coarse_with_compile_q3": 21.0,
+    "coverage_median": 31.0,
+    "coverage_q1": 31.0,
+    "coverage_q3": 31.0,
+    "valid_any_rate_median": 0.9991,
+    "valid_any_rate_q1": 0.999,
+    "valid_any_rate_q3": 0.9993,
+    "valid_all_rate_median": 0.9141,
+    "valid_all_rate_q1": 0.9134,
+    "valid_all_rate_q3": 0.9163,
+    "exec_per_s_median": 876.7,
+    "exec_per_s_q1": 866.7,
+    "exec_per_s_q3": 971.7,
+    "n_regex_median": 25582.0,
+    "n_regex_q1": 25228.0,
+    "n_regex_q3": 28311.0,
+    "t_first_div_median": 0.924,
+    "t_first_div_q1": 0.843,
+    "t_first_div_q3": 1.019
+   }
+  ],
+  "stats": [
+   {
+    "metric": "unique_div",
+    "x": "a",
+    "y": "b",
+    "p": 0.01193,
+    "p_holm": 0.02385,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "unique_div",
+    "x": "a",
+    "y": "c",
+    "p": 0.00794,
+    "p_holm": 0.02381,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "unique_div",
+    "x": "b",
+    "y": "c",
+    "p": 0.01193,
+    "p_holm": 0.02385,
+    "A12_x_gt_y": 1.0
+   },
+   {
+    "metric": "unique_div_with_compile",
+    "x": "a",
+    "y": "b",
+    "p": 0.00794,
+    "p_holm": 0.02381,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "unique_div_with_compile",
+    "x": "a",
+    "y": "c",
+    "p": 0.00794,
+    "p_holm": 0.02381,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "unique_div_with_compile",
+    "x": "b",
+    "y": "c",
+    "p": 0.00794,
+    "p_holm": 0.02381,
+    "A12_x_gt_y": 1.0
+   },
+   {
+    "metric": "unique_coarse",
+    "x": "a",
+    "y": "b",
+    "p": 0.01091,
+    "p_holm": 0.03273,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "unique_coarse",
+    "x": "a",
+    "y": "c",
+    "p": 0.01091,
+    "p_holm": 0.03273,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "unique_coarse",
+    "x": "b",
+    "y": "c",
+    "p": 0.1558,
+    "p_holm": 0.1558,
+    "A12_x_gt_y": 0.78
+   },
+   {
+    "metric": "coverage",
+    "x": "a",
+    "y": "b",
+    "p": 0.00709,
+    "p_holm": 0.02127,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "coverage",
+    "x": "a",
+    "y": "c",
+    "p": 0.00709,
+    "p_holm": 0.02127,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "coverage",
+    "x": "b",
+    "y": "c",
+    "p": 1.0,
+    "p_holm": 1.0,
+    "A12_x_gt_y": 0.5
+   },
+   {
+    "metric": "valid_any_rate",
+    "x": "a",
+    "y": "b",
+    "p": 0.00794,
+    "p_holm": 0.02381,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "valid_any_rate",
+    "x": "a",
+    "y": "c",
+    "p": 0.00794,
+    "p_holm": 0.02381,
+    "A12_x_gt_y": 0.0
+   },
+   {
+    "metric": "valid_any_rate",
+    "x": "b",
+    "y": "c",
+    "p": 0.30952,
+    "p_holm": 0.30952,
+    "A12_x_gt_y": 0.72
+   }
+  ]
+ },
+ "validity": {
+  "grammar": {
+   "mean_len": 13.735,
+   "valid_any": 0.998,
+   "valid_rate": {
+    "re": 0.918,
+    "regex": 0.959,
+    "pcre2": 0.96,
+    "re2": 1.0,
+    "node": 1.0
+   }
+  },
+  "baseline": {
+   "mean_len": 13.473,
+   "valid_any": 0.338,
+   "valid_rate": {
+    "re": 0.314,
+    "regex": 0.326,
+    "pcre2": 0.319,
+    "re2": 0.3326,
+    "node": 0.3296
+   }
+  }
+ },
+ "rq2_pool": {
+  "unique_signatures_all_runs": 44852,
+  "unique_non_compile": 13354,
+  "coarse_classes": 40
+ },
+ "rq2_mr": {
+  "variants_total": 115798,
+  "mr_exec_total": 618385,
+  "fail_raw_total": 13,
+  "fail_only_raw_total": 0,
+  "unique_sigs_pooled": 10,
+  "unique_only_pooled": 0,
+  "fail_raw_median": 2.0,
+  "by_relation_engine": {
+   "alt_swap|node": 10
+  }
+ },
+ "mr_sanity": {
+  "alt_swap": {
+   "cases": 200,
+   "false_positives": 0
+  },
+  "star_star": {
+   "cases": 200,
+   "false_positives": 0
+  },
+  "opt_alt": {
+   "cases": 200,
+   "false_positives": 0
+  },
+  "rep_unroll": {
+   "cases": 200,
+   "false_positives": 0
+  },
+  "class_alt": {
+   "cases": 200,
+   "false_positives": 0
+  }
+ },
+ "rq2_triage": {
+  "sample_size": 30,
+  "labels": {
+   "dialeto": 29,
+   "suspeita": 1,
+   "harness": 0,
+   "indeterminado": 0
+  },
+  "all_rows_labels": {
+   "dialeto": 30,
+   "suspeita": 15,
+   "harness": 0,
+   "indeterminado": 3
+  },
+  "suspeitas": [
+   {
+    "id": "A08",
+    "origem": "amostra",
+    "motor": "regex",
+    "regex_min": "[^\\W\\w]*",
+    "string_min": "b",
+    "causa": "classe negada que cobre tudo (regex)"
+   },
+   {
+    "id": "M01",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": "\\W*[b](?i:(?<=[^ \\db-c][c]).|[^A-Z _])+  =>  \\W*[b](?i:[^A-Z _]|(?<=[^ \\db-c][c]).)+",
+    "string_min": "\nb00a",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "M02",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": "c\\d(?i:c[_a][\\S]+|c)  =>  c\\d(?i:c|c[_a][\\S]+)",
+    "string_min": "c0CA_-",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "M03",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": "(?P<g1>(?i:a +|a|a){2,}.*\\W)+  =>  (?P<g1>(?i:a|a|a +){2,}.*\\W)+",
+    "string_min": "Aa c Aa.\n",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "M04",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": "(?i:^[^AA-c]\\B|a[^a-c]{0,1})  =>  (?i:a[^a-c]{0,1}|^[^AA-c]\\B)",
+    "string_min": "aA",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "M05",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": "(?i:_|a|[^aA]\\B)+  =>  (?i:[^aA]\\B|a|_)+",
+    "string_min": "AcA",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "M06",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": "\\d+(?:(?i:a*?|[a-z]*c|ba))\\s[a-za]*  =>  \\d+(?:(?i:ba|[a-z]*c|a*?))\\s[a-za]*",
+    "string_min": "0000bA\nabb",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "M07",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": "[A]|(?i:\\Bc{1,2}?|-?[^cba])|(c)  =>  [A]|(?i:-?[^cba]|\\Bc{1,2}?)|(c)",
+    "string_min": "C",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "M08",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": ".(?i:|[\\WAb](?P<g1>c)*?).?  =>  .(?i:[\\WAb](?P<g1>c)*?|).?",
+    "string_min": "0ab",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "M09",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": "(?! *?\\S)(?i:.b[a-c.]|\\s+[^A-Zc]){3,3}  =>  (?! *?\\S)(?i:\\s+[^A-Zc]|.b[a-c.]){3,3}",
+    "string_min": " \n -\na\n\n\n \n",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "M10",
+    "origem": "metamorfico",
+    "motor": "node",
+    "regex_min": "c(?i:_|(?:[^aa-ca-c]+[c\\W]+?)(?:.b?)){1,2}  =>  c(?i:(?:[^aa-ca-c]+[c\\W]+?)(?:.b?)|_){1,2}",
+    "string_min": "c_ _A-c..0b_",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   },
+   {
+    "id": "X01",
+    "origem": "alvo",
+    "motor": "regex",
+    "regex_min": "(a+)*b\\1",
+    "string_min": "aaba",
+    "causa": "regex perde match com backref após grupo repetido"
+   },
+   {
+    "id": "X02",
+    "origem": "alvo",
+    "motor": "re",
+    "regex_min": "(?:a?a){3}+",
+    "string_min": "aaaa",
+    "causa": "re: possessivo {n}+ não equivale a (?>x{n})"
+   },
+   {
+    "id": "X03",
+    "origem": "alvo",
+    "motor": "regex",
+    "regex_min": "[^\\s\\S]",
+    "string_min": " ",
+    "causa": "classe negada que cobre tudo (regex)"
+   },
+   {
+    "id": "X04",
+    "origem": "alvo",
+    "motor": "node",
+    "regex_min": "(?i:x|[a])",
+    "string_min": "A",
+    "causa": "V8: (?i:...) não vale em parte das alternativas"
+   }
+  ]
+ },
+ "rq3": {
+  "sampled": 100,
+  "reproduced": 100,
+  "regex_len_before_median": 27.0,
+  "regex_len_after_median": 9.0,
+  "regex_reduction_median": 0.657,
+  "string_len_before_median": 4.0,
+  "string_len_after_median": 1.0,
+  "string_reduction_median": 0.4,
+  "tests_median": 69.5,
+  "tests_q1": 43.0,
+  "tests_q3": 105.75,
+  "tests_max": 193,
+  "seconds_median": 0.0405,
+  "n_compile": 72,
+  "n_match_span_groups": 28
+ }
+}

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# dados grandes da campanha: publicados como asset da release "campaign-data"
+results/raw/*_log.jsonl.gz
+results/raw/*_divs.jsonl
+# auxiliares do LaTeX
+paper/sbc-en/*.aux
+paper/sbc-en/*.log
+paper/sbc-en/*.bbl
+paper/sbc-en/*.blg
+paper/sbc-en/*.out

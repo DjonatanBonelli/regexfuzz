@@ -1,0 +1,166 @@
+{
+ "config": "a",
+ "seed": 1001,
+ "duration": 120.0,
+ "batch": 1,
+ "started_at": 1796174959.9487827,
+ "n_regex": 19741,
+ "n_exec": 231818,
+ "supported": {
+  "re": 19741,
+  "regex": 19741,
+  "pcre2": 19741,
+  "re2": 18517,
+  "node": 19213
+ },
+ "valid": {
+  "re": 6578,
+  "regex": 6958,
+  "pcre2": 6641,
+  "re2": 6719,
+  "node": 6753
+ },
+ "n_valid_any": 7196,
+ "n_valid_all": 6561,
+ "raw_div": {
+  "compile": 635,
+  "match": 12,
+  "span": 39,
+  "groups": 2
+ },
+ "t_first_div": 8.785,
+ "t_first_any": 1.207,
+ "timeouts": 0,
+ "rterr": 0,
+ "mr_applied": {
+  "alt_swap": 0,
+  "star_star": 0,
+  "opt_alt": 0,
+  "rep_unroll": 0,
+  "class_alt": 0
+ },
+ "mr_exec": 0,
+ "mr_fail_raw": 0,
+ "mr_fail_only_raw": 0,
+ "timeline": [
+  [
+   10,
+   1,
+   33,
+   1463
+  ],
+  [
+   20,
+   4,
+   74,
+   3058
+  ],
+  [
+   30,
+   4,
+   110,
+   4712
+  ],
+  [
+   40,
+   8,
+   167,
+   6466
+  ],
+  [
+   50,
+   8,
+   205,
+   8207
+  ],
+  [
+   60,
+   11,
+   234,
+   9926
+  ],
+  [
+   70,
+   13,
+   262,
+   11586
+  ],
+  [
+   80,
+   14,
+   300,
+   13243
+  ],
+  [
+   90,
+   16,
+   336,
+   14960
+  ],
+  [
+   100,
+   16,
+   357,
+   16562
+  ],
+  [
+   110,
+   17,
+   387,
+   18132
+  ],
+  [
+   120,
+   20,
+   416,
+   19741
+  ]
+ ],
+ "worker_restarts": {
+  "re": 0,
+  "regex": 0,
+  "pcre2": 0,
+  "re2": 0,
+  "node": 0
+ },
+ "harness_timeouts": 0,
+ "elapsed": 120.06,
+ "exec_per_s": 1930.9,
+ "regex_per_s": 164.43,
+ "cpu_s": {
+  "self": 40.3,
+  "workers": 63.9
+ },
+ "maxrss_kb": {
+  "self": 21024,
+  "workers_max": 78804
+ },
+ "coverage": [
+  "alternation",
+  "anchor_end",
+  "anchor_start",
+  "atomic",
+  "backref",
+  "capture_group",
+  "class",
+  "class_range",
+  "counted",
+  "dot",
+  "empty_alt",
+  "escaped_literal",
+  "lazy",
+  "literal",
+  "neg_class",
+  "optional",
+  "plus",
+  "possessive",
+  "star",
+  "word_boundary"
+ ],
+ "unique_div": 20,
+ "unique_div_with_compile": 416,
+ "unique_coarse": 6,
+ "unique_coarse_with_compile": 17,
+ "mr_unique": 0,
+ "mr_unique_only": 0
+}

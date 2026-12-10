@@ -1,0 +1,10 @@
+metric,x,y,p,p_holm,A12_x_gt_y
+causas,a,b,0.00012,0.00036,0.0
+causas,a,c,0.00012,0.00036,0.0
+causas,b,c,0.50679,0.50679,0.41
+causas_com_compilacao,a,b,0.03594,0.07188,0.23
+causas_com_compilacao,a,c,0.00099,0.00296,0.08
+causas_com_compilacao,b,c,0.50473,0.50473,0.41
+causas_texto,a,b,0.00018,0.00052,0.0
+causas_texto,a,c,0.00017,0.00052,0.0
+causas_texto,b,c,0.00017,0.00052,1.0

@@ -1,0 +1,168 @@
+{
+ "config": "a",
+ "seed": 1001,
+ "duration": 120.0,
+ "batch": 1,
+ "started_at": 1796174837.9121842,
+ "n_regex": 40574,
+ "n_exec": 476678,
+ "supported": {
+  "re": 40574,
+  "regex": 40574,
+  "pcre2": 40574,
+  "re2": 38040,
+  "node": 39475
+ },
+ "valid": {
+  "re": 13555,
+  "regex": 14304,
+  "pcre2": 13692,
+  "re2": 13865,
+  "node": 13943
+ },
+ "n_valid_any": 14795,
+ "n_valid_all": 13529,
+ "raw_div": {
+  "compile": 1266,
+  "match": 33,
+  "span": 62,
+  "groups": 9
+ },
+ "t_first_div": 3.71,
+ "t_first_any": 0.583,
+ "timeouts": 0,
+ "rterr": 0,
+ "mr_applied": {
+  "alt_swap": 0,
+  "star_star": 0,
+  "opt_alt": 0,
+  "rep_unroll": 0,
+  "class_alt": 0
+ },
+ "mr_exec": 0,
+ "mr_fail_raw": 0,
+ "mr_fail_only_raw": 0,
+ "timeline": [
+  [
+   10,
+   4,
+   89,
+   3697
+  ],
+  [
+   20,
+   8,
+   184,
+   7375
+  ],
+  [
+   30,
+   13,
+   254,
+   11175
+  ],
+  [
+   40,
+   16,
+   331,
+   14756
+  ],
+  [
+   50,
+   17,
+   386,
+   18111
+  ],
+  [
+   60,
+   23,
+   437,
+   21308
+  ],
+  [
+   70,
+   26,
+   483,
+   24506
+  ],
+  [
+   80,
+   27,
+   538,
+   27934
+  ],
+  [
+   90,
+   31,
+   576,
+   31051
+  ],
+  [
+   100,
+   31,
+   620,
+   34403
+  ],
+  [
+   110,
+   31,
+   654,
+   37514
+  ],
+  [
+   120,
+   31,
+   697,
+   40574
+  ]
+ ],
+ "worker_restarts": {
+  "re": 0,
+  "regex": 0,
+  "pcre2": 0,
+  "re2": 0,
+  "node": 0
+ },
+ "harness_timeouts": 0,
+ "elapsed": 120.04,
+ "exec_per_s": 3971.0,
+ "regex_per_s": 338.0,
+ "cpu_s": {
+  "self": 67.7,
+  "workers": 117.1
+ },
+ "maxrss_kb": {
+  "self": 21176,
+  "workers_max": 82828
+ },
+ "coverage": [
+  "alternation",
+  "anchor_end",
+  "anchor_start",
+  "atomic",
+  "backref",
+  "capture_group",
+  "class",
+  "class_range",
+  "counted",
+  "dot",
+  "empty_alt",
+  "escaped_literal",
+  "lazy",
+  "literal",
+  "lookahead",
+  "neg_class",
+  "noncap_group",
+  "optional",
+  "plus",
+  "possessive",
+  "star",
+  "word_boundary"
+ ],
+ "unique_div": 31,
+ "unique_div_with_compile": 697,
+ "unique_coarse": 6,
+ "unique_coarse_with_compile": 18,
+ "mr_unique": 0,
+ "mr_unique_only": 0
+}

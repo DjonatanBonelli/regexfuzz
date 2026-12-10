@@ -1,0 +1,16 @@
+metric,x,y,p,p_holm,A12_x_gt_y
+unique_div,a,b,0.01193,0.02385,0.0
+unique_div,a,c,0.00794,0.02381,0.0
+unique_div,b,c,0.01193,0.02385,1.0
+unique_div_with_compile,a,b,0.00794,0.02381,0.0
+unique_div_with_compile,a,c,0.00794,0.02381,0.0
+unique_div_with_compile,b,c,0.00794,0.02381,1.0
+unique_coarse,a,b,0.01091,0.03273,0.0
+unique_coarse,a,c,0.01091,0.03273,0.0
+unique_coarse,b,c,0.1558,0.1558,0.78
+coverage,a,b,0.00709,0.02127,0.0
+coverage,a,c,0.00709,0.02127,0.0
+coverage,b,c,1.0,1.0,0.5
+valid_any_rate,a,b,0.00794,0.02381,0.0
+valid_any_rate,a,c,0.00794,0.02381,0.0
+valid_any_rate,b,c,0.30952,0.30952,0.72

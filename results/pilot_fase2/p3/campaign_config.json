@@ -1,0 +1,182 @@
+{
+ "description": "Campanha da fase 2 (M2): 3 configurações x 10 repetições x 1800 s, em lotes justos (cada lote roda per_config_per_batch repetições de cada configuração ao mesmo tempo)",
+ "configs": {
+  "a": "baseline aleatório + diferencial",
+  "b": "gramática + diferencial",
+  "c": "gramática + diferencial + metamórfico"
+ },
+ "duration_s": 1800,
+ "per_config_per_batch": 1,
+ "runs": [
+  {
+   "config": "a",
+   "rep": 1,
+   "seed": 1001
+  },
+  {
+   "config": "b",
+   "rep": 1,
+   "seed": 2001
+  },
+  {
+   "config": "c",
+   "rep": 1,
+   "seed": 3001
+  },
+  {
+   "config": "a",
+   "rep": 2,
+   "seed": 1002
+  },
+  {
+   "config": "b",
+   "rep": 2,
+   "seed": 2002
+  },
+  {
+   "config": "c",
+   "rep": 2,
+   "seed": 3002
+  },
+  {
+   "config": "a",
+   "rep": 3,
+   "seed": 1003
+  },
+  {
+   "config": "b",
+   "rep": 3,
+   "seed": 2003
+  },
+  {
+   "config": "c",
+   "rep": 3,
+   "seed": 3003
+  },
+  {
+   "config": "a",
+   "rep": 4,
+   "seed": 1004
+  },
+  {
+   "config": "b",
+   "rep": 4,
+   "seed": 2004
+  },
+  {
+   "config": "c",
+   "rep": 4,
+   "seed": 3004
+  },
+  {
+   "config": "a",
+   "rep": 5,
+   "seed": 1005
+  },
+  {
+   "config": "b",
+   "rep": 5,
+   "seed": 2005
+  },
+  {
+   "config": "c",
+   "rep": 5,
+   "seed": 3005
+  },
+  {
+   "config": "a",
+   "rep": 6,
+   "seed": 1006
+  },
+  {
+   "config": "b",
+   "rep": 6,
+   "seed": 2006
+  },
+  {
+   "config": "c",
+   "rep": 6,
+   "seed": 3006
+  },
+  {
+   "config": "a",
+   "rep": 7,
+   "seed": 1007
+  },
+  {
+   "config": "b",
+   "rep": 7,
+   "seed": 2007
+  },
+  {
+   "config": "c",
+   "rep": 7,
+   "seed": 3007
+  },
+  {
+   "config": "a",
+   "rep": 8,
+   "seed": 1008
+  },
+  {
+   "config": "b",
+   "rep": 8,
+   "seed": 2008
+  },
+  {
+   "config": "c",
+   "rep": 8,
+   "seed": 3008
+  },
+  {
+   "config": "a",
+   "rep": 9,
+   "seed": 1009
+  },
+  {
+   "config": "b",
+   "rep": 9,
+   "seed": 2009
+  },
+  {
+   "config": "c",
+   "rep": 9,
+   "seed": 3009
+  },
+  {
+   "config": "a",
+   "rep": 10,
+   "seed": 1010
+  },
+  {
+   "config": "b",
+   "rep": 10,
+   "seed": 2010
+  },
+  {
+   "config": "c",
+   "rep": 10,
+   "seed": 3010
+  }
+ ],
+ "signature": "tipo|motores fora da classe majoritária|recursos léxicos (fixada antes da campanha da fase 1, A9; não mudou)",
+ "ddmin_sample": {
+  "n": 100,
+  "seed": 99
+ },
+ "triage_sample": {
+  "n": 100,
+  "seed": 7,
+  "kind": "sem compilação"
+ },
+ "causes": {
+  "per_run_class": 3,
+  "seed": 21
+ },
+ "mutation": {
+  "corpus_n": 2000,
+  "corpus_seed": 4242,
+  "n_per_engine": 200,
+  "seed": 77
+ }
+}

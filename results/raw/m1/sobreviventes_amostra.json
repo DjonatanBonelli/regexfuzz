@@ -1,0 +1,352 @@
+[
+ {
+  "id": "regex_mut_0186",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "op": "SDL",
+  "desc": "del Return",
+  "line": 3419,
+  "before": "return self",
+  "after": "pass",
+  "trivial": false,
+  "timeouts": 1,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 14.0
+ },
+ {
+  "id": "re_mut_0025",
+  "engine": "re",
+  "file": "_compiler.py",
+  "op": "ROR",
+  "desc": "Gt->GtE",
+  "line": 530,
+  "before": "hi > MAXCODE",
+  "after": "hi >= MAXCODE",
+  "trivial": false,
+  "timeouts": 0,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 6.1
+ },
+ {
+  "id": "regex_mut_0071",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "op": "LCR",
+  "desc": "And->Or",
+  "line": 1615,
+  "before": "version == VERSION1 and source.match('-')",
+  "after": "version == VERSION1 or source.match('-')",
+  "trivial": false,
+  "timeouts": 0,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 8.1
+ },
+ {
+  "id": "regex_mut_0114",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "op": "NEG",
+  "desc": "If not(cond)",
+  "line": 3215,
+  "before": "if reverse:\n    flags |= REVERSE_OP",
+  "after": "if not reverse:\n    flags |= REVERSE_OP",
+  "trivial": false,
+  "timeouts": 0,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 8.4
+ },
+ {
+  "id": "regex_mut_0191",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "op": "NEG",
+  "desc": "If not(cond)",
+  "line": 3601,
+  "before": "if None not in fs:\n    return fs",
+  "after": "if not None not in fs:\n    return fs",
+  "trivial": false,
+  "timeouts": 0,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 8.3
+ },
+ {
+  "id": "re_mut_0010",
+  "engine": "re",
+  "file": "_compiler.py",
+  "op": "NEG",
+  "desc": "If not(cond)",
+  "line": 539,
+  "before": "if not (flags & SRE_FLAG_IGNORECASE and flags & SRE_FLAG_LOCALE):\n    prefix, prefix_skip, got_all = _get_literal_prefix(pattern, flags)\n    if not prefix:\n        charset = _get_charset_prefix(pattern, flags)\n        if charset:\n            charset, hascased = _optimize_charset(charset)\n           ",
+  "after": "if not not (flags & SRE_FLAG_IGNORECASE and flags & SRE_FLAG_LOCALE):\n    prefix, prefix_skip, got_all = _get_literal_prefix(pattern, flags)\n    if not prefix:\n        charset = _get_charset_prefix(pattern, flags)\n        if charset:\n            charset, hascased = _optimize_charset(charset)\n       ",
+  "trivial": false,
+  "timeouts": 0,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 5.6
+ },
+ {
+  "id": "re_mut_0138",
+  "engine": "re",
+  "file": "_compiler.py",
+  "op": "NEG",
+  "desc": "If not(cond)",
+  "line": 198,
+  "before": "if flags & SRE_FLAG_LOCALE:\n    emit(GROUPREF_LOC_IGNORE)\nelif not fixes:\n    emit(GROUPREF_IGNORE)\nelse:\n    emit(GROUPREF_UNI_IGNORE)",
+  "after": "if not flags & SRE_FLAG_LOCALE:\n    emit(GROUPREF_LOC_IGNORE)\nelif not fixes:\n    emit(GROUPREF_IGNORE)\nelse:\n    emit(GROUPREF_UNI_IGNORE)",
+  "trivial": false,
+  "timeouts": 0,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 5.3
+ },
+ {
+  "id": "regex_mut_0093",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "op": "NEG",
+  "desc": "If not(cond)",
+  "line": 2285,
+  "before": "if info.flags & UNICODE:\n    count = pos\n    while count > 0 and (not all((Branch._can_split(a, count) for a in alternatives))):\n        count -= 1",
+  "after": "if not info.flags & UNICODE:\n    count = pos\n    while count > 0 and (not all((Branch._can_split(a, count) for a in alternatives))):\n        count -= 1",
+  "trivial": false,
+  "timeouts": 0,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 8.3
+ },
+ {
+  "id": "regex_mut_0125",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "op": "SDL",
+  "desc": "del Return",
+  "line": 3589,
+  "before": "return False",
+  "after": "pass",
+  "trivial": false,
+  "timeouts": 1,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 14.1
+ },
+ {
+  "id": "re_mut_0259",
+  "engine": "re",
+  "file": "_parser.py",
+  "op": "ROR",
+  "desc": "In->NotIn",
+  "line": 575,
+  "before": "this in '-&~|'",
+  "after": "this not in '-&~|'",
+  "trivial": false,
+  "timeouts": 0,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 5.1
+ }
+]

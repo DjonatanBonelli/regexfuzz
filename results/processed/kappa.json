@@ -1,0 +1,25 @@
+{
+ "labels": [
+  "dialeto",
+  "harness",
+  "indeterminado",
+  "suspeita"
+ ],
+ "invalid_labels": [],
+ "humano1_x_humano2": {
+  "kappa": null,
+  "n": 0,
+  "concordancia": null
+ },
+ "humano1_x_agente": {
+  "kappa": null,
+  "n": 0,
+  "concordancia": null
+ },
+ "humano2_x_agente": {
+  "kappa": null,
+  "n": 0,
+  "concordancia": null
+ },
+ "status": "pendente"
+}

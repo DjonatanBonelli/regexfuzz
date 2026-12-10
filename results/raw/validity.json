@@ -1,0 +1,80 @@
+{
+ "grammar": {
+  "n": 1000,
+  "mean_len": 13.735,
+  "counts": {
+   "re": {
+    "ok": 918,
+    "err": 82,
+    "unsupported": 0
+   },
+   "regex": {
+    "ok": 959,
+    "err": 41,
+    "unsupported": 0
+   },
+   "pcre2": {
+    "ok": 960,
+    "err": 40,
+    "unsupported": 0
+   },
+   "re2": {
+    "ok": 738,
+    "err": 0,
+    "unsupported": 262
+   },
+   "node": {
+    "ok": 903,
+    "err": 0,
+    "unsupported": 97
+   }
+  },
+  "valid_rate_supported": {
+   "re": 0.918,
+   "regex": 0.959,
+   "pcre2": 0.96,
+   "re2": 1.0,
+   "node": 1.0
+  },
+  "valid_any": 0.998
+ },
+ "baseline": {
+  "n": 1000,
+  "mean_len": 13.473,
+  "counts": {
+   "re": {
+    "ok": 314,
+    "err": 686,
+    "unsupported": 0
+   },
+   "regex": {
+    "ok": 326,
+    "err": 674,
+    "unsupported": 0
+   },
+   "pcre2": {
+    "ok": 319,
+    "err": 681,
+    "unsupported": 0
+   },
+   "re2": {
+    "ok": 316,
+    "err": 634,
+    "unsupported": 50
+   },
+   "node": {
+    "ok": 321,
+    "err": 653,
+    "unsupported": 26
+   }
+  },
+  "valid_rate_supported": {
+   "re": 0.314,
+   "regex": 0.326,
+   "pcre2": 0.319,
+   "re2": 0.3326,
+   "node": 0.3296
+  },
+  "valid_any": 0.338
+ }
+}

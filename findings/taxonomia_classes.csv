@@ -1,0 +1,140 @@
+classe,assinaturas_na_classe,causa,rotulo,reducoes,configs,exemplo_regex,exemplo_string,op,referencia
+compile|regex+node,97570,compilação: lookbehind de tamanho variável,dialeto,59,bc,(?<!.*),,compile,documentação de sintaxe de cada motor
+compile|regex+node,97570,compilação: escape \p/\P,dialeto,30,a,\P,,compile,documentação de sintaxe de cada motor
+compile|regex+node,97570,compilação: classes POSIX [[:x:]] e [.x.],dialeto,1,c,(?<![.]+),,compile,documentação de sintaxe de cada motor
+compile|pcre2+node,84798,"compilação: referência a grupo inexistente, aberto ou octal",dialeto,68,abc,\11,,compile,documentação de sintaxe de cada motor
+compile|pcre2+node,84798,compilação: escape \c,dialeto,19,a,"\c,",,compile,documentação de sintaxe de cada motor
+compile|pcre2+node,84798,compilação: classes POSIX [[:x:]] e [.x.],dialeto,3,bc,(\1[.]),,compile,documentação de sintaxe de cada motor
+compile|re,61998,compilação: lookbehind de tamanho variável,dialeto,47,bc,(?<!.?),,compile,documentação de sintaxe de cada motor
+compile|re,61998,compilação: escape \p/\P,dialeto,15,a,\PP,,compile,documentação de sintaxe de cada motor
+compile|re,61998,"compilação: referência a grupo inexistente, aberto ou octal",dialeto,14,a,\1(),,compile,documentação de sintaxe de cada motor
+compile|re,61998,"compilação: sintaxe {,n} ou {,}",dialeto,14,abc,"^{,}",,compile,documentação de sintaxe de cada motor
+match|node,55431,backref para grupo aberto ou não participante,dialeto,54,bc,(\1),,fullmatch,ECMA-262 22.2.2.7.2; pcre2pattern Backreferences
+match|node,55431,"escapes \A, \a, \c e [] no JS",dialeto,33,abc,\A,,search,ECMA-262 Anexo B (identity escape) e ClassContents vazio
+match|node,55431,direção do lookbehind nas capturas,dialeto,1,b,(()_)?c(?<=\1()),c,fullmatch,ECMA-262 (lookbehind casa para trás); pcre2pattern Lookbehind
+match|node,55431,iteração vazia de quantificador,dialeto,1,c,(?i:]|[a]{2}),AA,search,ECMA-262 22.2.2.3.1; pcre2pattern (a?)*
+compile|pcre2,43609,compilação: escape \c,dialeto,26,a,\c(,,compile,documentação de sintaxe de cada motor
+compile|pcre2,43609,compilação: classes POSIX [[:x:]] e [.x.],dialeto,22,abc,[..],,compile,documentação de sintaxe de cada motor
+compile|pcre2,43609,compilação: quantificador em âncora ou repetição múltipla,dialeto,17,abc,(\1)*+,,compile,documentação de sintaxe de cada motor
+compile|pcre2,43609,"compilação: sintaxe de grupo (?), (?|, (?0), flags",dialeto,15,bc,((?)\1),,compile,documentação de sintaxe de cada motor
+compile|pcre2,43609,"compilação: referência a grupo inexistente, aberto ou octal",dialeto,9,bc,(?>(\1)),,compile,documentação de sintaxe de cada motor
+compile|pcre2,43609,compilação: outra,indeterminado,1,c,()(?^),,compile,
+groups|node,39877,iteração vazia de quantificador,dialeto,72,abc,()*,,search,ECMA-262 22.2.2.3.1; pcre2pattern (a?)*
+groups|node,39877,backref para grupo aberto ou não participante,dialeto,14,bc,(a*)*\1,,search,ECMA-262 22.2.2.7.2; pcre2pattern Backreferences
+groups|node,39877,JS zera as capturas a cada iteração,dialeto,4,c,a(?:[b]|(A))+,aAb,fullmatch,ECMA-262 22.2.2.3.1
+compile|regex,38737,compilação: lookbehind de tamanho variável,dialeto,57,bc,(?<! *)+,,compile,documentação de sintaxe de cada motor
+compile|regex,38737,compilação: quantificador em âncora ou repetição múltipla,dialeto,24,ab,$?+,,compile,documentação de sintaxe de cada motor
+compile|regex,38737,compilação: escape \p/\P,dialeto,7,a,$+\P,,compile,documentação de sintaxe de cada motor
+compile|regex,38737,compilação: classes POSIX [[:x:]] e [.x.],dialeto,2,c,(?(?<!b*)[.]),,compile,documentação de sintaxe de cada motor
+span|node,32271,backref para grupo aberto ou não participante,dialeto,36,bc,$|(\1),-,search,ECMA-262 22.2.2.7.2; pcre2pattern Backreferences
+span|node,32271,"escapes \A, \a, \c e [] no JS",dialeto,27,a,\A,A,search,ECMA-262 Anexo B (identity escape) e ClassContents vazio
+span|node,32271,iteração vazia de quantificador,dialeto,21,bc,(?:c??)+,c,search,ECMA-262 22.2.2.3.1; pcre2pattern (a?)*
+span|node,32271,$ antes do \n final,dialeto,5,abc,$|\0,"
+",search,__doc__ do re; pcre2pattern; RE2 syntax.txt (X06)
+span|node,32271,direção do lookbehind nas capturas,dialeto,1,b,(?<=().|()\1),a,search,ECMA-262 (lookbehind casa para trás); pcre2pattern Lookbehind
+compile|node,22287,"compilação: referência a grupo inexistente, aberto ou octal",dialeto,77,abc,\1,,compile,documentação de sintaxe de cada motor
+compile|node,22287,compilação: [] e [^] (classe vazia no JS),dialeto,10,abc,[],,compile,documentação de sintaxe de cada motor
+compile|node,22287,compilação: escape \c,dialeto,2,a,\c,,compile,documentação de sintaxe de cada motor
+compile|node,22287,compilação: outra,indeterminado,1,a,[\A],,compile,
+groups|re2+node,12376,iteração vazia de quantificador,dialeto,62,abc,(.?)+,b,fullmatch,ECMA-262 22.2.2.3.1; pcre2pattern (a?)*
+groups|re2+node,12376,$ antes do \n final,dialeto,1,c,a{2}(?:\b()$|),"aa
+",search,__doc__ do re; pcre2pattern; RE2 syntax.txt (X06)
+span|re2+node,4814,$ antes do \n final,dialeto,80,abc,$,"
+",search,__doc__ do re; pcre2pattern; RE2 syntax.txt (X06)
+span|re2+node,4814,iteração vazia de quantificador,dialeto,10,bc,-(c*|(-{4}))*,-c----,search,ECMA-262 22.2.2.3.1; pcre2pattern (a?)*
+match|re2+node,3746,$ antes do \n final,dialeto,89,abc,-$,"-
+",search,__doc__ do re; pcre2pattern; RE2 syntax.txt (X06)
+match|re2+node,3746,"sintaxe {,n} ou {,}",dialeto,1,a,"!{,1}",,search,pcre2pattern Repetition; ECMA-262 Anexo B
+compile|regex+re2,3092,compilação: quantificador em âncora ou repetição múltipla,dialeto,29,a,$*,,compile,documentação de sintaxe de cada motor
+compile|regex+re2,3092,compilação: [] e [^] (classe vazia no JS),dialeto,1,a,(^+)[[],,compile,documentação de sintaxe de cada motor
+match|regex,2801,classe negada que cobre tudo (regex),suspeita,46,bc,[^\D\d],-,fullmatch,X03
+match|regex,2801,regex: backref para grupo repetido (X01),suspeita,8,bc,(c*)*[A]\1,ccAc,fullmatch,X01
+match|regex,2801,regex: {1}+ possessivo não é atômico,suspeita,5,bc,(a|[c]+){1}+c{1},cc,fullmatch,X10
+match|regex,2801,"sintaxe {,n} ou {,}",dialeto,1,a,"${,}",,search,pcre2pattern Repetition; ECMA-262 Anexo B
+match|regex,2801,direção do lookbehind nas capturas,dialeto,1,c,(?<=()\1),,fullmatch,ECMA-262 (lookbehind casa para trás); pcre2pattern Lookbehind
+span|regex,1080,classe negada que cobre tudo (regex),suspeita,44,bc,[^\D\d]|,_,search,X03
+span|regex,1080,regex: backref para grupo repetido (X01),suspeita,14,bc,(\S+)+\1,_c0-c0-,search,X01
+span|regex,1080,$ antes do \n final,dialeto,3,a,"$|,\A?","
+",search,__doc__ do re; pcre2pattern; RE2 syntax.txt (X06)
+span|regex,1080,regex: classe negada vira insensível a caixa ao lado de (?i:c) sem caixa,suspeita,1,c,((?i:_)|[^Wa]|\.)*[ ],A ,search,X11
+span|regex,1080,regex: {1}+ possessivo não é atômico,suspeita,1,c,\B((?:c*A*?|b){1}+\W\S),cA.-.,search,X10
+compile|re2,764,compilação: escape dentro de classe no RE2,dialeto,29,a,[\1],,compile,documentação de sintaxe de cada motor
+compile|re2,764,"compilação: sintaxe {,n} ou {,}",dialeto,1,a,"{,}^*",,compile,documentação de sintaxe de cada motor
+match|re,547,re: {n}+ possessivo difere da forma atômica (X02),suspeita,57,bc,(a+){2}+,aa,fullmatch,X02
+match|re,547,"sintaxe {,n} ou {,}",dialeto,3,bc,".( {,4} ){3}+",    ,fullmatch,pcre2pattern Repetition; ECMA-262 Anexo B
+groups|re+regex,438,iteração vazia em repetição contada ou preguiçosa,indeterminado,60,bc,"(|_){1,3}",_,fullmatch,comportamento do re/regex não documentado; ver PCRE2 #1108
+groups|re2,435,iteração vazia de quantificador,dialeto,60,bc,( *?)+?,  ,fullmatch,ECMA-262 22.2.2.3.1; pcre2pattern (a?)*
+compile|re+pcre2,386,compilação: quantificador em âncora ou repetição múltipla,dialeto,30,a,\A*,,compile,documentação de sintaxe de cada motor
+match|pcre2,357,possessivo ou atômico dentro de lookbehind (PCRE2 x regex),suspeita,40,bc,(?<!c?+),c,search,"X05, provável PCRE2 #1105 (conhecido)"
+match|pcre2,357,escape \p/\P (baseline),indeterminado,20,a,\Pc,_,search,X08
+match|pcre2,357,PCRE2: auto-possessificação antes de grupo opcional possessivo (bug conhecido),suspeita,6,bc,b+(-)?+b,bb,fullmatch,"X12, PCRE2 #1100 (conhecido)"
+match|pcre2,357,PCRE2: auto-possessificação antes de grupo atômico com ramo vazio (X13),suspeita,5,bc,[A]b*(?>|])b,Ab,fullmatch,X13
+match|pcre2,357,"espaços dentro de {m,n} (PCRE2)",dialeto,3,a,>{ 0},,search,pcre2pattern (espaços em chaves)
+match|pcre2,357,backref para grupo aberto ou não participante,dialeto,3,c,(\B()| \2)+c, c,fullmatch,ECMA-262 22.2.2.7.2; pcre2pattern Backreferences
+match|pcre2,357,"sintaxe {,n} ou {,}",dialeto,2,bc,"(?:)?+(?<=S{,})",,search,pcre2pattern Repetition; ECMA-262 Anexo B
+match|pcre2,357,classe negada que cobre tudo (regex),suspeita,2,bc,(?(?<=))[^\d\D]+, ,fullmatch,X03
+match|pcre2,357,"PCRE2: análise de início ignora o {0} (X09, X14)",suspeita,2,c,(()|^){0}\B,_.,search,X09 e X14
+groups|regex,224,regex: backref para grupo repetido (X01),suspeita,46,bc,(A+)*\1,AAAA,fullmatch,X01
+groups|regex,224,classe negada que cobre tudo (regex),suspeita,11,bc,[^\s\S]|(a),a,fullmatch,X03
+groups|regex,224,iteração vazia em repetição contada ou preguiçosa,indeterminado,3,bc,"(?<= ?)(\b|[^A]){1,5}",_,fullmatch,comportamento do re/regex não documentado; ver PCRE2 #1108
+groups|pcre2,215,"sintaxe {,n} ou {,}",dialeto,34,bc,"(a??(?>)){,5}_",a_,fullmatch,pcre2pattern Repetition; ECMA-262 Anexo B
+compile|re+re2,215,compilação: escape \p/\P,dialeto,30,a,\Pc,,compile,documentação de sintaxe de cada motor
+groups|pcre2,215,direção do lookbehind nas capturas,dialeto,17,bc,(?<=(A)??)a,Aa,search,ECMA-262 (lookbehind casa para trás); pcre2pattern Lookbehind
+groups|pcre2,215,iteração vazia em repetição contada ou preguiçosa,indeterminado,4,bc,"aa((?!A)(|.)+){2,4}",aab,fullmatch,comportamento do re/regex não documentado; ver PCRE2 #1108
+groups|pcre2,215,PCRE2: auto-possessificação antes de grupo atômico com ramo vazio (X13),suspeita,2,c,[c](?<=(.??))[a](?>bc),cabc,fullmatch,X13
+groups|pcre2,215,possessivo ou atômico dentro de lookbehind (PCRE2 x regex),suspeita,2,c,$(()\b())(?<=d{2}+|(\b)\4|.),0,search,"X05, provável PCRE2 #1105 (conhecido)"
+groups|pcre2,215,backref para grupo aberto ou não participante,dialeto,1,c,"(([\D])*?){0,4}(?:[\2\w].{2})","_a
+
+b..",fullmatch,ECMA-262 22.2.2.7.2; pcre2pattern Backreferences
+compile|re+node,199,"compilação: sintaxe de grupo (?), (?|, (?0), flags",dialeto,30,a,(?),,compile,documentação de sintaxe de cada motor
+groups|pcre2+re2,178,iteração vazia em repetição contada ou preguiçosa,indeterminado,60,bc,"(.*?){0,4}",....,fullmatch,comportamento do re/regex não documentado; ver PCRE2 #1108
+span|pcre2,123,possessivo ou atômico dentro de lookbehind (PCRE2 x regex),suspeita,46,bc,(?<=.?+),b,search,"X05, provável PCRE2 #1105 (conhecido)"
+span|pcre2,123,"sintaxe {,n} ou {,}",dialeto,3,bc,"(?<=(?>\S{,1}\D))",bb,search,pcre2pattern Repetition; ECMA-262 Anexo B
+span|pcre2,123,escape \p/\P (baseline),indeterminado,2,a,\Pc|,.,search,X08
+span|pcre2,123,PCRE2: auto-possessificação antes de grupo atômico com ramo vazio (X13),suspeita,2,b,c*(?>a?|S)c,c ac,search,X13
+span|pcre2,123,backref para grupo aberto ou não participante,dialeto,2,c,(\B()| \2)+c, cc,search,ECMA-262 22.2.2.7.2; pcre2pattern Backreferences
+span|pcre2,123,PCRE2: auto-possessificação antes de grupo opcional possessivo (bug conhecido),suspeita,1,b,(?P<g>b*)(c)?+(?P<g3>\b),bA,search,"X12, PCRE2 #1100 (conhecido)"
+groups|pcre2+re2+node,109,iteração vazia em repetição contada ou preguiçosa,indeterminado,55,bc,"c*(a*?){0,5}",aa,fullmatch,comportamento do re/regex não documentado; ver PCRE2 #1108
+groups|pcre2+re2+node,109,"sintaxe {,n} ou {,}",dialeto,1,b,"c{0}((c{,}|a?\W){0,}){3}",-,fullmatch,pcre2pattern Repetition; ECMA-262 Anexo B
+span|re,107,re: {n}+ possessivo difere da forma atômica (X02),suspeita,50,bc,(\BA*){3}+,AA ,search,X02
+span|re,107,"sintaxe {,n} ou {,}",dialeto,5,bc,"\b[_]{,}|( .*){2}+", A ,search,pcre2pattern Repetition; ECMA-262 Anexo B
+span|re,107,iteração vazia em repetição contada ou preguiçosa,indeterminado,1,c,"(\W??){1,4}A(?=)\1",- A ,search,comportamento do re/regex não documentado; ver PCRE2 #1108
+compile|regex+pcre2,104,"compilação: sintaxe de grupo (?), (?|, (?0), flags",dialeto,29,a,(?0),,compile,documentação de sintaxe de cada motor
+compile|regex+pcre2,104,compilação: classes POSIX [[:x:]] e [.x.],dialeto,1,a,[[::]\0,,compile,documentação de sintaxe de cada motor
+compile|re+regex,92,"compilação: sintaxe {,n} ou {,}",dialeto,30,a,"{,}",,compile,documentação de sintaxe de cada motor
+span|re2,77,$ antes do \n final,dialeto,30,a,$+,"
+",search,__doc__ do re; pcre2pattern; RE2 syntax.txt (X06)
+span|re2,77,iteração vazia de quantificador,dialeto,2,bc,((\b)|(?i:\D)*?|Aa)+?a,bAaa,search,ECMA-262 22.2.2.3.1; pcre2pattern (a?)*
+groups|pcre2+node,74,iteração vazia em repetição contada ou preguiçosa,indeterminado,33,bc,"((?!a)|_){2,5}",_,fullmatch,comportamento do re/regex não documentado; ver PCRE2 #1108
+groups|pcre2+node,74,backref para grupo aberto ou não participante,dialeto,16,bc,(()|b)+?\b\2,b,fullmatch,ECMA-262 22.2.2.7.2; pcre2pattern Backreferences
+groups|pcre2+node,74,"sintaxe {,n} ou {,}",dialeto,2,c,"(b){,}|b*(?!()a)",b,fullmatch,pcre2pattern Repetition; ECMA-262 Anexo B
+groups|pcre2+node,74,direção do lookbehind nas capturas,dialeto,1,b,"(?:)a(?<=(?P<g>[a]?|^){1,3})",a,fullmatch,ECMA-262 (lookbehind casa para trás); pcre2pattern Lookbehind
+span|regex+node,48,regex: backref para grupo repetido (X01),suspeita,32,bc,(\-+)*?\1,-----,search,X01
+span|regex+node,48,"sintaxe {,n} ou {,}",dialeto,2,b,"(?:([^A]?){,2}\*)*\1","*
+*",search,pcre2pattern Repetition; ECMA-262 Anexo B
+span|regex+node,48,classe negada que cobre tudo (regex),suspeita,2,bc,(?i: -| [^A-Z]|[^\D\d]*), b,search,X03
+compile|re2+node,47,compilação: [] e [^] (classe vazia no JS),dialeto,20,a,[](\2],,compile,documentação de sintaxe de cada motor
+compile|re2+node,47,"compilação: sintaxe {,n} ou {,}",dialeto,6,a,"{,0}",,compile,documentação de sintaxe de cada motor
+compile|re2+node,47,"compilação: sintaxe de grupo (?), (?|, (?0), flags",dialeto,3,a,(?a),,compile,documentação de sintaxe de cada motor
+groups|regex+node,32,regex: backref para grupo repetido (X01),suspeita,18,bc,((|c*\B)*\2)+?,ccc,fullmatch,X01
+groups|regex+node,32,direção do lookbehind nas capturas,dialeto,8,bc,(.\W)(?<=(\S){2}),.-,fullmatch,ECMA-262 (lookbehind casa para trás); pcre2pattern Lookbehind
+groups|regex+node,32,"sintaxe {,n} ou {,}",dialeto,1,b,"(a{0}(\D))*?([c]{,5}\B)*\2",cc,fullmatch,pcre2pattern Repetition; ECMA-262 Anexo B
+groups|regex+node,32,classe negada que cobre tudo (regex),suspeita,1,c,"(([^\s\S])[^ ]|_{,4})*(.*)\1",aa,fullmatch,X03
+compile|pcre2+re2,29,compilação: classes POSIX [[:x:]] e [.x.],dialeto,28,a,[.\2.],,compile,documentação de sintaxe de cada motor
+match|re2,29,$ antes do \n final,dialeto,24,a,-$+,"-
+",search,__doc__ do re; pcre2pattern; RE2 syntax.txt (X06)
+match|regex+node,23,regex: backref para grupo repetido (X01),suspeita,15,bc,((a{0})|\2 -)*a, -a,fullmatch,X01
+match|regex+node,23,classe negada que cobre tudo (regex),suspeita,7,bc,[^\s\S]()|(?i:)\1, ,search,X03
+groups|re,14,re: {n}+ possessivo difere da forma atômica (X02),suspeita,10,bc,(()a*(.a*){3}+),a ba,fullmatch,X02
+groups|re,14,"sintaxe {,n} ou {,}",dialeto,2,b,"([b]*\W*?){,3}a((\1++)|)",b-a,fullmatch,pcre2pattern Repetition; ECMA-262 Anexo B
+groups|re,14,iteração vazia em repetição contada ou preguiçosa,indeterminado,2,c,"a(c*|-a+){0,5}\1",a-a-aa-aa,fullmatch,comportamento do re/regex não documentado; ver PCRE2 #1108
+span|pcre2+re2,10,iteração vazia em repetição contada ou preguiçosa,indeterminado,10,bc,"(?:c*|_){1,5}c",_cc,search,comportamento do re/regex não documentado; ver PCRE2 #1108
+match|re+regex,8,"sintaxe {,n} ou {,}",dialeto,16,a," {,}",,search,pcre2pattern Repetition; ECMA-262 Anexo B
+groups|regex+pcre2,8,regex: backref para grupo repetido (X01),suspeita,8,bc,"(-{0}|b+?){1,4}\1",bbbbb,fullmatch,X01
+span|pcre2+node,3,backref para grupo aberto ou não participante,dialeto,3,bc,"(\W??){1,4}A(?=)\1", A ,search,ECMA-262 22.2.2.7.2; pcre2pattern Backreferences
+span|re+regex,2,"sintaxe {,n} ou {,}",dialeto,2,a," {,}|_",_,search,pcre2pattern Repetition; ECMA-262 Anexo B
+span|pcre2+re2+node,1,iteração vazia em repetição contada ou preguiçosa,indeterminado,1,b," (?:W?[_]*[c\s]*?){0,4}\S",  _c_,search,comportamento do re/regex não documentado; ver PCRE2 #1108
+span|regex+re2+node,1,classe negada que cobre tudo (regex),suspeita,1,b,[^\d\D]\Bc*|$,"
+",search,X03
+match|regex+pcre2,1,regex: backref para grupo repetido (X01),suspeita,1,c,(b*(^)?)+([\w]\2),bb0,fullmatch,X01
+span|regex+pcre2,1,regex: backref para grupo repetido (X01),suspeita,1,c,(b*(^)?)+([\w]\2),bb0,search,X01

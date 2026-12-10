@@ -1,0 +1,320 @@
+{
+ "log": "c_r4_log.jsonl.gz",
+ "n_regex": 241074,
+ "n_common": 225749,
+ "with_variants": false,
+ "checkpoints": [
+  {
+   "n": 100,
+   "unique": 99,
+   "files": {
+    "_parser.py": {
+     "lines": 378,
+     "lines_total": 814,
+     "branches": 216,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 298,
+     "lines_total": 599,
+     "branches": 160,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1521,
+     "lines_total": 2932,
+     "branches": 371,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 200,
+   "unique": 196,
+   "files": {
+    "_parser.py": {
+     "lines": 384,
+     "lines_total": 814,
+     "branches": 219,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 304,
+     "lines_total": 599,
+     "branches": 165,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1539,
+     "lines_total": 2932,
+     "branches": 380,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 500,
+   "unique": 479,
+   "files": {
+    "_parser.py": {
+     "lines": 394,
+     "lines_total": 814,
+     "branches": 226,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 347,
+     "lines_total": 599,
+     "branches": 189,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1561,
+     "lines_total": 2932,
+     "branches": 389,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 1000,
+   "unique": 925,
+   "files": {
+    "_parser.py": {
+     "lines": 394,
+     "lines_total": 814,
+     "branches": 226,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 357,
+     "lines_total": 599,
+     "branches": 201,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1572,
+     "lines_total": 2932,
+     "branches": 397,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 2000,
+   "unique": 1829,
+   "files": {
+    "_parser.py": {
+     "lines": 397,
+     "lines_total": 814,
+     "branches": 230,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 358,
+     "lines_total": 599,
+     "branches": 202,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1575,
+     "lines_total": 2932,
+     "branches": 399,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 5000,
+   "unique": 4514,
+   "files": {
+    "_parser.py": {
+     "lines": 400,
+     "lines_total": 814,
+     "branches": 232,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 366,
+     "lines_total": 599,
+     "branches": 213,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1577,
+     "lines_total": 2932,
+     "branches": 400,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 10000,
+   "unique": 8910,
+   "files": {
+    "_parser.py": {
+     "lines": 400,
+     "lines_total": 814,
+     "branches": 232,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 366,
+     "lines_total": 599,
+     "branches": 214,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1577,
+     "lines_total": 2932,
+     "branches": 400,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 20000,
+   "unique": 17462,
+   "files": {
+    "_parser.py": {
+     "lines": 400,
+     "lines_total": 814,
+     "branches": 232,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 367,
+     "lines_total": 599,
+     "branches": 215,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1578,
+     "lines_total": 2932,
+     "branches": 400,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 50000,
+   "unique": 42539,
+   "files": {
+    "_parser.py": {
+     "lines": 400,
+     "lines_total": 814,
+     "branches": 232,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 367,
+     "lines_total": 599,
+     "branches": 215,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1578,
+     "lines_total": 2932,
+     "branches": 400,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 100000,
+   "unique": 83061,
+   "files": {
+    "_parser.py": {
+     "lines": 400,
+     "lines_total": 814,
+     "branches": 232,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 367,
+     "lines_total": 599,
+     "branches": 215,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1578,
+     "lines_total": 2932,
+     "branches": 400,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 200000,
+   "unique": 162377,
+   "files": {
+    "_parser.py": {
+     "lines": 400,
+     "lines_total": 814,
+     "branches": 232,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 367,
+     "lines_total": 599,
+     "branches": 215,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1578,
+     "lines_total": 2932,
+     "branches": 400,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 225749,
+   "unique": 182643,
+   "files": {
+    "_parser.py": {
+     "lines": 400,
+     "lines_total": 814,
+     "branches": 232,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 367,
+     "lines_total": 599,
+     "branches": 215,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1578,
+     "lines_total": 2932,
+     "branches": 400,
+     "branches_total": 1092
+    }
+   }
+  },
+  {
+   "n": 241074,
+   "unique": 194615,
+   "files": {
+    "_parser.py": {
+     "lines": 400,
+     "lines_total": 814,
+     "branches": 232,
+     "branches_total": 470
+    },
+    "_compiler.py": {
+     "lines": 367,
+     "lines_total": 599,
+     "branches": 215,
+     "branches_total": 324
+    },
+    "_regex_core.py": {
+     "lines": 1578,
+     "lines_total": 2932,
+     "branches": 400,
+     "branches_total": 1092
+    }
+   }
+  }
+ ]
+}

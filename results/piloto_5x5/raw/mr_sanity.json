@@ -1,0 +1,32 @@
+{
+ "alt_swap": {
+  "cases": 200,
+  "checks": 1041,
+  "false_positives": 0,
+  "examples": []
+ },
+ "star_star": {
+  "cases": 200,
+  "checks": 1105,
+  "false_positives": 0,
+  "examples": []
+ },
+ "opt_alt": {
+  "cases": 200,
+  "checks": 1073,
+  "false_positives": 0,
+  "examples": []
+ },
+ "rep_unroll": {
+  "cases": 200,
+  "checks": 1069,
+  "false_positives": 0,
+  "examples": []
+ },
+ "class_alt": {
+  "cases": 200,
+  "checks": 1062,
+  "false_positives": 0,
+  "examples": []
+ }
+}

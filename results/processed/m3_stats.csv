@@ -1,0 +1,9 @@
+metric,x,y,p,p_holm,A12_x_gt_y,p_wilcoxon_pareado,corte
+unique_div,b,c,0.00018,0.00018,1.0,0.00195,tempo
+unique_div_with_compile,b,c,0.00018,0.00018,1.0,0.00195,tempo
+classes,b,c,0.0142,0.0142,0.82,0.03125,tempo
+classes_with_compile,b,c,0.0142,0.0142,0.82,0.03125,tempo
+unique_div,b,c,0.79134,0.79134,0.46,0.375,n_regex
+unique_div_with_compile,b,c,0.90972,0.90972,0.52,0.92188,n_regex
+classes,b,c,0.72755,0.72755,0.45,0.91406,n_regex
+classes_with_compile,b,c,0.72755,0.72755,0.45,0.91406,n_regex

@@ -1,0 +1,9 @@
+causa,rotulo,n
+backref para grupo aberto ou não participante,dialeto,16
+lookbehind de tamanho variável,dialeto,7
+captura em iteração vazia,dialeto,2
+classe negada que cobre tudo (regex),suspeita,1
+sintaxe de quantificador,dialeto,1
+opções vazias (?) só no PCRE2,dialeto,1
+quantificador em âncora,dialeto,1
+escape \N sem grupo vira octal,dialeto,1

@@ -1,0 +1,165 @@
+{
+ "config": "a",
+ "seed": 1002,
+ "duration": 120.0,
+ "batch": 1,
+ "started_at": 1796174959.805366,
+ "n_regex": 19733,
+ "n_exec": 231714,
+ "supported": {
+  "re": 19733,
+  "regex": 19733,
+  "pcre2": 19733,
+  "re2": 18500,
+  "node": 19188
+ },
+ "valid": {
+  "re": 6507,
+  "regex": 6869,
+  "pcre2": 6573,
+  "re2": 6669,
+  "node": 6708
+ },
+ "n_valid_any": 7096,
+ "n_valid_all": 6493,
+ "raw_div": {
+  "compile": 603,
+  "match": 20,
+  "span": 31,
+  "groups": 0
+ },
+ "t_first_div": 2.33,
+ "t_first_any": 1.467,
+ "timeouts": 0,
+ "rterr": 0,
+ "mr_applied": {
+  "alt_swap": 0,
+  "star_star": 0,
+  "opt_alt": 0,
+  "rep_unroll": 0,
+  "class_alt": 0
+ },
+ "mr_exec": 0,
+ "mr_fail_raw": 0,
+ "mr_fail_only_raw": 0,
+ "timeline": [
+  [
+   10,
+   2,
+   40,
+   1402
+  ],
+  [
+   20,
+   3,
+   79,
+   3024
+  ],
+  [
+   30,
+   3,
+   118,
+   4676
+  ],
+  [
+   40,
+   5,
+   155,
+   6418
+  ],
+  [
+   50,
+   8,
+   194,
+   8098
+  ],
+  [
+   60,
+   10,
+   232,
+   9820
+  ],
+  [
+   70,
+   11,
+   254,
+   11454
+  ],
+  [
+   80,
+   12,
+   293,
+   13152
+  ],
+  [
+   90,
+   13,
+   318,
+   14862
+  ],
+  [
+   100,
+   13,
+   347,
+   16478
+  ],
+  [
+   110,
+   14,
+   374,
+   18107
+  ],
+  [
+   120,
+   15,
+   399,
+   19733
+  ]
+ ],
+ "worker_restarts": {
+  "re": 0,
+  "regex": 0,
+  "pcre2": 0,
+  "re2": 0,
+  "node": 0
+ },
+ "harness_timeouts": 0,
+ "elapsed": 120.1,
+ "exec_per_s": 1929.3,
+ "regex_per_s": 164.3,
+ "cpu_s": {
+  "self": 40.3,
+  "workers": 63.8
+ },
+ "maxrss_kb": {
+  "self": 21032,
+  "workers_max": 78840
+ },
+ "coverage": [
+  "alternation",
+  "anchor_end",
+  "anchor_start",
+  "backref",
+  "capture_group",
+  "class",
+  "class_range",
+  "counted",
+  "dot",
+  "empty_alt",
+  "escaped_literal",
+  "lazy",
+  "literal",
+  "neg_class",
+  "optional",
+  "plus",
+  "possessive",
+  "star",
+  "word_boundary"
+ ],
+ "unique_div": 15,
+ "unique_div_with_compile": 399,
+ "unique_coarse": 5,
+ "unique_coarse_with_compile": 15,
+ "mr_unique": 0,
+ "mr_unique_only": 0
+}

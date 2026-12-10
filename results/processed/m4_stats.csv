@@ -1,0 +1,25 @@
+ponto,grupo,metric,x,y,p,p_holm,A12_x_gt_y
+n_comum,re (_parser + _compiler),ramos_pct,a,b,6e-05,0.00019,0.0
+n_comum,re (_parser + _compiler),ramos_pct,a,c,6e-05,0.00019,0.0
+n_comum,re (_parser + _compiler),ramos_pct,b,c,1.0,1.0,0.5
+n_comum,re (_parser + _compiler),linhas_pct,a,b,0.00141,0.00422,0.1
+n_comum,re (_parser + _compiler),linhas_pct,a,c,0.00141,0.00422,0.1
+n_comum,re (_parser + _compiler),linhas_pct,b,c,1.0,1.0,0.5
+n_comum,regex (_regex_core),ramos_pct,a,b,6e-05,0.00019,1.0
+n_comum,regex (_regex_core),ramos_pct,a,c,6e-05,0.00019,1.0
+n_comum,regex (_regex_core),ramos_pct,b,c,1.0,1.0,0.5
+n_comum,regex (_regex_core),linhas_pct,a,b,6e-05,0.00019,1.0
+n_comum,regex (_regex_core),linhas_pct,a,c,9e-05,0.00019,1.0
+n_comum,regex (_regex_core),linhas_pct,b,c,0.36812,0.36812,0.55
+total,re (_parser + _compiler),ramos_pct,a,b,6e-05,0.00018,0.0
+total,re (_parser + _compiler),ramos_pct,a,c,6e-05,0.00018,0.0
+total,re (_parser + _compiler),ramos_pct,b,c,1.0,1.0,0.5
+total,re (_parser + _compiler),linhas_pct,a,b,0.00023,0.00069,0.95
+total,re (_parser + _compiler),linhas_pct,a,c,0.00023,0.00069,0.95
+total,re (_parser + _compiler),linhas_pct,b,c,1.0,1.0,0.5
+total,regex (_regex_core),ramos_pct,a,b,6e-05,0.00019,1.0
+total,regex (_regex_core),ramos_pct,a,c,6e-05,0.00019,1.0
+total,regex (_regex_core),ramos_pct,b,c,1.0,1.0,0.5
+total,regex (_regex_core),linhas_pct,a,b,6e-05,0.00019,1.0
+total,regex (_regex_core),linhas_pct,a,c,9e-05,0.00019,1.0
+total,regex (_regex_core),linhas_pct,b,c,0.36812,0.36812,0.55

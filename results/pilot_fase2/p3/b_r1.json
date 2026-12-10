@@ -1,0 +1,177 @@
+{
+ "config": "b",
+ "seed": 2001,
+ "duration": 120.0,
+ "batch": 1,
+ "started_at": 1796174837.922047,
+ "n_regex": 25755,
+ "n_exec": 265954,
+ "supported": {
+  "re": 25755,
+  "regex": 25755,
+  "pcre2": 25755,
+  "re2": 18661,
+  "node": 23122
+ },
+ "valid": {
+  "re": 23628,
+  "regex": 24782,
+  "pcre2": 24771,
+  "re2": 18661,
+  "node": 23122
+ },
+ "n_valid_any": 25739,
+ "n_valid_all": 23573,
+ "raw_div": {
+  "compile": 2166,
+  "match": 2257,
+  "span": 448,
+  "groups": 1297
+ },
+ "t_first_div": 0.662,
+ "t_first_any": 0.495,
+ "timeouts": 5,
+ "rterr": 3,
+ "mr_applied": {
+  "alt_swap": 0,
+  "star_star": 0,
+  "opt_alt": 0,
+  "rep_unroll": 0,
+  "class_alt": 0
+ },
+ "mr_exec": 0,
+ "mr_fail_raw": 0,
+ "mr_fail_only_raw": 0,
+ "timeline": [
+  [
+   10,
+   101,
+   322,
+   2657
+  ],
+  [
+   20,
+   211,
+   634,
+   5223
+  ],
+  [
+   30,
+   262,
+   788,
+   6436
+  ],
+  [
+   40,
+   349,
+   1031,
+   8435
+  ],
+  [
+   50,
+   432,
+   1296,
+   10828
+  ],
+  [
+   60,
+   532,
+   1584,
+   13160
+  ],
+  [
+   70,
+   603,
+   1821,
+   14963
+  ],
+  [
+   80,
+   702,
+   2098,
+   17180
+  ],
+  [
+   90,
+   782,
+   2360,
+   19426
+  ],
+  [
+   100,
+   846,
+   2588,
+   21305
+  ],
+  [
+   110,
+   944,
+   2865,
+   23543
+  ],
+  [
+   120,
+   1040,
+   3154,
+   25755
+  ]
+ ],
+ "worker_restarts": {
+  "re": 2,
+  "regex": 0,
+  "pcre2": 2,
+  "re2": 0,
+  "node": 1
+ },
+ "harness_timeouts": 5,
+ "elapsed": 120.05,
+ "exec_per_s": 2215.4,
+ "regex_per_s": 214.54,
+ "cpu_s": {
+  "self": 69.2,
+  "workers": 131.2
+ },
+ "maxrss_kb": {
+  "self": 27284,
+  "workers_max": 81992
+ },
+ "coverage": [
+  "alternation",
+  "anchor_end",
+  "anchor_start",
+  "atomic",
+  "backref",
+  "capture_group",
+  "class",
+  "class_range",
+  "class_shorthand",
+  "counted",
+  "dot",
+  "empty_alt",
+  "escaped_literal",
+  "inline_flag_i",
+  "lazy",
+  "literal",
+  "lookahead",
+  "lookbehind",
+  "named_backref",
+  "named_group",
+  "neg_class",
+  "neg_lookahead",
+  "neg_lookbehind",
+  "non_word_boundary",
+  "noncap_group",
+  "optional",
+  "plus",
+  "possessive",
+  "shorthand",
+  "star",
+  "word_boundary"
+ ],
+ "unique_div": 1040,
+ "unique_div_with_compile": 3154,
+ "unique_coarse": 16,
+ "unique_coarse_with_compile": 22,
+ "mr_unique": 0,
+ "mr_unique_only": 0
+}

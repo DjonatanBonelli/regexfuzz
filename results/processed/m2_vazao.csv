@@ -1,0 +1,4 @@
+config,exec_per_s_median,exec_per_s_min,exec_per_s_max,cv,regex_per_s_median,cpu_s_median
+a,5357.5,5003.5,5429.9,0.0231,456.0,3429.0
+b,2677.6,2600.2,2766.7,0.02,259.93,3731.6
+c,1373.85,1291.0,1424.9,0.0364,133.32,3616.8

@@ -1,0 +1,15 @@
+id,motor,regex,string,op,rotulo,status,causa
+X01,regex,(a+)*b\1,aaba,fullmatch,suspeita,sem relato encontrado,backref para grupo repetido: o regex fica com a captura de uma iteração anterior
+X02,re,(?:a?a){3}+,aaaa,fullmatch,suspeita,sem relato encontrado,x{n}+ não equivale a (?>x{n}) como diz a documentação do re
+X03,regex,[^\s\S], ,search,suspeita,sem relato encontrado (vizinha de #584 e #632),classe negada que cobre tudo casa qualquer caractere
+X04,node,(?i:x|[a]),A,fullmatch,bug conhecido,nodejs/node#66277 (corrigido no V8 15.4),classe fora da primeira alternativa perde o (?i:)
+X05,pcre2,(?<!.?+)b,b,search,bug conhecido (provável),PCRE2Project/pcre2#1105 (aberto): interpretador e JIT discordam,possessivo ou atômico dentro de lookbehind não tenta o ramo vazio
+X06,re2+node,$,\n,search,dialeto,documentado,$ antes do \n final
+X07,re2,(c*?)*?|_,cc,fullmatch,indeterminado,não documentado,iteração vazia com quantificador preguiçoso no RE2
+X08,regex,\Pc,.,search,indeterminado,fora da gramática (baseline),\pc e \Pc não são complementares no regex
+X09,pcre2,(a|^){0}b,ab,search,suspeita,sem relato encontrado,grupo de captura com {0} e ^ deixa o padrão ancorado (pcre2test /I: anchored)
+X10,regex,(?:a*){1}+a,aa,fullmatch,suspeita,sem relato encontrado,{1}+ possessivo não é atômico no regex
+X11,regex,(?:(?i:_)|[^ab]),A,fullmatch,suspeita,variante não coberta pela correção de mrab-regex#642 (fechada),classe negada vira insensível a caixa ao lado de (?i:c) com c sem caixa
+X12,pcre2,a*(?:b)?+a,aa,fullmatch,bug conhecido,PCRE2Project/pcre2#1100 (aberto),auto-possessificação antes de grupo opcional possessivo
+X13,pcre2,b*(?>|c)b,b,search,suspeita,sem relato encontrado (mecanismo parecido com #1100),auto-possessificação antes de grupo atômico com ramo vazio
+X14,pcre2,(?:z|(?=x)y){0}a,a,search,suspeita,sem relato encontrado (mesma família de X09),lookahead dentro de grupo com {0} define o primeiro caractere (pcre2test /I: first code unit = x)

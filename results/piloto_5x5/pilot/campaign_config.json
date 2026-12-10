@@ -1,0 +1,96 @@
+{
+ "description": "Campanha E9: 3 configura\u00e7\u00f5es x 5 repeti\u00e7\u00f5es x 300 s, no m\u00e1ximo 4 processos em paralelo",
+ "configs": {
+  "a": "baseline aleat\u00f3rio + diferencial",
+  "b": "gram\u00e1tica + diferencial",
+  "c": "gram\u00e1tica + diferencial + metam\u00f3rfico"
+ },
+ "duration_s": 300,
+ "parallel": 4,
+ "runs": [
+  {
+   "config": "a",
+   "rep": 1,
+   "seed": 1001
+  },
+  {
+   "config": "b",
+   "rep": 1,
+   "seed": 2001
+  },
+  {
+   "config": "c",
+   "rep": 1,
+   "seed": 3001
+  },
+  {
+   "config": "a",
+   "rep": 2,
+   "seed": 1002
+  },
+  {
+   "config": "b",
+   "rep": 2,
+   "seed": 2002
+  },
+  {
+   "config": "c",
+   "rep": 2,
+   "seed": 3002
+  },
+  {
+   "config": "a",
+   "rep": 3,
+   "seed": 1003
+  },
+  {
+   "config": "b",
+   "rep": 3,
+   "seed": 2003
+  },
+  {
+   "config": "c",
+   "rep": 3,
+   "seed": 3003
+  },
+  {
+   "config": "a",
+   "rep": 4,
+   "seed": 1004
+  },
+  {
+   "config": "b",
+   "rep": 4,
+   "seed": 2004
+  },
+  {
+   "config": "c",
+   "rep": 4,
+   "seed": 3004
+  },
+  {
+   "config": "a",
+   "rep": 5,
+   "seed": 1005
+  },
+  {
+   "config": "b",
+   "rep": 5,
+   "seed": 2005
+  },
+  {
+   "config": "c",
+   "rep": 5,
+   "seed": 3005
+  }
+ ],
+ "signature": "tipo|motores fora da classe majorit\u00e1ria|recursos l\u00e9xicos (fixada antes da campanha, A9)",
+ "ddmin_sample": {
+  "n": 100,
+  "seed": 99
+ },
+ "triage_sample": {
+  "n": 30,
+  "seed": 7
+ }
+}

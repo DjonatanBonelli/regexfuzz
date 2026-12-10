@@ -1,0 +1,109 @@
+{
+ "config": "b",
+ "seed": 2001,
+ "duration": 30.0,
+ "n_regex": 6436,
+ "n_exec": 66560,
+ "supported": {
+  "re": 6436,
+  "regex": 6436,
+  "pcre2": 6436,
+  "re2": 4689,
+  "node": 5790
+ },
+ "valid": {
+  "re": 5910,
+  "regex": 6184,
+  "pcre2": 6203,
+  "re2": 4689,
+  "node": 5790
+ },
+ "n_valid_any": 6428,
+ "n_valid_all": 5895,
+ "raw_div": {
+  "compile": 533,
+  "match": 493,
+  "span": 110,
+  "groups": 356
+ },
+ "t_first_div": 0.609,
+ "t_first_any": 0.466,
+ "timeouts": 1,
+ "rterr": 3,
+ "mr_applied": {
+  "alt_swap": 0,
+  "star_star": 0,
+  "opt_alt": 0,
+  "rep_unroll": 0,
+  "class_alt": 0
+ },
+ "mr_exec": 0,
+ "mr_fail_raw": 0,
+ "mr_fail_only_raw": 0,
+ "timeline": [
+  [
+   10,
+   93,
+   305
+  ],
+  [
+   20,
+   199,
+   606
+  ],
+  [
+   30,
+   262,
+   788
+  ]
+ ],
+ "worker_restarts": {
+  "re": 0,
+  "regex": 0,
+  "pcre2": 1,
+  "re2": 0,
+  "node": 0
+ },
+ "harness_timeouts": 1,
+ "elapsed": 32.84,
+ "exec_per_s": 2026.8,
+ "coverage": [
+  "alternation",
+  "anchor_end",
+  "anchor_start",
+  "atomic",
+  "backref",
+  "capture_group",
+  "class",
+  "class_range",
+  "class_shorthand",
+  "counted",
+  "dot",
+  "empty_alt",
+  "escaped_literal",
+  "inline_flag_i",
+  "lazy",
+  "literal",
+  "lookahead",
+  "lookbehind",
+  "named_backref",
+  "named_group",
+  "neg_class",
+  "neg_lookahead",
+  "neg_lookbehind",
+  "non_word_boundary",
+  "noncap_group",
+  "optional",
+  "plus",
+  "possessive",
+  "shorthand",
+  "star",
+  "word_boundary"
+ ],
+ "unique_div": 262,
+ "unique_div_with_compile": 788,
+ "unique_coarse": 11,
+ "unique_coarse_with_compile": 17,
+ "mr_unique": 0,
+ "mr_unique_only": 0
+}

@@ -1,0 +1,11 @@
+generator,engine,ok,err,unsupported,valid_rate
+grammar,re,918,82,0,0.918
+grammar,regex,959,41,0,0.959
+grammar,pcre2,960,40,0,0.96
+grammar,re2,738,0,262,1.0
+grammar,node,903,0,97,1.0
+baseline,re,314,686,0,0.314
+baseline,regex,326,674,0,0.326
+baseline,pcre2,319,681,0,0.319
+baseline,re2,316,634,50,0.3326
+baseline,node,321,653,26,0.3296

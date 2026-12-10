@@ -1,0 +1,8 @@
+causa,rotulo,n
+backref para grupo aberto ou não participante,dialeto,44
+iteração vazia de quantificador,dialeto,38
+$ antes do \n final,dialeto,11
+JS zera as capturas a cada iteração,dialeto,3
+"sintaxe {,n} ou {,}",dialeto,2
+classe negada que cobre tudo (regex),suspeita,1
+PCRE2: auto-possessificação antes de grupo opcional possessivo (bug conhecido),suspeita,1

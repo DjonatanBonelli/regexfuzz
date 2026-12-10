@@ -1,0 +1,13 @@
+motor,operador,n,triviais,observaveis,diferencial,metamorfico,crash
+re,AOR,36,3,23,23,8,16
+re,CRP,103,5,69,68,30,41
+re,LCR,11,1,8,8,3,2
+re,NEG,76,8,58,58,17,32
+re,ROR,52,4,40,40,15,21
+re,SDL,22,5,18,17,6,12
+regex,AOR,39,2,24,24,12,13
+regex,CRP,78,5,46,45,16,24
+regex,LCR,18,2,8,8,5,4
+regex,NEG,69,5,54,53,31,21
+regex,ROR,43,3,31,31,16,11
+regex,SDL,53,8,36,34,21,34

@@ -1,0 +1,8402 @@
+[
+ {
+  "id": "re_mut_0001",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 47,
+   "line": 23,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0002",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 53,
+   "line": 35,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0003",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 65,
+   "line": 50,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0004",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 79,
+   "line": 325,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "While not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0005",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 80,
+   "line": 337,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0006",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 91,
+   "line": 394,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0007",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 118,
+   "line": 443,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0008",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 125,
+   "line": 479,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0009",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 134,
+   "line": 532,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0010",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 138,
+   "line": 539,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0011",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 144,
+   "line": 560,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0012",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 146,
+   "line": 568,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0013",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 151,
+   "line": 588,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0014",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 158,
+   "line": 603,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0015",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 171,
+   "line": 768,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0016",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 232,
+   "line": 51,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0017",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 275,
+   "line": 337,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "IsNot->Is",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0018",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 292,
+   "line": 381,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0019",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 319,
+   "line": 399,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Mult->FloorDiv",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0020",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 331,
+   "line": 408,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0021",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 336,
+   "line": 415,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0022",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 345,
+   "line": 430,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Mult->FloorDiv",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0023",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 373,
+   "line": 483,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0024",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 382,
+   "line": 495,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0025",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 391,
+   "line": 530,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Gt->GtE",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0026",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 393,
+   "line": 532,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0027",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 395,
+   "line": 534,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0028",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 399,
+   "line": 537,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0029",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 412,
+   "line": 559,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0030",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 418,
+   "line": 568,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Lt->LtE",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0031",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 425,
+   "line": 577,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0032",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 437,
+   "line": 592,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0033",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 521,
+   "line": 37,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0034",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 541,
+   "line": 50,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0035",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 575,
+   "line": 252,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "256->255",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0036",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 589,
+   "line": 327,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Lt->LtE",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0037",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 590,
+   "line": 328,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Break",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0038",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 614,
+   "line": 352,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "256->257",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0039",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 634,
+   "line": 383,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0040",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 634,
+   "line": 383,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0041",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 635,
+   "line": 383,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "65536->65537",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0042",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 636,
+   "line": 383,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "256->257",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0043",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 662,
+   "line": 398,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0044",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 662,
+   "line": 398,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0045",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 667,
+   "line": 399,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "255->254",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0046",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 694,
+   "line": 416,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0047",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 694,
+   "line": 416,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0048",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 721,
+   "line": 445,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0049",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 739,
+   "line": 458,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0050",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 785,
+   "line": 532,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0051",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 929,
+   "line": 779,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0052",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 985,
+   "line": 63,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0053",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 998,
+   "line": 228,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0054",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1006,
+   "line": 257,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0055",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1026,
+   "line": 333,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0056",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1042,
+   "line": 346,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Lt->LtE",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0057",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1078,
+   "line": 389,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0058",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1085,
+   "line": 392,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0059",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1086,
+   "line": 392,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0060",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1105,
+   "line": 402,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "2->3",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0061",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1133,
+   "line": 430,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0062",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1133,
+   "line": 430,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0063",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1171,
+   "line": 458,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0064",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1182,
+   "line": 476,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Break",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0065",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1213,
+   "line": 490,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0066",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1214,
+   "line": 490,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0067",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1241,
+   "line": 512,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0068",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1255,
+   "line": 539,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0069",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1271,
+   "line": 548,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0070",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1281,
+   "line": 562,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0071",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1456,
+   "line": 63,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0072",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1459,
+   "line": 66,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0073",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1467,
+   "line": 91,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0074",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1468,
+   "line": 105,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0075",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1479,
+   "line": 230,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0076",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1485,
+   "line": 268,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0077",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1512,
+   "line": 340,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0078",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1547,
+   "line": 388,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "FloorDiv->Mult",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0079",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1574,
+   "line": 403,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0080",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1601,
+   "line": 432,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0081",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1645,
+   "line": 464,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0082",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1653,
+   "line": 474,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Break",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0083",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1701,
+   "line": 508,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0084",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1894,
+   "line": 91,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0085",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1909,
+   "line": 127,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0086",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1915,
+   "line": 230,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0087",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1936,
+   "line": 294,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0088",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1938,
+   "line": 297,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Continue",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0089",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1973,
+   "line": 384,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "256->257",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0090",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 1977,
+   "line": 386,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "256->257",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0091",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2001,
+   "line": 418,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0092",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2019,
+   "line": 437,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0093",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2239,
+   "line": 94,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0094",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2275,
+   "line": 127,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0095",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2279,
+   "line": 134,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0096",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2297,
+   "line": 235,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0097",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2319,
+   "line": 271,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0098",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2324,
+   "line": 287,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0099",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2327,
+   "line": 294,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "256->257",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0100",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2528,
+   "line": 74,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "NotIn->In",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0101",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2545,
+   "line": 94,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0102",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2555,
+   "line": 102,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0103",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2585,
+   "line": 118,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Sub->Add",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0104",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2594,
+   "line": 125,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Sub->Add",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0105",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2664,
+   "line": 269,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0106",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2678,
+   "line": 287,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0107",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2882,
+   "line": 111,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "2->3",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0108",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2890,
+   "line": 113,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0109",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 2890,
+   "line": 113,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0110",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3005,
+   "line": 269,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0111",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3021,
+   "line": 284,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0112",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3029,
+   "line": 287,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0113",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3203,
+   "line": 114,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0114",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3231,
+   "line": 122,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0115",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3235,
+   "line": 123,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0116",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3235,
+   "line": 123,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0117",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3250,
+   "line": 126,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0118",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3270,
+   "line": 136,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0119",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3279,
+   "line": 144,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0120",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3279,
+   "line": 144,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0121",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3332,
+   "line": 269,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0122",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3339,
+   "line": 273,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0123",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3567,
+   "line": 157,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0124",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3577,
+   "line": 169,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0125",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3732,
+   "line": 131,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0126",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3782,
+   "line": 174,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0127",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3810,
+   "line": 276,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0128",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3898,
+   "line": 154,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0129",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 3969,
+   "line": 195,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0130",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4102,
+   "line": 178,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0131",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4112,
+   "line": 184,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Sub->Add",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0132",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4118,
+   "line": 187,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Sub->Add",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0133",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4127,
+   "line": 195,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0134",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4128,
+   "line": 196,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0135",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4226,
+   "line": 179,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0136",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4226,
+   "line": 179,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0137",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4236,
+   "line": 183,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0138",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4269,
+   "line": 198,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0139",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4391,
+   "line": 200,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0140",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4393,
+   "line": 204,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Sub->Add",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0141",
+  "engine": "re",
+  "file": "_compiler.py",
+  "site": {
+   "k": 4501,
+   "line": 204,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0142",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 57,
+   "line": 68,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0143",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 61,
+   "line": 73,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "LShift->RShift",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0144",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 93,
+   "line": 318,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0145",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 132,
+   "line": 891,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0146",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 133,
+   "line": 914,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0147",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 135,
+   "line": 919,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0148",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 137,
+   "line": 941,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0149",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 152,
+   "line": 985,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0150",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 245,
+   "line": 68,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0151",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 261,
+   "line": 85,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0152",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 267,
+   "line": 91,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0153",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 274,
+   "line": 104,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0154",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 286,
+   "line": 165,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0155",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 290,
+   "line": 169,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0156",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 307,
+   "line": 234,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0157",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 319,
+   "line": 257,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0158",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 337,
+   "line": 294,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0159",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 342,
+   "line": 300,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0160",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 343,
+   "line": 302,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0161",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 345,
+   "line": 305,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0162",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 368,
+   "line": 376,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0163",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 375,
+   "line": 441,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0164",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 397,
+   "line": 468,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0165",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 436,
+   "line": 528,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0166",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 443,
+   "line": 880,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0167",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 451,
+   "line": 889,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0168",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 467,
+   "line": 941,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0169",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 469,
+   "line": 943,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0170",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 476,
+   "line": 952,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0171",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 503,
+   "line": 985,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0172",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 651,
+   "line": 101,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0173",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 689,
+   "line": 170,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0174",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 726,
+   "line": 237,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0175",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 735,
+   "line": 247,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0176",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 773,
+   "line": 279,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0177",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 775,
+   "line": 288,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0178",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 874,
+   "line": 467,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0179",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 893,
+   "line": 495,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Break",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0180",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 924,
+   "line": 528,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0181",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 958,
+   "line": 907,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0182",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 959,
+   "line": 909,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0183",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1007,
+   "line": 950,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0184",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1010,
+   "line": 953,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0185",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1036,
+   "line": 973,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0186",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1195,
+   "line": 101,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Lt->LtE",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0187",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1196,
+   "line": 101,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "IsNot->Is",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0188",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1265,
+   "line": 184,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0189",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1271,
+   "line": 193,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0190",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1306,
+   "line": 246,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0191",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1319,
+   "line": 254,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0192",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1319,
+   "line": 254,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0193",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1350,
+   "line": 279,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0194",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1355,
+   "line": 287,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Break",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0195",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1379,
+   "line": 305,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0196",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1460,
+   "line": 441,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "2->3",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0197",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1498,
+   "line": 477,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Break",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0198",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1501,
+   "line": 480,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0199",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1508,
+   "line": 494,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0200",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1508,
+   "line": 494,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0201",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1557,
+   "line": 547,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "NotIn->In",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0202",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1559,
+   "line": 550,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0203",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1594,
+   "line": 910,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Break",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0204",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 1887,
+   "line": 186,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0205",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2073,
+   "line": 381,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0206",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2073,
+   "line": 381,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0207",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2074,
+   "line": 381,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "2->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0208",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2102,
+   "line": 402,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0209",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2126,
+   "line": 461,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0210",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2162,
+   "line": 499,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "IsNot->Is",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0211",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2205,
+   "line": 557,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0212",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2209,
+   "line": 626,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0213",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2240,
+   "line": 895,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0214",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2250,
+   "line": 903,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "NotEq->Eq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0215",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2505,
+   "line": 187,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0216",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2505,
+   "line": 187,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0217",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2704,
+   "line": 394,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0218",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 2757,
+   "line": 486,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0219",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3283,
+   "line": 402,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0220",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3327,
+   "line": 499,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0221",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3364,
+   "line": 567,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0222",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3366,
+   "line": 570,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0223",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3368,
+   "line": 572,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0224",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3371,
+   "line": 590,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0225",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3372,
+   "line": 593,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0226",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3373,
+   "line": 599,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0227",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3377,
+   "line": 615,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0228",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3398,
+   "line": 642,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0229",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3400,
+   "line": 644,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0230",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3406,
+   "line": 689,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0231",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3422,
+   "line": 883,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0232",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3802,
+   "line": 420,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0233",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3861,
+   "line": 599,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0234",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3924,
+   "line": 694,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0235",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3948,
+   "line": 857,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0236",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 3950,
+   "line": 862,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0237",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4113,
+   "line": 203,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Mult->FloorDiv",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0238",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4120,
+   "line": 207,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0239",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4128,
+   "line": 211,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0240",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4245,
+   "line": 420,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0241",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4250,
+   "line": 434,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Lt->LtE",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0242",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4251,
+   "line": 435,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0243",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4321,
+   "line": 613,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0244",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4321,
+   "line": 613,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0245",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4353,
+   "line": 634,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0246",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4353,
+   "line": 634,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0247",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4365,
+   "line": 643,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0248",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4375,
+   "line": 649,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0249",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4397,
+   "line": 692,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0250",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4406,
+   "line": 693,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0251",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4406,
+   "line": 693,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0252",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4409,
+   "line": 694,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0253",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4442,
+   "line": 714,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0254",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4442,
+   "line": 714,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0255",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4453,
+   "line": 854,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0256",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4466,
+   "line": 871,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0257",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4616,
+   "line": 210,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0258",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4623,
+   "line": 213,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0259",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4739,
+   "line": 575,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0260",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4740,
+   "line": 575,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0261",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4763,
+   "line": 599,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0262",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4807,
+   "line": 620,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0263",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4812,
+   "line": 621,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0264",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4819,
+   "line": 626,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0265",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4827,
+   "line": 631,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0266",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4827,
+   "line": 631,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0267",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4843,
+   "line": 645,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0268",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4851,
+   "line": 649,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0269",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4859,
+   "line": 672,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0270",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4865,
+   "line": 686,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0271",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4882,
+   "line": 692,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0272",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4882,
+   "line": 692,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0273",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4939,
+   "line": 719,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0274",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 4967,
+   "line": 863,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0275",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5061,
+   "line": 198,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0276",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5070,
+   "line": 204,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0277",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5109,
+   "line": 225,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0278",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5193,
+   "line": 440,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0279",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5254,
+   "line": 610,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0280",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5298,
+   "line": 648,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0281",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5304,
+   "line": 650,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0282",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5315,
+   "line": 659,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "While not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0283",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5326,
+   "line": 674,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0284",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5330,
+   "line": 683,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0285",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5330,
+   "line": 683,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0286",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5386,
+   "line": 727,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0287",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5669,
+   "line": 654,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0288",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5682,
+   "line": 659,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0289",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5683,
+   "line": 660,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0290",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5693,
+   "line": 670,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "GtE->Gt",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0291",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5700,
+   "line": 676,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Lt->LtE",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0292",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 5736,
+   "line": 735,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0293",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 6026,
+   "line": 761,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0294",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 6181,
+   "line": 730,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0295",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 6217,
+   "line": 763,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0296",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 6217,
+   "line": 763,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0297",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 6218,
+   "line": 764,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0298",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 6233,
+   "line": 784,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0299",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 6372,
+   "line": 777,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "re_mut_0300",
+  "engine": "re",
+  "file": "_parser.py",
+  "site": {
+   "k": 6453,
+   "line": 737,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0001",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 347,
+   "line": 163,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0002",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 371,
+   "line": 182,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0003",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 379,
+   "line": 190,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Sub->Add",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0004",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 383,
+   "line": 199,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0005",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 385,
+   "line": 200,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0006",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 387,
+   "line": 201,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0007",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 471,
+   "line": 456,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "While not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0008",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 505,
+   "line": 610,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0009",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 515,
+   "line": 630,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0010",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 595,
+   "line": 947,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0011",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 670,
+   "line": 1153,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0012",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 680,
+   "line": 1184,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0013",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 685,
+   "line": 1197,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0014",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 701,
+   "line": 1243,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0015",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 727,
+   "line": 1368,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0016",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 818,
+   "line": 1583,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "While not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0017",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 860,
+   "line": 1702,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0018",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 882,
+   "line": 1773,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0019",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 920,
+   "line": 1926,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "2->3",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0020",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 922,
+   "line": 1927,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "4->5",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0021",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 924,
+   "line": 1928,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "8->7",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0022",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 924,
+   "line": 1928,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "8->9",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0023",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 928,
+   "line": 1930,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "5->4",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0024",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 928,
+   "line": 1930,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "5->6",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0025",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 935,
+   "line": 1939,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0026",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1352,
+   "line": 4638,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "2->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0027",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1432,
+   "line": 75,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "4096->4097",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0028",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1438,
+   "line": 77,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "32768->32767",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0029",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1441,
+   "line": 79,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "16384->16385",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0030",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1444,
+   "line": 80,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "2->3",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0031",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1447,
+   "line": 81,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "4->3",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0032",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1456,
+   "line": 84,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1024->1025",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0033",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1459,
+   "line": 85,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "16->15",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0034",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1462,
+   "line": 86,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "32->33",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0035",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1468,
+   "line": 88,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "256->255",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0036",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1468,
+   "line": 88,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "256->257",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0037",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1471,
+   "line": 89,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "2048->2047",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0038",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1474,
+   "line": 90,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "64->65",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0039",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1477,
+   "line": 91,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0040",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1606,
+   "line": 167,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0041",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1609,
+   "line": 170,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0042",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1655,
+   "line": 187,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "8->9",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0043",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1705,
+   "line": 205,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0044",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1709,
+   "line": 205,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0045",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1710,
+   "line": 205,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0046",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1719,
+   "line": 209,
+   "in_function": false,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "8->7",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0047",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1734,
+   "line": 304,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "5->6",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0048",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1789,
+   "line": 382,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0049",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1803,
+   "line": 402,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Gt->GtE",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0050",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1903,
+   "line": 586,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0051",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1935,
+   "line": 614,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0052",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1957,
+   "line": 647,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0053",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 1959,
+   "line": 650,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0054",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2083,
+   "line": 861,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0055",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2084,
+   "line": 884,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0056",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2089,
+   "line": 899,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0057",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2090,
+   "line": 902,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0058",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2091,
+   "line": 905,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0059",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2118,
+   "line": 947,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0060",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2126,
+   "line": 963,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0061",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2295,
+   "line": 1173,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0062",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2309,
+   "line": 1193,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0063",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2311,
+   "line": 1197,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0064",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2314,
+   "line": 1202,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0065",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2382,
+   "line": 1342,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0066",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2390,
+   "line": 1350,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0067",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2519,
+   "line": 1526,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0068",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2575,
+   "line": 1585,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0069",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2578,
+   "line": 1597,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0070",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2591,
+   "line": 1611,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0071",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2594,
+   "line": 1615,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0072",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2613,
+   "line": 1644,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0073",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2615,
+   "line": 1648,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0074",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2654,
+   "line": 1702,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0075",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2661,
+   "line": 1710,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0076",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2685,
+   "line": 1732,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0077",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2685,
+   "line": 1732,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0078",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2821,
+   "line": 1964,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0079",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2841,
+   "line": 1994,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0080",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2847,
+   "line": 2003,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0081",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2859,
+   "line": 2021,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0082",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2864,
+   "line": 2029,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0083",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2870,
+   "line": 2039,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0084",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2881,
+   "line": 2052,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0085",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2898,
+   "line": 2073,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0086",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2916,
+   "line": 2097,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0087",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2917,
+   "line": 2099,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0088",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2920,
+   "line": 2103,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0089",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2931,
+   "line": 2119,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0090",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2942,
+   "line": 2137,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0091",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2962,
+   "line": 2188,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0092",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 2986,
+   "line": 2230,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0093",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3009,
+   "line": 2285,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0094",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3028,
+   "line": 2343,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0095",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3073,
+   "line": 2489,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0096",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3093,
+   "line": 2533,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0097",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3095,
+   "line": 2536,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0098",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3146,
+   "line": 2630,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0099",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3148,
+   "line": 2633,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0100",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3155,
+   "line": 2647,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0101",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3156,
+   "line": 2652,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0102",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3167,
+   "line": 2671,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0103",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3348,
+   "line": 2976,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0104",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3361,
+   "line": 2996,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0105",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3377,
+   "line": 3030,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0106",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3391,
+   "line": 3054,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0107",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3415,
+   "line": 3098,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0108",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3421,
+   "line": 3107,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0109",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3435,
+   "line": 3131,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0110",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3436,
+   "line": 3132,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0111",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3438,
+   "line": 3135,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0112",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3439,
+   "line": 3138,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0113",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3490,
+   "line": 3207,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0114",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3495,
+   "line": 3215,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0115",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3501,
+   "line": 3227,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0116",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3567,
+   "line": 3325,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0117",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3589,
+   "line": 3361,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0118",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3590,
+   "line": 3363,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0119",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3601,
+   "line": 3381,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0120",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3636,
+   "line": 3450,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0121",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3644,
+   "line": 3464,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0122",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3657,
+   "line": 3491,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0123",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3664,
+   "line": 3503,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0124",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3686,
+   "line": 3541,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0125",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3701,
+   "line": 3589,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0126",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3711,
+   "line": 3608,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0127",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3721,
+   "line": 3627,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0128",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3723,
+   "line": 3635,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0129",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3757,
+   "line": 3730,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0130",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3796,
+   "line": 3811,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0131",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3863,
+   "line": 3969,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0132",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3866,
+   "line": 3973,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0133",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3923,
+   "line": 4071,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0134",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3924,
+   "line": 4073,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0135",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3931,
+   "line": 4085,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0136",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3960,
+   "line": 4138,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0137",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3980,
+   "line": 4244,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0138",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 3999,
+   "line": 4392,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0139",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4017,
+   "line": 4415,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0140",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4018,
+   "line": 4426,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0141",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4021,
+   "line": 4437,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0142",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4053,
+   "line": 4501,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0143",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4055,
+   "line": 4505,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0144",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4205,
+   "line": 53,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0145",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4309,
+   "line": 170,
+   "in_function": false,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0146",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4344,
+   "line": 190,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0147",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4456,
+   "line": 382,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0148",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4467,
+   "line": 392,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0149",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4468,
+   "line": 395,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0150",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4533,
+   "line": 459,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0151",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4547,
+   "line": 470,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0152",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4613,
+   "line": 605,
+   "in_function": false,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0153",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4635,
+   "line": 624,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "IsNot->Is",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0154",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4863,
+   "line": 887,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0155",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4867,
+   "line": 893,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0156",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 4871,
+   "line": 899,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0157",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 5174,
+   "line": 1170,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0158",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 5282,
+   "line": 1279,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0159",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 5471,
+   "line": 1514,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0160",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 5549,
+   "line": 1580,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0161",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 5621,
+   "line": 1644,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0162",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 5700,
+   "line": 1708,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "2->3",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0163",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 5703,
+   "line": 1710,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0164",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 5771,
+   "line": 1775,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0165",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 5932,
+   "line": 1960,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0166",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6026,
+   "line": 2049,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0167",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6035,
+   "line": 2058,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0168",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6202,
+   "line": 2225,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0169",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6203,
+   "line": 2227,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0170",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6250,
+   "line": 2278,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0171",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6254,
+   "line": 2282,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0172",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6259,
+   "line": 2289,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "While not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0173",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6261,
+   "line": 2295,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0174",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6289,
+   "line": 2330,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "While not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0175",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6302,
+   "line": 2349,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0176",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6510,
+   "line": 2611,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0177",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6895,
+   "line": 3036,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "IfExp not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0178",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6898,
+   "line": 3039,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0179",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6902,
+   "line": 3043,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0180",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6904,
+   "line": 3045,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Mult->FloorDiv",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0181",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 6920,
+   "line": 3063,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0182",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7089,
+   "line": 3218,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0183",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7101,
+   "line": 3234,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0184",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7266,
+   "line": 3360,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0185",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7346,
+   "line": 3414,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0186",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7348,
+   "line": 3419,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0187",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7365,
+   "line": 3443,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0188",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7367,
+   "line": 3445,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0189",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7436,
+   "line": 3500,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0190",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7489,
+   "line": 3549,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0191",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7513,
+   "line": 3601,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0192",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7515,
+   "line": 3605,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0193",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7542,
+   "line": 3628,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0194",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7543,
+   "line": 3631,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0195",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7604,
+   "line": 3722,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0196",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7673,
+   "line": 3781,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0197",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7675,
+   "line": 3785,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0198",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7693,
+   "line": 3817,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0199",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7875,
+   "line": 3972,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0200",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7877,
+   "line": 3974,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitOr->BitAnd",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0201",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7886,
+   "line": 3982,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0202",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7892,
+   "line": 3991,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0203",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7949,
+   "line": 4040,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0204",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7961,
+   "line": 4054,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0205",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 7973,
+   "line": 4068,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0206",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8049,
+   "line": 4145,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0207",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8126,
+   "line": 4349,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0208",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8168,
+   "line": 4402,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0209",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8195,
+   "line": 4422,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0210",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8196,
+   "line": 4426,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0211",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8210,
+   "line": 4446,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0212",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8262,
+   "line": 4512,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0213",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8270,
+   "line": 4517,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0214",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8723,
+   "line": 471,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0215",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8725,
+   "line": 474,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Break",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0216",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 8841,
+   "line": 634,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0217",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 9124,
+   "line": 902,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0218",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 9172,
+   "line": 937,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0219",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 9459,
+   "line": 1142,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0220",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 9955,
+   "line": 1590,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0221",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10459,
+   "line": 2003,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0222",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10589,
+   "line": 2133,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0223",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10637,
+   "line": 2188,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0224",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10744,
+   "line": 2282,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0225",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10788,
+   "line": 2322,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Gt->GtE",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0226",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10805,
+   "line": 2335,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0227",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10882,
+   "line": 2436,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "And->Or",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0228",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10883,
+   "line": 2437,
+   "in_function": true,
+   "op": "SDL",
+   "sub": 0,
+   "desc": "del Return",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0229",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10885,
+   "line": 2441,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0230",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 10917,
+   "line": 2492,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0231",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 11126,
+   "line": 2647,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0232",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 11494,
+   "line": 3025,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0233",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 11504,
+   "line": 3036,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0234",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 11739,
+   "line": 3230,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0235",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 12250,
+   "line": 3550,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0236",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 12281,
+   "line": 3601,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "NotIn->In",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0237",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 12322,
+   "line": 3646,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0238",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 12488,
+   "line": 3785,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "NotEq->Eq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0239",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 12513,
+   "line": 3817,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0240",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 12782,
+   "line": 3941,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0241",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 12800,
+   "line": 3958,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0242",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 12804,
+   "line": 3961,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0243",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 12967,
+   "line": 4073,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0244",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 13144,
+   "line": 4272,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "While not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0245",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 13180,
+   "line": 4352,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0246",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 13209,
+   "line": 4395,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0247",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 13275,
+   "line": 4435,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0248",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 13280,
+   "line": 4445,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0249",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 13342,
+   "line": 4505,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0250",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 13807,
+   "line": 478,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0251",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 13863,
+   "line": 586,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0252",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 13863,
+   "line": 586,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0253",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 14604,
+   "line": 1285,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0254",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 15511,
+   "line": 2195,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0255",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 15556,
+   "line": 2238,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0256",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 15642,
+   "line": 2325,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0257",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 15781,
+   "line": 2493,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0258",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17081,
+   "line": 3491,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0259",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17146,
+   "line": 3560,
+   "in_function": true,
+   "op": "LCR",
+   "sub": 0,
+   "desc": "Or->And",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0260",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17374,
+   "line": 3781,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0261",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17402,
+   "line": 3811,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0262",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17598,
+   "line": 3956,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0263",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17601,
+   "line": 3956,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0264",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17611,
+   "line": 3962,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0265",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17657,
+   "line": 3993,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0266",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17876,
+   "line": 4191,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0267",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17933,
+   "line": 4272,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0268",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 17934,
+   "line": 4273,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "Add->Sub",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0269",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 18019,
+   "line": 4395,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0270",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 18041,
+   "line": 4417,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0271",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 18041,
+   "line": 4417,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0272",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 18072,
+   "line": 4435,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0273",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 18133,
+   "line": 4502,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0274",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 18346,
+   "line": 49,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0275",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 18886,
+   "line": 1282,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0276",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 18891,
+   "line": 1288,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0277",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 19180,
+   "line": 1776,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "1->0",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0278",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 19180,
+   "line": 1776,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0279",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 21508,
+   "line": 4418,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Is->IsNot",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0280",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 21509,
+   "line": 4418,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "NotIn->In",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0281",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 21779,
+   "line": 493,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0282",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 22038,
+   "line": 1769,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "16->15",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0283",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 23195,
+   "line": 3608,
+   "in_function": true,
+   "op": "CRP",
+   "sub": -1,
+   "desc": "0->-1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0284",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 23198,
+   "line": 3613,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "1->2",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0285",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 23861,
+   "line": 493,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0286",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 24660,
+   "line": 3963,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0287",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 24677,
+   "line": 3994,
+   "in_function": true,
+   "op": "CRP",
+   "sub": 1,
+   "desc": "0->1",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0288",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 24914,
+   "line": 489,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0289",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 24921,
+   "line": 496,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0290",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 24940,
+   "line": 1291,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "Eq->NotEq",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0291",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 25467,
+   "line": 1302,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0292",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 25469,
+   "line": 1318,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0293",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 25470,
+   "line": 1325,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0294",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 25474,
+   "line": 1333,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0295",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 25709,
+   "line": 517,
+   "in_function": true,
+   "op": "ROR",
+   "sub": 0,
+   "desc": "In->NotIn",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0296",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 25734,
+   "line": 1306,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0297",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 25738,
+   "line": 1320,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0298",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 25848,
+   "line": 513,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0299",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 25988,
+   "line": 1310,
+   "in_function": true,
+   "op": "NEG",
+   "sub": 0,
+   "desc": "If not(cond)",
+   "covered": true
+  }
+ },
+ {
+  "id": "regex_mut_0300",
+  "engine": "regex",
+  "file": "_regex_core.py",
+  "site": {
+   "k": 26104,
+   "line": 1310,
+   "in_function": true,
+   "op": "AOR",
+   "sub": 0,
+   "desc": "BitAnd->BitOr",
+   "covered": true
+  }
+ }
+]

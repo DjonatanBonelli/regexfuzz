@@ -1,0 +1,31 @@
+{
+ "n": 100,
+ "concordam": 95,
+ "discordancias": [
+  {
+   "id": "T010",
+   "manual": "iteração vazia de quantificador",
+   "regra": "direção do lookbehind nas capturas"
+  },
+  {
+   "id": "T014",
+   "manual": "JS zera as capturas a cada iteração",
+   "regra": "iteração vazia de quantificador"
+  },
+  {
+   "id": "T043",
+   "manual": "iteração vazia de quantificador",
+   "regra": "backref para grupo aberto ou não participante"
+  },
+  {
+   "id": "T057",
+   "manual": "iteração vazia de quantificador",
+   "regra": "backref para grupo aberto ou não participante"
+  },
+  {
+   "id": "T070",
+   "manual": "backref para grupo aberto ou não participante",
+   "regra": "direção do lookbehind nas capturas"
+  }
+ ]
+}

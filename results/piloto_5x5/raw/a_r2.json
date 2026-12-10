@@ -1,0 +1,234 @@
+{
+ "config": "a",
+ "seed": 1002,
+ "duration": 300.0,
+ "n_regex": 80138,
+ "n_exec": 941290,
+ "supported": {
+  "re": 80138,
+  "regex": 80138,
+  "pcre2": 80138,
+  "re2": 75011,
+  "node": 77873
+ },
+ "valid": {
+  "re": 26897,
+  "regex": 28340,
+  "pcre2": 27146,
+  "re2": 27463,
+  "node": 27651
+ },
+ "n_valid_any": 29270,
+ "n_valid_all": 26845,
+ "raw_div": {
+  "compile": 2425,
+  "match": 85,
+  "span": 121,
+  "groups": 0
+ },
+ "t_first_div": 1.215,
+ "t_first_any": 0.822,
+ "timeouts": 0,
+ "rterr": 0,
+ "mr_applied": {
+  "alt_swap": 0,
+  "star_star": 0,
+  "opt_alt": 0,
+  "rep_unroll": 0,
+  "class_alt": 0
+ },
+ "mr_exec": 0,
+ "mr_fail_raw": 0,
+ "mr_fail_only_raw": 0,
+ "timeline": [
+  [
+   10,
+   3,
+   77
+  ],
+  [
+   20,
+   4,
+   146
+  ],
+  [
+   30,
+   8,
+   202
+  ],
+  [
+   40,
+   11,
+   251
+  ],
+  [
+   50,
+   12,
+   307
+  ],
+  [
+   60,
+   13,
+   347
+  ],
+  [
+   70,
+   15,
+   394
+  ],
+  [
+   80,
+   15,
+   440
+  ],
+  [
+   90,
+   16,
+   479
+  ],
+  [
+   100,
+   17,
+   513
+  ],
+  [
+   110,
+   19,
+   556
+  ],
+  [
+   120,
+   21,
+   593
+  ],
+  [
+   130,
+   24,
+   620
+  ],
+  [
+   140,
+   26,
+   655
+  ],
+  [
+   150,
+   26,
+   698
+  ],
+  [
+   160,
+   28,
+   730
+  ],
+  [
+   170,
+   29,
+   766
+  ],
+  [
+   180,
+   31,
+   797
+  ],
+  [
+   190,
+   31,
+   825
+  ],
+  [
+   200,
+   31,
+   849
+  ],
+  [
+   210,
+   31,
+   877
+  ],
+  [
+   220,
+   32,
+   898
+  ],
+  [
+   230,
+   33,
+   924
+  ],
+  [
+   240,
+   34,
+   961
+  ],
+  [
+   250,
+   36,
+   995
+  ],
+  [
+   260,
+   37,
+   1017
+  ],
+  [
+   270,
+   39,
+   1044
+  ],
+  [
+   280,
+   42,
+   1070
+  ],
+  [
+   290,
+   42,
+   1097
+  ],
+  [
+   300,
+   44,
+   1133
+  ]
+ ],
+ "worker_restarts": {
+  "re": 0,
+  "regex": 0,
+  "pcre2": 0,
+  "re2": 0,
+  "node": 0
+ },
+ "harness_timeouts": 0,
+ "elapsed": 300.05,
+ "exec_per_s": 3137.1,
+ "coverage": [
+  "alternation",
+  "anchor_end",
+  "anchor_start",
+  "atomic",
+  "backref",
+  "capture_group",
+  "class",
+  "class_range",
+  "counted",
+  "dot",
+  "empty_alt",
+  "escaped_literal",
+  "lazy",
+  "literal",
+  "neg_class",
+  "neg_lookahead",
+  "optional",
+  "plus",
+  "possessive",
+  "star",
+  "word_boundary"
+ ],
+ "unique_div": 44,
+ "unique_div_with_compile": 1133,
+ "unique_coarse": 5,
+ "unique_coarse_with_compile": 18,
+ "mr_unique": 0,
+ "mr_unique_only": 0
+}

@@ -1,0 +1,601 @@
+600 mutantes a avaliar (0 já feitos), 4 processos
+[     5s] 1/600 re_mut_0002 NEG If not(cond) triv=False D=False M=False C=False 4.5s 
+[     5s] 2/600 re_mut_0003 NEG If not(cond) triv=False D=True M=False C=True 4.5s 
+[     5s] 3/600 re_mut_0004 NEG While not(cond) triv=False D=True M=False C=False 4.8s 
+[     5s] 4/600 re_mut_0001 AOR BitOr->BitAnd triv=False D=False M=False C=False 5.0s 
+[     9s] 5/600 re_mut_0008 SDL del Return triv=False D=True M=True C=True 3.8s 
+[    10s] 6/600 re_mut_0005 NEG If not(cond) triv=False D=True M=False C=True 4.9s 
+[    10s] 7/600 re_mut_0006 AOR Add->Sub triv=False D=True M=False C=True 5.1s 
+[    11s] 8/600 re_mut_0007 NEG If not(cond) triv=False D=True M=False C=False 5.3s 
+[    15s] 9/600 re_mut_0011 NEG If not(cond) triv=True D=True M=False C=True 4.4s 
+[    15s] 10/600 re_mut_0009 NEG If not(cond) triv=False D=False M=False C=False 5.8s 
+[    16s] 11/600 re_mut_0010 NEG If not(cond) triv=False D=False M=False C=False 5.6s 
+[    16s] 12/600 re_mut_0012 NEG If not(cond) triv=True D=True M=False C=False 5.0s 
+[    16s] 13/600 re_mut_0015 NEG If not(cond) triv=None D=None M=None C=None 0.3s JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+[    18s] 14/600 re_mut_0013 SDL del Return triv=True D=True M=False C=True 2.9s 
+[    18s] 15/600 re_mut_0014 SDL del Return triv=True D=True M=False C=True 2.8s 
+[    21s] 16/600 re_mut_0019 AOR Mult->FloorDiv triv=True D=True M=False C=True 3.2s 
+[    21s] 17/600 re_mut_0016 NEG If not(cond) triv=False D=False M=False C=False 5.3s 
+[    21s] 18/600 re_mut_0017 ROR IsNot->Is triv=False D=True M=False C=True 5.4s 
+[    23s] 19/600 re_mut_0018 CRP 0->-1 triv=False D=True M=False C=True 5.8s 
+[    27s] 20/600 re_mut_0022 AOR Mult->FloorDiv triv=True D=True M=True C=True 5.7s 
+[    27s] 21/600 re_mut_0020 ROR Eq->NotEq triv=False D=True M=False C=True 6.0s 
+[    27s] 22/600 re_mut_0021 SDL del Return triv=False D=True M=True C=False 6.0s 
+[    30s] 23/600 re_mut_0023 NEG If not(cond) triv=False D=False M=False C=False 6.2s 
+[    33s] 24/600 re_mut_0025 ROR Gt->GtE triv=False D=False M=False C=False 6.1s 
+[    33s] 25/600 re_mut_0024 NEG If not(cond) triv=False D=False M=False C=False 6.2s 
+[    33s] 26/600 re_mut_0026 ROR Eq->NotEq triv=False D=False M=False C=False 6.2s 
+[    36s] 27/600 re_mut_0027 SDL del Return triv=False D=False M=False C=False 6.1s 
+[    39s] 28/600 re_mut_0029 CRP 0->1 triv=False D=True M=True C=True 5.7s 
+[    39s] 29/600 re_mut_0028 CRP 0->1 triv=False D=False M=False C=False 5.9s 
+[    39s] 30/600 re_mut_0030 ROR Lt->LtE triv=False D=False M=False C=False 6.0s 
+[    41s] 31/600 re_mut_0031 NEG If not(cond) triv=True D=True M=True C=True 5.2s 
+[    45s] 32/600 re_mut_0033 AOR BitOr->BitAnd triv=False D=True M=False C=False 5.6s 
+[    45s] 33/600 re_mut_0032 AOR BitOr->BitAnd triv=False D=False M=False C=False 5.9s 
+[    46s] 34/600 re_mut_0034 AOR BitAnd->BitOr triv=False D=True M=False C=False 6.5s 
+[    47s] 35/600 re_mut_0035 CRP 256->255 triv=False D=True M=False C=True 6.0s 
+[    51s] 36/600 re_mut_0036 ROR Lt->LtE triv=False D=False M=False C=False 6.6s 
+[    52s] 37/600 re_mut_0037 SDL del Break triv=False D=False M=False C=False 7.0s 
+[    52s] 38/600 re_mut_0038 CRP 256->257 triv=False D=True M=False C=True 6.6s 
+[    54s] 39/600 re_mut_0039 CRP 0->-1 triv=False D=True M=False C=True 6.8s 
+[    57s] 40/600 re_mut_0043 CRP 1->0 triv=True D=True M=False C=True 3.8s 
+[    58s] 41/600 re_mut_0040 CRP 0->1 triv=False D=True M=False C=True 6.9s 
+[    59s] 42/600 re_mut_0041 CRP 65536->65537 triv=False D=True M=False C=True 6.9s 
+[    59s] 43/600 re_mut_0042 CRP 256->257 triv=False D=True M=False C=True 6.8s 
+[    62s] 44/600 re_mut_0044 CRP 1->2 triv=False D=True M=False C=True 4.9s 
+[    63s] 45/600 re_mut_0047 CRP 0->1 triv=False D=True M=True C=True 4.1s 
+[    64s] 46/600 re_mut_0045 CRP 255->254 triv=False D=True M=False C=True 5.6s 
+[    64s] 47/600 re_mut_0046 CRP 0->-1 triv=False D=False M=False C=False 5.6s 
+[    68s] 48/600 re_mut_0048 AOR BitAnd->BitOr triv=False D=False M=False C=False 5.6s 
+[    69s] 49/600 re_mut_0049 NEG If not(cond) triv=False D=False M=False C=False 6.0s 
+[    70s] 50/600 re_mut_0050 CRP 0->-1 triv=False D=False M=False C=False 5.9s 
+[    70s] 51/600 re_mut_0051 AOR BitOr->BitAnd triv=False D=False M=False C=False 6.3s 
+[    74s] 52/600 re_mut_0052 NEG If not(cond) triv=False D=False M=False C=False 5.8s 
+[    75s] 53/600 re_mut_0053 ROR Is->IsNot triv=False D=True M=True C=True 5.5s 
+[    75s] 54/600 re_mut_0054 NEG If not(cond) triv=False D=True M=False C=True 5.5s 
+[    76s] 55/600 re_mut_0055 CRP 0->1 triv=False D=False M=False C=False 6.0s 
+[    80s] 56/600 re_mut_0056 ROR Lt->LtE triv=False D=False M=False C=False 5.9s 
+[    81s] 57/600 re_mut_0057 CRP 1->0 triv=False D=True M=False C=True 5.9s 
+[    81s] 58/600 re_mut_0058 CRP 0->-1 triv=False D=True M=False C=True 6.0s 
+[    82s] 59/600 re_mut_0059 CRP 0->1 triv=False D=True M=False C=True 5.9s 
+[    86s] 60/600 re_mut_0060 CRP 2->3 triv=False D=True M=False C=True 5.9s 
+[    86s] 61/600 re_mut_0062 CRP 0->1 triv=True D=True M=True C=True 5.2s 
+[    88s] 62/600 re_mut_0063 LCR And->Or triv=True D=True M=True C=True 5.5s 
+[    93s] 63/600 re_mut_0065 AOR BitAnd->BitOr triv=False D=False M=False C=False 6.6s 
+[    95s] 64/600 re_mut_0066 AOR BitAnd->BitOr triv=False D=False M=False C=False 6.9s 
+[   100s] 65/600 re_mut_0067 NEG If not(cond) triv=False D=True M=True C=True 6.9s 
+[   102s] 66/600 re_mut_0068 AOR BitAnd->BitOr triv=False D=False M=False C=False 7.0s 
+[   105s] 67/600 re_mut_0064 SDL del Break triv=False D=True M=False C=True 19.5s 
+[   107s] 68/600 re_mut_0069 NEG If not(cond) triv=False D=False M=False C=False 6.8s 
+[   108s] 69/600 re_mut_0070 ROR Is->IsNot triv=False D=True M=False C=False 6.2s 
+[   110s] 70/600 re_mut_0071 AOR BitAnd->BitOr triv=False D=False M=False C=False 5.2s 
+[   111s] 71/600 re_mut_0072 NEG If not(cond) triv=False D=True M=False C=False 4.8s 
+[   115s] 72/600 re_mut_0074 ROR Is->IsNot triv=False D=True M=True C=False 4.3s 
+[   115s] 73/600 re_mut_0061 CRP 0->-1 triv=True D=True M=True C=True 33.9s 
+[   116s] 74/600 re_mut_0075 LCR Or->And triv=False D=True M=False C=False 4.7s 
+[   119s] 75/600 re_mut_0076 NEG If not(cond) triv=False D=True M=False C=True 4.8s 
+[   120s] 76/600 re_mut_0077 CRP 1->0 triv=False D=False M=False C=False 5.3s 
+[   120s] 77/600 re_mut_0073 NEG If not(cond) triv=False D=True M=False C=True 12.4s 
+[   121s] 78/600 re_mut_0078 AOR FloorDiv->Mult triv=False D=True M=False C=True 5.3s 
+[   125s] 79/600 re_mut_0079 CRP 0->1 triv=False D=False M=False C=False 5.3s 
+[   125s] 80/600 re_mut_0080 CRP 1->0 triv=False D=False M=False C=False 5.3s 
+[   126s] 81/600 re_mut_0081 LCR And->Or triv=False D=False M=False C=False 5.3s 
+[   127s] 82/600 re_mut_0082 SDL del Break triv=False D=True M=False C=False 5.4s 
+[   129s] 83/600 re_mut_0085 NEG If not(cond) triv=False D=True M=True C=True 3.9s 
+[   130s] 84/600 re_mut_0083 SDL del Return triv=False D=True M=False C=False 5.2s 
+[   131s] 85/600 re_mut_0086 ROR Is->IsNot triv=False D=True M=False C=True 4.3s 
+[   135s] 86/600 re_mut_0087 ROR Eq->NotEq triv=False D=False M=False C=False 5.2s 
+[   135s] 87/600 re_mut_0088 SDL del Continue triv=False D=False M=False C=False 5.0s 
+[   136s] 88/600 re_mut_0089 CRP 256->257 triv=False D=True M=False C=True 5.3s 
+[   137s] 89/600 re_mut_0084 ROR Eq->NotEq triv=False D=True M=False C=True 11.9s 
+[   140s] 90/600 re_mut_0090 CRP 256->257 triv=False D=False M=False C=False 5.3s 
+[   140s] 91/600 re_mut_0091 CRP 0->-1 triv=False D=False M=False C=False 5.3s 
+[   142s] 92/600 re_mut_0093 LCR And->Or triv=False D=True M=False C=False 5.2s 
+[   144s] 93/600 re_mut_0094 ROR Is->IsNot triv=False D=True M=True C=True 3.9s 
+[   145s] 94/600 re_mut_0095 NEG If not(cond) triv=False D=True M=False C=True 4.9s 
+[   147s] 95/600 re_mut_0096 ROR Is->IsNot triv=False D=True M=False C=True 4.7s 
+[   147s] 96/600 re_mut_0092 CRP 1->0 triv=False D=True M=True C=True 11.1s 
+[   149s] 97/600 re_mut_0097 NEG If not(cond) triv=False D=False M=False C=False 5.4s 
+[   150s] 98/600 re_mut_0098 NEG If not(cond) triv=False D=True M=False C=False 5.4s 
+[   152s] 99/600 re_mut_0099 CRP 256->257 triv=False D=False M=False C=False 5.3s 
+[   152s] 100/600 re_mut_0100 ROR NotIn->In triv=False D=True M=False C=True 5.0s 
+[   155s] 101/600 re_mut_0101 AOR BitAnd->BitOr triv=False D=False M=False C=False 5.3s 
+[   156s] 102/600 re_mut_0102 CRP 0->-1 triv=False D=False M=False C=False 5.2s 
+[   157s] 103/600 re_mut_0103 AOR Sub->Add triv=False D=True M=True C=True 4.1s 
+[   157s] 104/600 re_mut_0104 AOR Sub->Add triv=False D=True M=True C=True 4.4s 
+[   160s] 105/600 re_mut_0105 AOR Add->Sub triv=False D=True M=False C=False 5.2s 
+[   160s] 106/600 re_mut_0107 CRP 2->3 triv=False D=True M=True C=True 3.9s 
+[   161s] 107/600 re_mut_0106 LCR And->Or triv=False D=True M=False C=False 5.4s 
+[   162s] 108/600 re_mut_0108 CRP 0->-1 triv=False D=False M=False C=False 5.3s 
+[   165s] 109/600 re_mut_0109 CRP 0->1 triv=False D=False M=False C=False 5.3s 
+[   166s] 110/600 re_mut_0110 CRP 1->2 triv=False D=False M=False C=False 5.4s 
+[   166s] 111/600 re_mut_0111 CRP 1->2 triv=False D=True M=True C=False 5.2s 
+[   167s] 112/600 re_mut_0112 ROR In->NotIn triv=False D=True M=False C=False 5.3s 
+[   170s] 113/600 re_mut_0113 CRP 0->1 triv=False D=True M=True C=False 4.9s 
+[   170s] 114/600 re_mut_0114 CRP 0->-1 triv=False D=True M=True C=True 4.6s 
+[   171s] 115/600 re_mut_0115 CRP 1->0 triv=False D=True M=True C=False 4.9s 
+[   172s] 116/600 re_mut_0116 CRP 1->2 triv=False D=True M=True C=True 4.6s 
+[   174s] 117/600 re_mut_0117 CRP 1->0 triv=False D=True M=True C=True 4.5s 
+[   175s] 118/600 re_mut_0118 AOR Add->Sub triv=False D=True M=False C=True 4.9s 
+[   176s] 119/600 re_mut_0119 CRP 0->-1 triv=False D=False M=False C=False 5.2s 
+[   177s] 120/600 re_mut_0120 CRP 0->1 triv=False D=False M=False C=False 5.2s 
+[   180s] 121/600 re_mut_0121 CRP 1->2 triv=False D=False M=False C=False 5.2s 
+[   180s] 122/600 re_mut_0122 CRP 1->0 triv=False D=True M=False C=False 5.3s 
+[   182s] 123/600 re_mut_0123 NEG If not(cond) triv=False D=True M=False C=False 5.1s 
+[   183s] 124/600 re_mut_0124 NEG If not(cond) triv=False D=False M=False C=False 5.4s 
+[   185s] 125/600 re_mut_0125 CRP 1->2 triv=False D=True M=False C=True 4.9s 
+[   185s] 126/600 re_mut_0126 ROR Is->IsNot triv=False D=True M=True C=True 4.4s 
+[   187s] 127/600 re_mut_0127 CRP 1->0 triv=False D=False M=False C=False 5.2s 
+[   188s] 128/600 re_mut_0128 CRP 0->1 triv=False D=True M=False C=False 5.2s 
+[   189s] 129/600 re_mut_0130 CRP 1->0 triv=False D=True M=True C=True 4.4s 
+[   190s] 130/600 re_mut_0129 NEG If not(cond) triv=False D=True M=False C=False 5.2s 
+[   191s] 131/600 re_mut_0131 AOR Sub->Add triv=False D=True M=True C=True 4.5s 
+[   192s] 132/600 re_mut_0132 AOR Sub->Add triv=False D=True M=True C=True 4.6s 
+[   194s] 133/600 re_mut_0133 ROR Is->IsNot triv=False D=True M=False C=False 5.3s 
+[   195s] 134/600 re_mut_0134 NEG If not(cond) triv=False D=True M=False C=False 5.3s 
+[   197s] 135/600 re_mut_0135 CRP 0->-1 triv=False D=False M=False C=False 5.3s 
+[   198s] 136/600 re_mut_0136 CRP 0->1 triv=False D=False M=False C=False 5.2s 
+[   200s] 137/600 re_mut_0137 CRP 0->1 triv=False D=False M=False C=False 5.3s 
+[   200s] 138/600 re_mut_0138 NEG If not(cond) triv=False D=False M=False C=False 5.3s 
+[   202s] 139/600 re_mut_0139 NEG If not(cond) triv=False D=False M=False C=False 5.4s 
+[   203s] 140/600 re_mut_0140 AOR Sub->Add triv=False D=True M=False C=True 5.3s 
+[   205s] 141/600 re_mut_0141 CRP 1->2 triv=False D=True M=False C=True 5.4s 
+[   206s] 142/600 re_mut_0142 AOR BitOr->BitAnd triv=False D=False M=False C=False 5.4s 
+[   207s] 143/600 re_mut_0143 AOR LShift->RShift triv=False D=True M=False C=False 5.5s 
+[   208s] 144/600 re_mut_0144 NEG If not(cond) triv=False D=True M=False C=False 5.1s 
+[   210s] 145/600 re_mut_0145 NEG If not(cond) triv=False D=True M=False C=True 4.9s 
+[   210s] 146/600 re_mut_0149 NEG If not(cond) triv=None D=None M=None C=None 0.3s JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+[   211s] 147/600 re_mut_0146 NEG If not(cond) triv=False D=True M=False C=False 4.9s 
+[   212s] 148/600 re_mut_0147 NEG If not(cond) triv=False D=True M=False C=False 4.9s 
+[   213s] 149/600 re_mut_0148 NEG If not(cond) triv=False D=True M=False C=False 4.8s 
+[   214s] 150/600 re_mut_0151 SDL del Return triv=True D=True M=False C=True 3.0s 
+[   216s] 151/600 re_mut_0150 AOR BitOr->BitAnd triv=False D=False M=False C=False 5.3s 
+[   217s] 152/600 re_mut_0154 SDL del Return triv=True D=True M=False C=True 3.0s 
+[   218s] 153/600 re_mut_0152 NEG If not(cond) triv=False D=True M=False C=True 5.2s 
+[   218s] 154/600 re_mut_0153 NEG If not(cond) triv=False D=True M=False C=True 5.3s 
+[   219s] 155/600 re_mut_0155 NEG If not(cond) triv=False D=True M=True C=True 3.8s 
+[   220s] 156/600 re_mut_0156 NEG If not(cond) triv=True D=True M=False C=True 3.0s 
+[   222s] 157/600 re_mut_0158 SDL del Return triv=False D=True M=True C=True 3.6s 
+[   225s] 158/600 re_mut_0159 NEG If not(cond) triv=False D=False M=False C=False 5.3s 
+[   225s] 159/600 re_mut_0160 SDL del Return triv=False D=False M=False C=True 5.3s 
+[   227s] 160/600 re_mut_0161 NEG If not(cond) triv=False D=True M=False C=False 5.1s 
+[   229s] 161/600 re_mut_0162 SDL del Return triv=False D=True M=False C=False 4.7s 
+[   230s] 162/600 re_mut_0163 NEG If not(cond) triv=False D=True M=False C=False 4.8s 
+[   232s] 163/600 re_mut_0164 SDL del Return triv=False D=False M=False C=False 5.6s 
+[   233s] 164/600 re_mut_0165 NEG If not(cond) triv=True D=True M=False C=True 3.1s 
+[   233s] 165/600 re_mut_0166 NEG If not(cond) triv=True D=True M=True C=True 3.3s 
+[   237s] 166/600 re_mut_0168 AOR BitAnd->BitOr triv=False D=True M=False C=False 4.8s 
+[   237s] 167/600 re_mut_0167 CRP 0->-1 triv=False D=True M=False C=False 5.0s 
+[   238s] 168/600 re_mut_0169 AOR BitAnd->BitOr triv=False D=True M=False C=False 4.8s 
+[   238s] 169/600 re_mut_0171 AOR BitAnd->BitOr triv=None D=None M=None C=None 0.3s JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+[   242s] 170/600 re_mut_0173 SDL del Return triv=False D=True M=True C=True 3.8s 
+[   243s] 171/600 re_mut_0170 NEG If not(cond) triv=False D=False M=False C=False 5.1s 
+[   243s] 172/600 re_mut_0172 LCR And->Or triv=False D=True M=False C=True 5.2s 
+[   244s] 173/600 re_mut_0157 NEG If not(cond) triv=True D=True M=False C=True 26.7s 
+[   246s] 174/600 re_mut_0174 CRP 0->1 triv=True D=True M=True C=False 4.1s 
+[   246s] 175/600 re_mut_0175 ROR Eq->NotEq triv=True D=True M=False C=True 3.1s 
+[   248s] 176/600 re_mut_0176 NEG If not(cond) triv=False D=True M=False C=False 5.3s 
+[   249s] 177/600 re_mut_0177 AOR Add->Sub triv=False D=True M=False C=True 5.1s 
+[   251s] 178/600 re_mut_0178 CRP 1->2 triv=False D=True M=True C=False 5.1s 
+[   251s] 179/600 re_mut_0179 SDL del Break triv=False D=True M=True C=True 5.3s 
+[   251s] 180/600 re_mut_0180 ROR In->NotIn triv=True D=True M=False C=True 3.3s 
+[   254s] 181/600 re_mut_0183 AOR BitAnd->BitOr triv=True D=True M=False C=True 3.0s 
+[   254s] 182/600 re_mut_0181 NEG If not(cond) triv=False D=True M=False C=False 4.8s 
+[   256s] 183/600 re_mut_0182 NEG If not(cond) triv=False D=True M=False C=False 4.9s 
+[   257s] 184/600 re_mut_0184 AOR BitOr->BitAnd triv=False D=False M=False C=False 5.3s 
+[   259s] 185/600 re_mut_0185 CRP 0->1 triv=False D=False M=False C=False 5.4s 
+[   260s] 186/600 re_mut_0186 ROR Lt->LtE triv=False D=False M=False C=False 5.3s 
+[   260s] 187/600 re_mut_0188 ROR Is->IsNot triv=True D=True M=True C=True 3.8s 
+[   261s] 188/600 re_mut_0187 ROR IsNot->Is triv=False D=True M=False C=True 5.3s 
+[   263s] 189/600 re_mut_0190 SDL del Return triv=True D=True M=False C=True 3.0s 
+[   263s] 190/600 re_mut_0189 NEG If not(cond) triv=True D=True M=False C=True 3.5s 
+[   265s] 191/600 re_mut_0192 CRP 1->2 triv=False D=True M=True C=False 4.0s 
+[   268s] 192/600 re_mut_0193 ROR Is->IsNot triv=False D=True M=False C=False 5.3s 
+[   268s] 193/600 re_mut_0194 SDL del Break triv=False D=True M=False C=False 5.2s 
+[   271s] 194/600 re_mut_0195 LCR Or->And triv=False D=False M=False C=False 5.7s 
+[   273s] 195/600 re_mut_0196 CRP 2->3 triv=False D=True M=False C=False 4.9s 
+[   273s] 196/600 re_mut_0197 SDL del Break triv=False D=True M=True C=True 5.3s 
+[   276s] 197/600 re_mut_0198 NEG If not(cond) triv=False D=True M=True C=False 5.0s 
+[   278s] 198/600 re_mut_0199 CRP 1->0 triv=False D=True M=True C=True 5.5s 
+[   279s] 199/600 re_mut_0200 CRP 1->2 triv=False D=True M=True C=False 5.5s 
+[   279s] 200/600 re_mut_0201 ROR NotIn->In triv=True D=True M=True C=True 3.4s 
+[   282s] 201/600 re_mut_0202 NEG If not(cond) triv=False D=True M=True C=True 3.6s 
+[   284s] 202/600 re_mut_0203 SDL del Break triv=False D=True M=False C=False 5.0s 
+[   284s] 203/600 re_mut_0204 CRP 0->1 triv=False D=False M=True C=False 5.3s 
+[   289s] 204/600 re_mut_0205 CRP 1->0 triv=False D=True M=False C=False 7.0s 
+[   290s] 205/600 re_mut_0191 CRP 1->0 triv=True D=True M=False C=True 29.2s 
+[   290s] 206/600 re_mut_0206 CRP 1->2 triv=False D=True M=False C=False 6.3s 
+[   292s] 207/600 re_mut_0207 CRP 2->1 triv=False D=True M=False C=False 7.3s 
+[   293s] 208/600 re_mut_0208 NEG If not(cond) triv=False D=True M=False C=False 4.5s 
+[   295s] 209/600 re_mut_0209 LCR And->Or triv=False D=False M=False C=False 5.3s 
+[   295s] 210/600 re_mut_0210 ROR IsNot->Is triv=False D=True M=False C=False 5.3s 
+[   297s] 211/600 re_mut_0211 NEG If not(cond) triv=False D=False M=False C=False 5.4s 
+[   298s] 212/600 re_mut_0212 NEG If not(cond) triv=False D=True M=True C=True 5.0s 
+[   300s] 213/600 re_mut_0213 ROR Eq->NotEq triv=False D=True M=False C=False 4.9s 
+[   301s] 214/600 re_mut_0214 ROR NotEq->Eq triv=False D=False M=False C=False 5.4s 
+[   301s] 215/600 re_mut_0215 CRP 1->0 triv=False D=True M=True C=True 4.4s 
+[   303s] 216/600 re_mut_0216 CRP 1->2 triv=False D=True M=True C=True 4.4s 
+[   305s] 217/600 re_mut_0217 ROR Eq->NotEq triv=False D=True M=False C=False 4.7s 
+[   306s] 218/600 re_mut_0219 ROR Eq->NotEq triv=False D=True M=False C=False 4.7s 
+[   306s] 219/600 re_mut_0218 CRP 0->-1 triv=False D=True M=False C=False 5.3s 
+[   308s] 220/600 re_mut_0220 CRP 0->1 triv=False D=True M=False C=False 5.3s 
+[   309s] 221/600 re_mut_0221 ROR Is->IsNot triv=False D=True M=True C=False 4.4s 
+[   311s] 222/600 re_mut_0223 NEG If not(cond) triv=False D=True M=True C=True 4.3s 
+[   311s] 223/600 re_mut_0222 LCR And->Or triv=False D=True M=True C=False 5.3s 
+[   313s] 224/600 re_mut_0224 NEG If not(cond) triv=False D=True M=False C=False 4.8s 
+[   314s] 225/600 re_mut_0225 NEG If not(cond) triv=False D=True M=True C=False 5.3s 
+[   315s] 226/600 re_mut_0226 NEG If not(cond) triv=False D=True M=False C=False 4.8s 
+[   316s] 227/600 re_mut_0227 NEG If not(cond) triv=False D=True M=False C=False 5.1s 
+[   317s] 228/600 re_mut_0228 ROR Eq->NotEq triv=False D=True M=True C=True 4.4s 
+[   318s] 229/600 re_mut_0229 NEG If not(cond) triv=False D=True M=True C=True 4.2s 
+[   319s] 230/600 re_mut_0230 ROR In->NotIn triv=False D=True M=True C=False 3.7s 
+[   321s] 231/600 re_mut_0231 AOR Add->Sub triv=False D=True M=True C=False 5.0s 
+[   323s] 232/600 re_mut_0232 NEG If not(cond) triv=False D=True M=False C=True 5.2s 
+[   323s] 233/600 re_mut_0233 ROR Eq->NotEq triv=False D=True M=False C=False 4.8s 
+[   324s] 234/600 re_mut_0234 LCR And->Or triv=False D=True M=False C=False 4.9s 
+[   325s] 235/600 re_mut_0235 NEG If not(cond) triv=False D=True M=True C=False 4.0s 
+[   327s] 236/600 re_mut_0236 NEG If not(cond) triv=False D=True M=True C=True 4.4s 
+[   327s] 237/600 re_mut_0237 AOR Mult->FloorDiv triv=False D=True M=True C=True 4.2s 
+[   329s] 238/600 re_mut_0238 AOR Add->Sub triv=False D=True M=True C=True 4.8s 
+[   330s] 239/600 re_mut_0239 ROR Is->IsNot triv=False D=True M=False C=True 4.7s 
+[   332s] 240/600 re_mut_0240 ROR In->NotIn triv=False D=True M=False C=True 5.2s 
+[   333s] 241/600 re_mut_0241 ROR Lt->LtE triv=False D=False M=False C=False 5.4s 
+[   334s] 242/600 re_mut_0242 NEG If not(cond) triv=False D=True M=False C=True 5.4s 
+[   335s] 243/600 re_mut_0243 CRP 1->0 triv=False D=True M=False C=False 5.4s 
+[   337s] 244/600 re_mut_0244 CRP 1->2 triv=False D=True M=False C=True 4.7s 
+[   338s] 245/600 re_mut_0245 CRP 0->-1 triv=False D=True M=False C=False 5.2s 
+[   339s] 246/600 re_mut_0246 CRP 0->1 triv=False D=True M=False C=False 5.2s 
+[   341s] 247/600 re_mut_0247 CRP 0->1 triv=False D=True M=True C=False 5.4s 
+[   341s] 248/600 re_mut_0248 NEG If not(cond) triv=False D=True M=True C=True 4.6s 
+[   343s] 249/600 re_mut_0249 CRP 0->-1 triv=False D=False M=False C=False 5.3s 
+[   344s] 250/600 re_mut_0250 CRP 1->0 triv=False D=True M=True C=True 4.3s 
+[   345s] 251/600 re_mut_0251 CRP 1->2 triv=False D=True M=True C=True 4.3s 
+[   347s] 252/600 re_mut_0252 ROR Is->IsNot triv=False D=True M=False C=False 5.2s 
+[   349s] 253/600 re_mut_0253 CRP 0->-1 triv=False D=True M=True C=False 5.4s 
+[   349s] 254/600 re_mut_0254 CRP 0->1 triv=False D=False M=False C=False 5.3s 
+[   350s] 255/600 re_mut_0255 LCR And->Or triv=False D=True M=True C=False 5.3s 
+[   352s] 256/600 re_mut_0256 NEG If not(cond) triv=False D=True M=False C=True 5.1s 
+[   354s] 257/600 re_mut_0257 CRP 1->2 triv=False D=True M=False C=False 5.2s 
+[   354s] 258/600 re_mut_0258 AOR Add->Sub triv=False D=True M=False C=True 5.2s 
+[   356s] 259/600 re_mut_0259 ROR In->NotIn triv=False D=False M=False C=False 5.1s 
+[   357s] 260/600 re_mut_0260 ROR Eq->NotEq triv=False D=False M=False C=False 5.1s 
+[   359s] 261/600 re_mut_0261 CRP 0->1 triv=False D=True M=False C=True 4.9s 
+[   359s] 262/600 re_mut_0262 CRP 0->1 triv=False D=True M=False C=True 4.9s 
+[   361s] 263/600 re_mut_0263 CRP 0->1 triv=False D=True M=False C=True 5.0s 
+[   362s] 264/600 re_mut_0264 CRP 0->1 triv=False D=True M=True C=True 5.0s 
+[   364s] 265/600 re_mut_0265 CRP 0->-1 triv=False D=False M=False C=False 5.3s 
+[   364s] 266/600 re_mut_0266 CRP 0->1 triv=False D=True M=True C=True 5.2s 
+[   365s] 267/600 re_mut_0267 CRP 0->1 triv=False D=True M=False C=False 4.9s 
+[   366s] 268/600 re_mut_0268 ROR Eq->NotEq triv=False D=True M=True C=True 4.4s 
+[   369s] 269/600 re_mut_0270 CRP 0->-1 triv=False D=False M=False C=False 5.1s 
+[   370s] 270/600 re_mut_0272 CRP 0->1 triv=False D=True M=True C=True 3.4s 
+[   371s] 271/600 re_mut_0271 CRP 0->-1 triv=False D=False M=False C=False 5.1s 
+[   373s] 272/600 re_mut_0273 ROR Is->IsNot triv=False D=True M=True C=False 3.8s 
+[   375s] 273/600 re_mut_0275 CRP 1->0 triv=False D=True M=False C=True 4.4s 
+[   375s] 274/600 re_mut_0274 ROR Is->IsNot triv=False D=True M=False C=True 5.5s 
+[   376s] 275/600 re_mut_0269 NEG If not(cond) triv=False D=True M=True C=True 11.7s 
+[   378s] 276/600 re_mut_0276 CRP 1->2 triv=False D=False M=False C=False 5.2s 
+[   380s] 277/600 re_mut_0277 ROR Is->IsNot triv=False D=True M=False C=False 5.2s 
+[   380s] 278/600 re_mut_0278 CRP 1->0 triv=False D=False M=False C=False 5.1s 
+[   380s] 279/600 re_mut_0279 CRP 0->-1 triv=False D=True M=False C=False 4.8s 
+[   383s] 280/600 re_mut_0280 CRP 1->2 triv=False D=True M=False C=False 4.9s 
+[   385s] 281/600 re_mut_0282 NEG While not(cond) triv=False D=True M=True C=True 4.7s 
+[   385s] 282/600 re_mut_0283 NEG If not(cond) triv=False D=True M=True C=True 4.4s 
+[   385s] 283/600 re_mut_0281 ROR Eq->NotEq triv=False D=True M=True C=False 4.8s 
+[   388s] 284/600 re_mut_0284 CRP 1->0 triv=False D=True M=True C=False 4.3s 
+[   389s] 285/600 re_mut_0285 CRP 1->2 triv=False D=True M=True C=False 4.5s 
+[   390s] 286/600 re_mut_0286 NEG If not(cond) triv=False D=True M=False C=False 5.2s 
+[   390s] 287/600 re_mut_0287 CRP 0->1 triv=False D=False M=False C=False 5.2s 
+[   392s] 288/600 re_mut_0288 ROR In->NotIn triv=False D=True M=True C=True 4.7s 
+[   394s] 289/600 re_mut_0289 AOR Add->Sub triv=False D=True M=False C=True 4.6s 
+[   395s] 290/600 re_mut_0291 ROR Lt->LtE triv=False D=True M=True C=False 5.1s 
+[   395s] 291/600 re_mut_0290 ROR GtE->Gt triv=False D=False M=False C=False 5.2s 
+[   398s] 292/600 re_mut_0292 NEG If not(cond) triv=False D=True M=False C=True 5.2s 
+[   400s] 293/600 re_mut_0293 ROR In->NotIn triv=False D=True M=False C=True 5.9s 
+[   400s] 294/600 re_mut_0294 CRP 1->0 triv=False D=False M=False C=False 5.2s 
+[   401s] 295/600 re_mut_0295 CRP 1->0 triv=False D=False M=False C=False 5.2s 
+[   403s] 296/600 re_mut_0296 CRP 1->2 triv=False D=False M=False C=False 5.2s 
+[   405s] 297/600 re_mut_0297 ROR Eq->NotEq triv=False D=True M=True C=False 5.1s 
+[   406s] 298/600 re_mut_0298 NEG If not(cond) triv=False D=True M=False C=False 5.2s 
+[   406s] 299/600 re_mut_0299 ROR Is->IsNot triv=False D=True M=False C=False 5.2s 
+[   408s] 300/600 re_mut_0300 CRP 1->2 triv=False D=False M=False C=False 5.2s 
+[   408s] 301/600 regex_mut_0001 AOR BitOr->BitAnd triv=True D=True M=False C=True 3.3s 
+[   412s] 302/600 regex_mut_0005 CRP 0->1 triv=True D=True M=False C=True 3.2s 
+[   412s] 303/600 regex_mut_0003 AOR Sub->Add triv=False D=True M=False C=True 6.5s 
+[   414s] 304/600 regex_mut_0002 AOR BitOr->BitAnd triv=False D=False M=False C=False 8.2s 
+[   415s] 305/600 regex_mut_0004 AOR BitOr->BitAnd triv=False D=True M=False C=False 7.3s 
+[   421s] 306/600 regex_mut_0008 NEG If not(cond) triv=False D=True M=True C=False 7.2s 
+[   422s] 307/600 regex_mut_0006 AOR BitOr->BitAnd triv=False D=True M=False C=True 10.3s 
+[   422s] 308/600 regex_mut_0009 NEG If not(cond) triv=False D=True M=True C=False 7.1s 
+[   428s] 309/600 regex_mut_0011 NEG If not(cond) triv=False D=True M=True C=False 5.9s 
+[   429s] 310/600 regex_mut_0010 NEG If not(cond) triv=False D=True M=False C=False 7.9s 
+[   433s] 311/600 regex_mut_0013 NEG If not(cond) triv=False D=True M=True C=False 5.6s 
+[   437s] 312/600 regex_mut_0014 SDL del Return triv=False D=True M=False C=True 8.3s 
+[   439s] 313/600 regex_mut_0007 NEG While not(cond) triv=True D=True M=False C=True 26.9s 
+[   442s] 314/600 regex_mut_0015 NEG If not(cond) triv=False D=True M=False C=False 8.3s 
+[   444s] 315/600 regex_mut_0016 NEG While not(cond) triv=False D=True M=True C=False 7.1s 
+[   445s] 316/600 regex_mut_0018 NEG If not(cond) triv=True D=True M=False C=True 3.3s 
+[   447s] 317/600 regex_mut_0012 SDL del Return triv=False D=True M=True C=True 24.8s 
+[   447s] 318/600 regex_mut_0017 NEG If not(cond) triv=False D=False M=False C=False 8.3s 
+[   453s] 319/600 regex_mut_0020 CRP 4->5 triv=False D=False M=False C=False 8.1s 
+[   454s] 320/600 regex_mut_0019 CRP 2->3 triv=False D=True M=False C=True 9.7s 
+[   456s] 321/600 regex_mut_0022 CRP 8->9 triv=False D=True M=False C=False 8.5s 
+[   459s] 322/600 regex_mut_0025 SDL del Return triv=True D=True M=False C=True 3.3s 
+[   461s] 323/600 regex_mut_0023 CRP 5->4 triv=False D=False M=False C=False 8.4s 
+[   462s] 324/600 regex_mut_0024 CRP 5->6 triv=False D=False M=False C=False 8.4s 
+[   468s] 325/600 regex_mut_0026 CRP 2->1 triv=False D=False M=False C=False 8.5s 
+[   470s] 326/600 regex_mut_0027 CRP 4096->4097 triv=False D=False M=False C=False 8.2s 
+[   471s] 327/600 regex_mut_0028 CRP 32768->32767 triv=False D=True M=False C=False 8.3s 
+[   476s] 328/600 regex_mut_0029 CRP 16384->16385 triv=False D=False M=False C=False 8.3s 
+[   478s] 329/600 regex_mut_0031 CRP 4->3 triv=False D=True M=True C=False 7.4s 
+[   479s] 330/600 regex_mut_0021 CRP 8->7 triv=False D=True M=False C=True 31.5s 
+[   480s] 331/600 regex_mut_0030 CRP 2->3 triv=False D=False M=False C=True 9.9s 
+[   484s] 332/600 regex_mut_0032 CRP 1024->1025 triv=False D=False M=False C=False 8.2s 
+[   486s] 333/600 regex_mut_0033 CRP 16->15 triv=False D=True M=False C=False 8.2s 
+[   487s] 334/600 regex_mut_0035 CRP 256->255 triv=False D=True M=False C=True 7.1s 
+[   487s] 335/600 regex_mut_0034 CRP 32->33 triv=False D=False M=False C=False 8.4s 
+[   493s] 336/600 regex_mut_0036 CRP 256->257 triv=False D=False M=False C=False 8.3s 
+[   495s] 337/600 regex_mut_0037 CRP 2048->2047 triv=False D=True M=False C=False 8.3s 
+[   495s] 338/600 regex_mut_0038 CRP 64->65 triv=False D=False M=False C=False 8.3s 
+[   495s] 339/600 regex_mut_0039 CRP 1->0 triv=False D=False M=False C=False 8.2s 
+[   498s] 340/600 regex_mut_0043 CRP 0->1 triv=True D=True M=False C=True 3.2s 
+[   501s] 341/600 regex_mut_0040 CRP 0->1 triv=False D=False M=False C=False 8.4s 
+[   501s] 342/600 regex_mut_0042 CRP 8->9 triv=False D=True M=False C=True 6.4s 
+[   503s] 343/600 regex_mut_0041 AOR BitOr->BitAnd triv=False D=False M=False C=False 8.1s 
+[   504s] 344/600 regex_mut_0044 CRP 0->1 triv=True D=True M=False C=True 5.2s 
+[   507s] 345/600 regex_mut_0048 LCR Or->And triv=True D=True M=False C=True 3.2s 
+[   509s] 346/600 regex_mut_0045 CRP 0->1 triv=False D=False M=False C=False 8.2s 
+[   510s] 347/600 regex_mut_0046 CRP 8->7 triv=False D=False M=False C=False 8.2s 
+[   511s] 348/600 regex_mut_0047 CRP 5->6 triv=False D=False M=False C=False 8.2s 
+[   515s] 349/600 regex_mut_0049 ROR Gt->GtE triv=False D=False M=False C=False 8.2s 
+[   517s] 350/600 regex_mut_0051 ROR Eq->NotEq triv=False D=True M=True C=False 7.3s 
+[   517s] 351/600 regex_mut_0050 LCR And->Or triv=False D=False M=False C=False 8.3s 
+[   519s] 352/600 regex_mut_0052 LCR Or->And triv=False D=False M=False C=False 8.3s 
+[   521s] 353/600 regex_mut_0053 LCR And->Or triv=False D=True M=True C=True 6.4s 
+[   522s] 354/600 regex_mut_0054 NEG If not(cond) triv=False D=True M=True C=False 5.3s 
+[   524s] 355/600 regex_mut_0055 NEG If not(cond) triv=False D=True M=True C=False 6.8s 
+[   527s] 356/600 regex_mut_0057 NEG If not(cond) triv=False D=True M=True C=False 5.5s 
+[   528s] 357/600 regex_mut_0058 NEG If not(cond) triv=False D=True M=True C=False 5.7s 
+[   528s] 358/600 regex_mut_0056 NEG If not(cond) triv=False D=True M=True C=True 8.6s 
+[   532s] 359/600 regex_mut_0059 ROR Eq->NotEq triv=False D=True M=False C=False 7.8s 
+[   533s] 360/600 regex_mut_0062 AOR BitAnd->BitOr triv=False D=True M=True C=False 5.5s 
+[   535s] 361/600 regex_mut_0060 ROR Eq->NotEq triv=False D=True M=False C=False 8.2s 
+[   536s] 362/600 regex_mut_0061 AOR BitAnd->BitOr triv=False D=False M=False C=False 8.5s 
+[   539s] 363/600 regex_mut_0064 AOR BitAnd->BitOr triv=False D=True M=True C=True 5.6s 
+[   539s] 364/600 regex_mut_0063 AOR BitAnd->BitOr triv=False D=True M=False C=False 7.1s 
+[   543s] 365/600 regex_mut_0065 LCR Or->And triv=False D=False M=False C=False 8.0s 
+[   544s] 366/600 regex_mut_0066 ROR In->NotIn triv=False D=True M=False C=False 8.0s 
+[   546s] 367/600 regex_mut_0067 NEG If not(cond) triv=False D=True M=True C=False 6.8s 
+[   546s] 368/600 regex_mut_0068 NEG If not(cond) triv=False D=True M=True C=False 6.7s 
+[   551s] 369/600 regex_mut_0069 ROR Eq->NotEq triv=False D=True M=True C=False 8.0s 
+[   552s] 370/600 regex_mut_0070 LCR Or->And triv=False D=False M=False C=False 8.0s 
+[   554s] 371/600 regex_mut_0071 LCR And->Or triv=False D=False M=False C=False 8.1s 
+[   554s] 372/600 regex_mut_0072 LCR Or->And triv=False D=False M=False C=False 8.1s 
+[   560s] 373/600 regex_mut_0073 SDL del Return triv=False D=True M=False C=False 8.3s 
+[   561s] 374/600 regex_mut_0076 CRP 0->-1 triv=False D=True M=False C=True 7.6s 
+[   562s] 375/600 regex_mut_0074 ROR Eq->NotEq triv=False D=False M=False C=True 9.8s 
+[   562s] 376/600 regex_mut_0075 NEG If not(cond) triv=False D=False M=False C=False 8.4s 
+[   566s] 377/600 regex_mut_0079 SDL del Return triv=True D=True M=False C=True 3.4s 
+[   568s] 378/600 regex_mut_0077 CRP 0->1 triv=False D=False M=False C=False 8.1s 
+[   569s] 379/600 regex_mut_0078 SDL del Return triv=False D=True M=True C=True 7.7s 
+[   572s] 380/600 regex_mut_0080 SDL del Return triv=False D=False M=False C=True 9.9s 
+[   574s] 381/600 regex_mut_0081 SDL del Return triv=False D=True M=True C=True 8.1s 
+[   576s] 382/600 regex_mut_0082 NEG If not(cond) triv=False D=False M=False C=False 8.2s 
+[   579s] 383/600 regex_mut_0083 SDL del Return triv=False D=True M=True C=True 9.6s 
+[   579s] 384/600 regex_mut_0084 SDL del Return triv=False D=True M=True C=True 7.0s 
+[   583s] 385/600 regex_mut_0085 NEG If not(cond) triv=False D=False M=False C=True 9.5s 
+[   585s] 386/600 regex_mut_0086 NEG If not(cond) triv=False D=True M=False C=True 9.5s 
+[   587s] 387/600 regex_mut_0087 SDL del Return triv=False D=True M=False C=True 8.0s 
+[   589s] 388/600 regex_mut_0088 SDL del Return triv=False D=True M=False C=True 10.0s 
+[   591s] 389/600 regex_mut_0089 SDL del Return triv=False D=False M=False C=False 8.2s 
+[   593s] 390/600 regex_mut_0091 SDL del Return triv=False D=True M=True C=True 6.4s 
+[   594s] 391/600 regex_mut_0090 SDL del Return triv=False D=True M=True C=True 8.4s 
+[   600s] 392/600 regex_mut_0093 NEG If not(cond) triv=False D=False M=False C=False 8.3s 
+[   601s] 393/600 regex_mut_0095 NEG If not(cond) triv=False D=True M=True C=True 7.1s 
+[   602s] 394/600 regex_mut_0094 SDL del Return triv=False D=False M=True C=True 8.5s 
+[   609s] 395/600 regex_mut_0098 SDL del Return triv=False D=True M=True C=True 7.7s 
+[   609s] 396/600 regex_mut_0097 SDL del Return triv=False D=False M=False C=False 8.4s 
+[   610s] 397/600 regex_mut_0096 SDL del Return triv=False D=False M=False C=False 10.4s 
+[   612s] 398/600 regex_mut_0092 NEG If not(cond) triv=False D=True M=True C=True 23.0s 
+[   616s] 399/600 regex_mut_0101 SDL del Return triv=True D=True M=True C=True 6.2s 
+[   619s] 400/600 regex_mut_0102 SDL del Return triv=True D=True M=True C=True 6.7s 
+[   620s] 401/600 regex_mut_0099 SDL del Return triv=False D=False M=False C=False 10.5s 
+[   622s] 402/600 regex_mut_0103 SDL del Return triv=False D=True M=True C=True 6.0s 
+[   625s] 403/600 regex_mut_0100 NEG If not(cond) triv=False D=True M=True C=True 15.5s 
+[   628s] 404/600 regex_mut_0105 NEG If not(cond) triv=False D=True M=True C=True 7.9s 
+[   628s] 405/600 regex_mut_0104 SDL del Return triv=False D=True M=True C=True 9.2s 
+[   633s] 406/600 regex_mut_0107 SDL del Return triv=False D=True M=False C=True 7.7s 
+[   636s] 407/600 regex_mut_0109 AOR Add->Sub triv=False D=True M=False C=True 7.7s 
+[   636s] 408/600 regex_mut_0108 SDL del Return triv=False D=False M=False C=False 8.4s 
+[   641s] 409/600 regex_mut_0110 AOR Add->Sub triv=False D=True M=False C=True 8.2s 
+[   649s] 410/600 regex_mut_0113 SDL del Return triv=False D=True M=True C=True 8.7s 
+[   651s] 411/600 regex_mut_0106 NEG If not(cond) triv=False D=True M=False C=True 28.8s 
+[   658s] 412/600 regex_mut_0114 NEG If not(cond) triv=False D=False M=False C=False 8.4s 
+[   660s] 413/600 regex_mut_0115 SDL del Return triv=False D=False M=False C=False 8.6s 
+[   661s] 414/600 regex_mut_0112 SDL del Return triv=False D=True M=False C=True 24.4s 
+[   661s] 415/600 regex_mut_0111 NEG If not(cond) triv=False D=True M=True C=True 25.1s 
+[   664s] 416/600 regex_mut_0116 SDL del Return triv=True D=True M=True C=True 6.1s 
+[   669s] 417/600 regex_mut_0117 NEG If not(cond) triv=False D=True M=False C=True 9.2s 
+[   670s] 418/600 regex_mut_0119 SDL del Return triv=False D=True M=True C=True 9.7s 
+[   673s] 419/600 regex_mut_0120 SDL del Return triv=False D=True M=True C=True 9.2s 
+[   677s] 420/600 regex_mut_0121 SDL del Return triv=False D=True M=False C=True 8.0s 
+[   680s] 421/600 regex_mut_0122 NEG If not(cond) triv=False D=True M=False C=True 9.3s 
+[   680s] 422/600 regex_mut_0124 SDL del Return triv=True D=True M=False C=True 3.5s 
+[   682s] 423/600 regex_mut_0123 SDL del Return triv=False D=True M=False C=True 9.3s 
+[   689s] 424/600 regex_mut_0126 SDL del Return triv=False D=False M=False C=False 8.6s 
+[   689s] 425/600 regex_mut_0125 SDL del Return triv=False D=False M=False C=True 9.7s 
+[   693s] 426/600 regex_mut_0129 SDL del Return triv=True D=True M=False C=True 3.3s 
+[   698s] 427/600 regex_mut_0128 NEG If not(cond) triv=False D=True M=False C=False 8.7s 
+[   698s] 428/600 regex_mut_0118 NEG If not(cond) triv=False D=True M=True C=True 37.9s 
+[   701s] 429/600 regex_mut_0130 NEG If not(cond) triv=False D=False M=False C=False 8.4s 
+[   705s] 430/600 regex_mut_0131 SDL del Return triv=False D=True M=True C=True 7.3s 
+[   707s] 431/600 regex_mut_0132 NEG If not(cond) triv=False D=True M=True C=False 8.3s 
+[   709s] 432/600 regex_mut_0127 NEG If not(cond) triv=False D=True M=False C=True 26.5s 
+[   711s] 433/600 regex_mut_0133 NEG If not(cond) triv=False D=True M=True C=True 9.9s 
+[   712s] 434/600 regex_mut_0136 NEG If not(cond) triv=True D=True M=False C=True 3.3s 
+[   713s] 435/600 regex_mut_0134 SDL del Return triv=False D=True M=True C=True 7.7s 
+[   715s] 436/600 regex_mut_0135 SDL del Return triv=False D=True M=True C=True 8.2s 
+[   716s] 437/600 regex_mut_0138 NEG If not(cond) triv=True D=True M=False C=True 3.3s 
+[   720s] 438/600 regex_mut_0139 NEG If not(cond) triv=False D=True M=False C=True 7.3s 
+[   721s] 439/600 regex_mut_0137 NEG If not(cond) triv=False D=False M=False C=False 9.8s 
+[   723s] 440/600 regex_mut_0141 SDL del Return triv=False D=True M=False C=True 7.5s 
+[   723s] 441/600 regex_mut_0140 NEG If not(cond) triv=False D=True M=False C=False 8.3s 
+[   728s] 442/600 regex_mut_0142 NEG If not(cond) triv=False D=False M=False C=False 8.3s 
+[   729s] 443/600 regex_mut_0143 NEG If not(cond) triv=False D=False M=False C=False 8.3s 
+[   731s] 444/600 regex_mut_0145 AOR BitOr->BitAnd triv=False D=False M=False C=False 8.1s 
+[   731s] 445/600 regex_mut_0144 NEG If not(cond) triv=False D=False M=False C=False 8.2s 
+[   732s] 446/600 regex_mut_0147 ROR In->NotIn triv=True D=True M=False C=True 3.3s 
+[   735s] 447/600 regex_mut_0146 CRP 1->2 triv=False D=True M=False C=True 6.6s 
+[   738s] 448/600 regex_mut_0151 ROR In->NotIn triv=True D=True M=False C=True 3.6s 
+[   740s] 449/600 regex_mut_0148 SDL del Return triv=False D=False M=False C=False 8.4s 
+[   740s] 450/600 regex_mut_0149 LCR Or->And triv=False D=False M=False C=False 8.5s 
+[   745s] 451/600 regex_mut_0154 ROR Eq->NotEq triv=False D=True M=True C=False 5.5s 
+[   747s] 452/600 regex_mut_0152 CRP 0->1 triv=False D=True M=True C=False 8.3s 
+[   749s] 453/600 regex_mut_0153 ROR IsNot->Is triv=False D=True M=False C=True 9.7s 
+[   751s] 454/600 regex_mut_0155 ROR Eq->NotEq triv=False D=True M=True C=False 5.5s 
+[   756s] 455/600 regex_mut_0156 ROR Eq->NotEq triv=False D=True M=True C=True 8.8s 
+[   757s] 456/600 regex_mut_0157 AOR BitOr->BitAnd triv=False D=True M=False C=False 7.6s 
+[   758s] 457/600 regex_mut_0150 CRP 1->2 triv=False D=True M=True C=True 25.2s 
+[   758s] 458/600 regex_mut_0158 NEG If not(cond) triv=False D=True M=False C=True 7.0s 
+[   765s] 459/600 regex_mut_0159 AOR BitAnd->BitOr triv=False D=False M=False C=True 9.5s 
+[   766s] 460/600 regex_mut_0161 AOR BitAnd->BitOr triv=False D=False M=False C=False 8.1s 
+[   766s] 461/600 regex_mut_0162 CRP 2->3 triv=False D=False M=False C=False 8.3s 
+[   767s] 462/600 regex_mut_0160 AOR BitAnd->BitOr triv=False D=False M=False C=True 9.8s 
+[   774s] 463/600 regex_mut_0166 CRP 0->-1 triv=False D=True M=False C=True 7.1s 
+[   774s] 464/600 regex_mut_0164 ROR Eq->NotEq triv=False D=False M=False C=False 8.2s 
+[   774s] 465/600 regex_mut_0165 LCR And->Or triv=False D=True M=True C=False 8.1s 
+[   775s] 466/600 regex_mut_0163 ROR Eq->NotEq triv=False D=False M=False C=True 10.1s 
+[   782s] 467/600 regex_mut_0168 AOR BitOr->BitAnd triv=False D=True M=True C=False 8.2s 
+[   782s] 468/600 regex_mut_0167 CRP 1->2 triv=False D=False M=False C=False 8.5s 
+[   782s] 469/600 regex_mut_0169 LCR Or->And triv=False D=True M=True C=False 8.2s 
+[   790s] 470/600 regex_mut_0171 AOR Add->Sub triv=False D=True M=True C=True 8.0s 
+[   792s] 471/600 regex_mut_0173 SDL del Return triv=False D=False M=False C=True 9.4s 
+[   800s] 472/600 regex_mut_0175 SDL del Return triv=False D=False M=False C=False 7.9s 
+[   800s] 473/600 regex_mut_0170 CRP 0->1 triv=False D=True M=True C=True 25.1s 
+[   808s] 474/600 regex_mut_0176 LCR And->Or triv=False D=True M=True C=False 8.0s 
+[   809s] 475/600 regex_mut_0177 NEG IfExp not(cond) triv=False D=True M=False C=True 8.7s 
+[   812s] 476/600 regex_mut_0172 NEG While not(cond) triv=False D=True M=True C=True 30.0s 
+[   816s] 477/600 regex_mut_0178 SDL del Return triv=False D=True M=True C=False 8.4s 
+[   817s] 478/600 regex_mut_0179 SDL del Return triv=False D=False M=False C=False 8.0s 
+[   821s] 479/600 regex_mut_0180 AOR Mult->FloorDiv triv=False D=True M=True C=False 8.3s 
+[   822s] 480/600 regex_mut_0174 NEG While not(cond) triv=False D=True M=True C=True 31.9s 
+[   824s] 481/600 regex_mut_0181 AOR Add->Sub triv=False D=True M=False C=True 8.2s 
+[   825s] 482/600 regex_mut_0182 AOR Add->Sub triv=False D=True M=False C=True 8.0s 
+[   829s] 483/600 regex_mut_0183 CRP 0->-1 triv=False D=True M=True C=False 8.1s 
+[   830s] 484/600 regex_mut_0184 CRP 0->1 triv=False D=True M=False C=False 8.3s 
+[   833s] 485/600 regex_mut_0185 SDL del Return triv=False D=False M=False C=False 8.4s 
+[   835s] 486/600 regex_mut_0186 SDL del Return triv=False D=False M=False C=True 9.7s 
+[   837s] 487/600 regex_mut_0187 CRP 0->1 triv=False D=True M=False C=False 8.2s 
+[   839s] 488/600 regex_mut_0188 AOR BitOr->BitAnd triv=False D=True M=False C=False 8.6s 
+[   840s] 489/600 regex_mut_0190 NEG If not(cond) triv=False D=True M=True C=True 5.6s 
+[   841s] 490/600 regex_mut_0189 CRP 0->-1 triv=False D=True M=False C=True 8.3s 
+[   845s] 491/600 regex_mut_0191 NEG If not(cond) triv=False D=False M=False C=False 8.3s 
+[   849s] 492/600 regex_mut_0192 AOR BitOr->BitAnd triv=False D=True M=True C=False 10.3s 
+[   849s] 493/600 regex_mut_0194 AOR BitAnd->BitOr triv=False D=False M=False C=False 8.3s 
+[   854s] 494/600 regex_mut_0195 CRP 0->-1 triv=False D=True M=True C=False 8.3s 
+[   858s] 495/600 regex_mut_0196 LCR Or->And triv=False D=False M=False C=False 8.4s 
+[   858s] 496/600 regex_mut_0197 LCR Or->And triv=False D=False M=False C=False 8.3s 
+[   862s] 497/600 regex_mut_0198 SDL del Return triv=False D=False M=False C=False 8.5s 
+[   865s] 498/600 regex_mut_0199 CRP 0->-1 triv=False D=True M=True C=True 7.8s 
+[   866s] 499/600 regex_mut_0200 AOR BitOr->BitAnd triv=False D=True M=True C=False 8.4s 
+[   868s] 500/600 regex_mut_0193 SDL del Return triv=False D=False M=False C=True 27.8s 
+[   870s] 501/600 regex_mut_0201 NEG If not(cond) triv=False D=True M=False C=True 8.0s 
+[   874s] 502/600 regex_mut_0202 NEG If not(cond) triv=False D=True M=True C=False 8.2s 
+[   874s] 503/600 regex_mut_0203 ROR Eq->NotEq triv=False D=True M=True C=False 8.2s 
+[   876s] 504/600 regex_mut_0204 ROR Eq->NotEq triv=False D=False M=False C=False 8.1s 
+[   877s] 505/600 regex_mut_0206 CRP 0->-1 triv=True D=True M=False C=True 3.2s 
+[   878s] 506/600 regex_mut_0205 CRP 0->-1 triv=False D=True M=True C=True 7.8s 
+[   885s] 507/600 regex_mut_0209 NEG If not(cond) triv=False D=True M=False C=False 8.5s 
+[   888s] 508/600 regex_mut_0210 ROR In->NotIn triv=False D=True M=False C=True 10.0s 
+[   894s] 509/600 regex_mut_0211 ROR Eq->NotEq triv=False D=True M=False C=False 8.3s 
+[   896s] 510/600 regex_mut_0212 CRP 0->-1 triv=False D=False M=False C=False 8.4s 
+[   898s] 511/600 regex_mut_0208 CRP 0->-1 triv=True D=True M=False C=True 22.2s 
+[   900s] 512/600 regex_mut_0214 ROR In->NotIn triv=True D=True M=False C=True 3.3s 
+[   901s] 513/600 regex_mut_0207 NEG If not(cond) triv=True D=True M=False C=True 27.0s 
+[   902s] 514/600 regex_mut_0213 CRP 0->1 triv=False D=False M=False C=False 8.3s 
+[   907s] 515/600 regex_mut_0217 ROR Eq->NotEq triv=False D=True M=True C=False 5.5s 
+[   908s] 516/600 regex_mut_0216 LCR Or->And triv=False D=True M=False C=False 8.1s 
+[   910s] 517/600 regex_mut_0218 AOR BitAnd->BitOr triv=False D=True M=True C=False 8.4s 
+[   914s] 518/600 regex_mut_0219 ROR Eq->NotEq triv=False D=True M=False C=False 7.1s 
+[   916s] 519/600 regex_mut_0220 ROR Eq->NotEq triv=False D=False M=False C=False 8.3s 
+[   918s] 520/600 regex_mut_0221 ROR Eq->NotEq triv=False D=False M=False C=False 8.1s 
+[   922s] 521/600 regex_mut_0222 ROR Is->IsNot triv=False D=True M=True C=True 8.2s 
+[   922s] 522/600 regex_mut_0223 AOR Add->Sub triv=False D=True M=True C=True 6.3s 
+[   925s] 523/600 regex_mut_0215 SDL del Break triv=True D=True M=False C=True 26.9s 
+[   928s] 524/600 regex_mut_0224 CRP 1->2 triv=False D=True M=True C=True 9.8s 
+[   930s] 525/600 regex_mut_0225 ROR Gt->GtE triv=False D=True M=True C=True 8.1s 
+[   932s] 526/600 regex_mut_0227 LCR And->Or triv=False D=True M=True C=True 6.5s 
+[   936s] 527/600 regex_mut_0226 CRP 0->-1 triv=False D=True M=True C=True 13.5s 
+[   938s] 528/600 regex_mut_0228 SDL del Return triv=False D=False M=False C=True 9.8s 
+[   939s] 529/600 regex_mut_0229 NEG If not(cond) triv=False D=False M=True C=False 8.4s 
+[   940s] 530/600 regex_mut_0230 CRP 1->2 triv=False D=True M=True C=False 8.2s 
+[   946s] 531/600 regex_mut_0232 ROR Is->IsNot triv=False D=True M=True C=True 7.9s 
+[   946s] 532/600 regex_mut_0233 ROR Is->IsNot triv=False D=True M=False C=True 7.7s 
+[   948s] 533/600 regex_mut_0234 ROR Eq->NotEq triv=False D=False M=False C=False 8.0s 
+[   952s] 534/600 regex_mut_0231 CRP 1->0 triv=False D=True M=True C=True 16.1s 
+[   954s] 535/600 regex_mut_0235 NEG If not(cond) triv=False D=True M=False C=False 8.3s 
+[   955s] 536/600 regex_mut_0236 ROR NotIn->In triv=False D=False M=False C=False 8.2s 
+[   959s] 537/600 regex_mut_0237 ROR Eq->NotEq triv=False D=True M=True C=True 10.7s 
+[   962s] 538/600 regex_mut_0239 CRP 1->2 triv=False D=False M=False C=False 8.1s 
+[   962s] 539/600 regex_mut_0238 ROR NotEq->Eq triv=False D=False M=False C=False 10.4s 
+[   963s] 540/600 regex_mut_0240 NEG If not(cond) triv=False D=True M=True C=False 8.1s 
+[   967s] 541/600 regex_mut_0241 CRP 1->2 triv=False D=False M=False C=False 8.2s 
+[   969s] 542/600 regex_mut_0244 NEG While not(cond) triv=False D=True M=True C=False 6.3s 
+[   970s] 543/600 regex_mut_0243 AOR Add->Sub triv=False D=True M=True C=True 7.9s 
+[   971s] 544/600 regex_mut_0242 CRP 1->0 triv=False D=False M=False C=False 8.5s 
+[   972s] 545/600 regex_mut_0246 LCR Or->And triv=True D=True M=False C=True 3.4s 
+[   979s] 546/600 regex_mut_0247 CRP 1->2 triv=False D=False M=False C=False 8.2s 
+[   979s] 547/600 regex_mut_0248 AOR BitAnd->BitOr triv=False D=False M=False C=False 8.1s 
+[   981s] 548/600 regex_mut_0249 AOR BitAnd->BitOr triv=False D=False M=False C=False 8.2s 
+[   984s] 549/600 regex_mut_0250 NEG If not(cond) triv=False D=True M=True C=False 5.1s 
+[   989s] 550/600 regex_mut_0252 CRP 1->2 triv=False D=True M=False C=False 8.0s 
+[   989s] 551/600 regex_mut_0251 CRP 1->0 triv=False D=False M=False C=True 9.9s 
+[   991s] 552/600 regex_mut_0253 NEG If not(cond) triv=False D=True M=True C=False 7.8s 
+[   997s] 553/600 regex_mut_0254 ROR Eq->NotEq triv=False D=False M=False C=False 8.3s 
+[   999s] 554/600 regex_mut_0245 AOR Add->Sub triv=False D=True M=True C=True 31.6s 
+[  1005s] 555/600 regex_mut_0256 CRP 1->2 triv=False D=True M=True C=True 13.3s 
+[  1005s] 556/600 regex_mut_0257 CRP 0->-1 triv=False D=False M=False C=False 8.5s 
+[  1007s] 557/600 regex_mut_0258 CRP 1->2 triv=False D=True M=False C=False 8.7s 
+[  1013s] 558/600 regex_mut_0259 LCR Or->And triv=False D=False M=False C=False 8.2s 
+[  1014s] 559/600 regex_mut_0260 AOR BitAnd->BitOr triv=False D=False M=False C=False 8.3s 
+[  1016s] 560/600 regex_mut_0261 AOR BitAnd->BitOr triv=False D=False M=False C=False 8.4s 
+[  1020s] 561/600 regex_mut_0255 CRP 1->0 triv=False D=True M=True C=True 31.5s 
+[  1021s] 562/600 regex_mut_0263 CRP 1->2 triv=False D=True M=True C=True 7.0s 
+[  1021s] 563/600 regex_mut_0262 CRP 0->1 triv=False D=True M=False C=False 8.3s 
+[  1024s] 564/600 regex_mut_0264 CRP 0->-1 triv=False D=False M=False C=False 8.3s 
+[  1026s] 565/600 regex_mut_0266 CRP 1->2 triv=False D=True M=True C=False 5.5s 
+[  1028s] 566/600 regex_mut_0267 ROR Eq->NotEq triv=False D=True M=True C=False 6.3s 
+[  1029s] 567/600 regex_mut_0265 CRP 1->0 triv=False D=False M=False C=False 8.2s 
+[  1029s] 568/600 regex_mut_0269 AOR BitAnd->BitOr triv=True D=True M=False C=True 3.3s 
+[  1030s] 569/600 regex_mut_0268 AOR Add->Sub triv=False D=True M=True C=False 6.3s 
+[  1038s] 570/600 regex_mut_0272 CRP 0->1 triv=False D=False M=False C=False 8.1s 
+[  1039s] 571/600 regex_mut_0273 CRP 1->0 triv=False D=True M=False C=False 8.2s 
+[  1039s] 572/600 regex_mut_0271 CRP 1->2 triv=False D=True M=False C=False 10.4s 
+[  1044s] 573/600 regex_mut_0275 ROR Eq->NotEq triv=False D=True M=False C=False 5.6s 
+[  1046s] 574/600 regex_mut_0274 CRP 0->1 triv=False D=False M=False C=False 8.4s 
+[  1046s] 575/600 regex_mut_0276 NEG If not(cond) triv=False D=True M=True C=False 7.4s 
+[  1052s] 576/600 regex_mut_0277 CRP 1->0 triv=False D=True M=False C=False 8.3s 
+[  1054s] 577/600 regex_mut_0278 CRP 1->2 triv=False D=True M=False C=False 8.2s 
+[  1055s] 578/600 regex_mut_0279 ROR Is->IsNot triv=False D=False M=False C=False 8.2s 
+[  1060s] 579/600 regex_mut_0281 NEG If not(cond) triv=False D=True M=True C=False 5.6s 
+[  1060s] 580/600 regex_mut_0270 CRP 1->0 triv=False D=False M=False C=True 32.7s 
+[  1064s] 581/600 regex_mut_0282 CRP 16->15 triv=False D=True M=False C=True 9.4s 
+[  1068s] 582/600 regex_mut_0283 CRP 0->-1 triv=False D=False M=False C=False 8.4s 
+[  1070s] 583/600 regex_mut_0285 ROR Eq->NotEq triv=False D=True M=True C=False 5.7s 
+[  1077s] 584/600 regex_mut_0287 CRP 0->1 triv=False D=True M=False C=True 7.7s 
+[  1078s] 585/600 regex_mut_0286 ROR Eq->NotEq triv=False D=True M=True C=False 10.1s 
+[  1083s] 586/600 regex_mut_0284 CRP 1->2 triv=False D=True M=False C=True 23.2s 
+[  1084s] 587/600 regex_mut_0280 ROR NotIn->In triv=False D=True M=False C=True 31.5s 
+[  1085s] 588/600 regex_mut_0289 ROR Eq->NotEq triv=False D=True M=True C=False 7.2s 
+[  1085s] 589/600 regex_mut_0288 AOR BitAnd->BitOr triv=False D=False M=False C=False 8.1s 
+[  1091s] 590/600 regex_mut_0291 ROR In->NotIn triv=False D=True M=False C=False 6.7s 
+[  1091s] 591/600 regex_mut_0290 ROR Eq->NotEq triv=False D=True M=False C=False 8.0s 
+[  1093s] 592/600 regex_mut_0292 NEG If not(cond) triv=False D=False M=False C=False 8.2s 
+[  1094s] 593/600 regex_mut_0293 NEG If not(cond) triv=False D=True M=False C=False 8.8s 
+[  1098s] 594/600 regex_mut_0294 NEG If not(cond) triv=False D=True M=False C=False 7.1s 
+[  1099s] 595/600 regex_mut_0295 ROR In->NotIn triv=False D=True M=True C=False 7.2s 
+[  1102s] 596/600 regex_mut_0296 NEG If not(cond) triv=False D=True M=False C=False 8.2s 
+[  1102s] 597/600 regex_mut_0297 NEG If not(cond) triv=False D=False M=False C=False 8.2s 
+[  1105s] 598/600 regex_mut_0298 AOR BitAnd->BitOr triv=False D=False M=False C=False 7.5s 
+[  1106s] 599/600 regex_mut_0299 NEG If not(cond) triv=False D=False M=False C=False 7.4s 
+[  1108s] 600/600 regex_mut_0300 AOR BitAnd->BitOr triv=False D=False M=False C=False 6.1s 

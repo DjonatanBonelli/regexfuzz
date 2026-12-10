@@ -1,0 +1,72 @@
+[
+ {
+  "id": "re_mut_ident",
+  "engine": "re",
+  "file": null,
+  "op": "ID",
+  "desc": "identidade",
+  "line": null,
+  "before": "",
+  "after": "",
+  "trivial": false,
+  "timeouts": 0,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 8.3
+ },
+ {
+  "id": "regex_mut_ident",
+  "engine": "regex",
+  "file": null,
+  "op": "ID",
+  "desc": "identidade",
+  "line": null,
+  "before": "",
+  "after": "",
+  "trivial": false,
+  "timeouts": 1,
+  "n_regex_done": 2000,
+  "aborted": false,
+  "differs": false,
+  "killed": {
+   "diff": false,
+   "diff_var": false,
+   "mr": false,
+   "crash": false
+  },
+  "mr_by_relation": {
+   "alt_swap": false,
+   "star_star": false,
+   "opt_alt": false,
+   "rep_unroll": false,
+   "class_alt": false
+  },
+  "evidence": {
+   "diff": null,
+   "diff_var": null,
+   "mr": null,
+   "crash": null
+  },
+  "seconds": 12.2
+ }
+]

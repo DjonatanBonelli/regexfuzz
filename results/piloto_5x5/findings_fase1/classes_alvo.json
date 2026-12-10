@@ -1,0 +1,4063 @@
+[
+ {
+  "coarse": "match|node",
+  "n_sigs": 6558,
+  "pattern": "(?P<g1>a[^a-c.]\\1)A{0,}|[b](?P=g1)b",
+  "string": "bb",
+  "op": "fullmatch",
+  "min_pattern": "(?P<g1>)|[b](?P=g1)b",
+  "min_string": "bb",
+  "tests": 104,
+  "outputs": {
+   "re": {
+    "m": false
+   },
+   "regex": {
+    "m": false
+   },
+   "pcre2": {
+    "m": false
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "match|node",
+  "n_sigs": 6558,
+  "pattern": "(?P<g1>(?!\\W+)\\1|\\.[\\w]{3}?[A-Za]|b+)",
+  "string": "",
+  "op": "fullmatch",
+  "min_pattern": "(?P<g>(?!W)\\1)",
+  "min_string": "",
+  "tests": 103,
+  "outputs": {
+   "re": "err",
+   "regex": "err",
+   "pcre2": {
+    "m": false
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "match|node",
+  "n_sigs": 6558,
+  "pattern": "(?P<g1>(?P=g1)\\.b+)a([^a-z]?.)a",
+  "string": ".bba a",
+  "op": "fullmatch",
+  "min_pattern": "(?P<g1>(?P=g1).+)(]?)",
+  "min_string": "a",
+  "tests": 233,
+  "outputs": {
+   "re": "err",
+   "regex": "err",
+   "pcre2": {
+    "m": false
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|node",
+  "n_sigs": 3220,
+  "pattern": "((?<!(?:\\S)(?P<g2>b*?)\\D+))?\\- (.(?P=g2)??)",
+  "string": "- b",
+  "op": "fullmatch",
+  "min_pattern": "((()))- (.()?)",
+  "min_string": "- b",
+  "tests": 229,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|node",
+  "n_sigs": 3220,
+  "pattern": "[a-za-cb-c](?:\\W(_?)*|b)*.",
+  "string": "cb\n--",
+  "op": "fullmatch",
+  "min_pattern": "[a-c](?:\\W(_?)*|b).",
+  "min_string": "b\n-",
+  "tests": 91,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|node",
+  "n_sigs": 3220,
+  "pattern": "[^__ ]+(a(?P<g2>$|b)?)+",
+  "string": "abaaaa",
+  "op": "fullmatch",
+  "min_pattern": "[^ ](a(?P<g>|b)?)",
+  "min_string": "aa",
+  "tests": 92,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "span|node",
+  "n_sigs": 2616,
+  "pattern": "[\\wc]|(?<=(?!\\Dc*.)$)",
+  "string": "\n",
+  "op": "search",
+  "min_pattern": "(?!c)$",
+  "min_string": "\n",
+  "tests": 36,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   }
+  }
+ },
+ {
+  "coarse": "span|node",
+  "n_sigs": 2616,
+  "pattern": "[A][cA-Zc]+|a|((\\1.)*c*)b",
+  "string": "ba-b",
+  "op": "search",
+  "min_pattern": "a|((\\1.)*c*)",
+  "min_string": "b",
+  "tests": 39,
+  "outputs": {
+   "re": "err",
+   "regex": "err",
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     null
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "span|node",
+  "n_sigs": 2616,
+  "pattern": "-+? (\\1|(?i:\\-+?){4}?a)(?:(?:\\b)*)",
+  "string": "- ----------a",
+  "op": "search",
+  "min_pattern": "(\\1|()a())",
+  "min_string": "a",
+  "tests": 168,
+  "outputs": {
+   "re": "err",
+   "regex": "err",
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     null,
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|re2+node",
+  "n_sigs": 1184,
+  "pattern": "(c{3,}|$)+",
+  "string": "cccccccc",
+  "op": "fullmatch",
+  "min_pattern": "(c{3}|$)+",
+  "min_string": "ccc",
+  "tests": 41,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|re2+node",
+  "n_sigs": 1184,
+  "pattern": "([b-c]*b?)+",
+  "string": "bcb",
+  "op": "fullmatch",
+  "min_pattern": "([c]*b?)+",
+  "min_string": "b",
+  "tests": 34,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|re2+node",
+  "n_sigs": 1184,
+  "pattern": ".(?:\\D[^\\w\\S.])(\\**|(?:\\.b+\\B)[\\W.A])+",
+  "string": "-\n **",
+  "op": "fullmatch",
+  "min_pattern": "([^.])(\\**|(?:\\B)[\\W])+",
+  "min_string": " *",
+  "tests": 147,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "span|re2+node",
+  "n_sigs": 583,
+  "pattern": "_+?[ ]|\\Da[ ]|$",
+  "string": "\n.-\n",
+  "op": "search",
+  "min_pattern": "$",
+  "min_string": "\n",
+  "tests": 13,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   },
+   "node": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   }
+  }
+ },
+ {
+  "coarse": "span|re2+node",
+  "n_sigs": 583,
+  "pattern": "( {2,2}Ab)*$|\\W[^ A-c][^ _]{1,4}|.a",
+  "string": "c0AA\n\n",
+  "op": "search",
+  "min_pattern": "$",
+  "min_string": "\n",
+  "tests": 39,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   },
+   "node": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   }
+  }
+ },
+ {
+  "coarse": "span|re2+node",
+  "n_sigs": 583,
+  "pattern": "$\\d{0,}",
+  "string": "0\n",
+  "op": "search",
+  "min_pattern": "$",
+  "min_string": "\n",
+  "tests": 11,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   },
+   "node": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   }
+  }
+ },
+ {
+  "coarse": "match|re2+node",
+  "n_sigs": 510,
+  "pattern": "[\\S][_a-z]*$",
+  "string": "  A_\n",
+  "op": "search",
+  "min_pattern": "[\\S][_]*$",
+  "min_string": "_\n",
+  "tests": 25,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "re2": {
+    "m": false
+   },
+   "node": {
+    "m": false
+   }
+  }
+ },
+ {
+  "coarse": "match|re2+node",
+  "n_sigs": 510,
+  "pattern": "(a{1,2}|b?c_)$\\s",
+  "string": "bc_\n",
+  "op": "fullmatch",
+  "min_pattern": "(}|c_)$\\s",
+  "min_string": "c_\n",
+  "tests": 56,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": false
+   },
+   "node": {
+    "m": false
+   }
+  }
+ },
+ {
+  "coarse": "match|re2+node",
+  "n_sigs": 510,
+  "pattern": "$[a-cA\\s]{1,5}?c*$",
+  "string": "\n",
+  "op": "fullmatch",
+  "min_pattern": "$[\\s]",
+  "min_string": "\n",
+  "tests": 22,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "re2": {
+    "m": false
+   },
+   "node": {
+    "m": false
+   }
+  }
+ },
+ {
+  "coarse": "match|regex",
+  "n_sigs": 206,
+  "pattern": "\\s(?=c[.bc]+|[^\\s\\S])(?P<g1>c*?)",
+  "string": "b0 a",
+  "op": "search",
+  "min_pattern": "(?=c|[^\\s\\S])(?P<g>c?)",
+  "min_string": "a",
+  "tests": 123,
+  "outputs": {
+   "re": {
+    "m": false
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": false
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": false
+   }
+  }
+ },
+ {
+  "coarse": "match|regex",
+  "n_sigs": 206,
+  "pattern": "a?|(?>[^\\W\\w][ b-cA-c])",
+  "string": ".A",
+  "op": "fullmatch",
+  "min_pattern": "(?>[^\\W\\w][A])",
+  "min_string": ".A",
+  "tests": 97,
+  "outputs": {
+   "re": {
+    "m": false
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": false
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "match|regex",
+  "n_sigs": 206,
+  "pattern": "b-(?:(?i:[^ _A-Z]b|c[^\\w_\\W]*))",
+  "string": "b-ca",
+  "op": "fullmatch",
+  "min_pattern": "(?:(?:[^\\w\\W]*))",
+  "min_string": "a",
+  "tests": 87,
+  "outputs": {
+   "re": {
+    "m": false
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": false
+   },
+   "re2": {
+    "m": false
+   },
+   "node": {
+    "m": false
+   }
+  }
+ },
+ {
+  "coarse": "span|regex",
+  "n_sigs": 55,
+  "pattern": "(a{3,}\\S? *)+[^\\D\\w\\W]|",
+  "string": "aaaaacA",
+  "op": "search",
+  "min_pattern": "(a{,})[^\\w\\W]|",
+  "min_string": "A",
+  "tests": 97,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": [
+     null
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": [
+     null
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": [
+     null
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "span|regex",
+  "n_sigs": 55,
+  "pattern": "([^ \\s\\S]|c|\\sb)\\1?",
+  "string": " b",
+  "op": "search",
+  "min_pattern": "([^\\s\\S]|b)",
+  "min_string": " b",
+  "tests": 57,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     1,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     1,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     1,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     1,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "span|regex",
+  "n_sigs": 55,
+  "pattern": "(\\-+)*?(?P<g2>\\B |c|-)A\\1",
+  "string": "------cA----",
+  "op": "search",
+  "min_pattern": "(-+)*( |c)A\\1",
+  "min_string": "--cA-",
+  "tests": 148,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     1,
+     5
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "match|re",
+  "n_sigs": 38,
+  "pattern": "^a??(\\B-(?= [aA-Z\\D]{3,5})|a\\D([cA-c]\\s)*){3,}+",
+  "string": "aaa a__\n_\na b\nA\n",
+  "op": "fullmatch",
+  "min_pattern": "a?((})|a\\D([A-c]\\s)*){3}+",
+  "min_string": "aaa a_",
+  "tests": 155,
+  "outputs": {
+   "re": {
+    "m": false
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     6
+    ],
+    "groups": [
+     [
+      4,
+      6
+     ],
+     null,
+     null
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     6
+    ],
+    "groups": [
+     [
+      4,
+      6
+     ],
+     null,
+     null
+    ]
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "match|re",
+  "n_sigs": 38,
+  "pattern": "(?:(?:\\.+[Acb]?(?:\\D+c){3,5}+))",
+  "string": "...c-c\ncc-aAbcac",
+  "op": "fullmatch",
+  "min_pattern": "(?:(?:(?:\\D+){3}+))",
+  "min_string": "c\nc",
+  "tests": 120,
+  "outputs": {
+   "re": {
+    "m": false
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": []
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "match|re",
+  "n_sigs": 38,
+  "pattern": "c((ba++)+.)(?:[^\\dA-c]+){4}+",
+  "string": "cbabaaabaaa-. -\n",
+  "op": "fullmatch",
+  "min_pattern": "(())(?:[^d]+){4}+",
+  "min_string": ". -\n",
+  "tests": 147,
+  "outputs": {
+   "re": {
+    "m": false
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "groups|re2",
+  "n_sigs": 32,
+  "pattern": "((?P<g2>\\-b|a.+)*?)*?c[  ]",
+  "string": "-b-b-bc ",
+  "op": "fullmatch",
+  "min_pattern": "((.)*?)*?[ ]",
+  "min_string": "bc ",
+  "tests": 140,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|re2",
+  "n_sigs": 32,
+  "pattern": "(c*?)*?|_",
+  "string": "ccccc",
+  "op": "fullmatch",
+  "min_pattern": "(c*?)*?|_",
+  "min_string": "cc",
+  "tests": 26,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|re2",
+  "n_sigs": 32,
+  "pattern": "((?:bc)*?)*?\\*{3}[^.\\W]{0}",
+  "string": "bcbc***",
+  "op": "fullmatch",
+  "min_pattern": "((?:bc)*?)*?\\*{3}[W]{0}",
+  "min_string": "bcbc***",
+  "tests": 92,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     7
+    ],
+    "groups": [
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     7
+    ],
+    "groups": [
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     7
+    ],
+    "groups": [
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     7
+    ],
+    "groups": [
+     [
+      0,
+      4
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     7
+    ],
+    "groups": [
+     [
+      2,
+      4
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|re+regex",
+  "n_sigs": 23,
+  "pattern": "-\\b([baA]??){3,5}",
+  "string": "-a",
+  "op": "fullmatch",
+  "min_pattern": "-\\b([a]??){3,5}",
+  "min_string": "-a",
+  "tests": 73,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|re+regex",
+  "n_sigs": 23,
+  "pattern": "b(\\B|a+){0,5}b{3,}\\w",
+  "string": "baaabbb0",
+  "op": "fullmatch",
+  "min_pattern": "b(\\B|a){0,5}b{3}\\w",
+  "min_string": "babbb0",
+  "tests": 104,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     6
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     6
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     6
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     6
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     6
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|re+regex",
+  "n_sigs": 23,
+  "pattern": "a(\\W??\\B){1,4}|a{2}(?P<g2>c\\-\\S)",
+  "string": "a .-",
+  "op": "fullmatch",
+  "min_pattern": "a(\\W??){1,4}",
+  "min_string": "a-",
+  "tests": 73,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "span|re2",
+  "n_sigs": 18,
+  "pattern": "^*$|23",
+  "string": "0\n-\n",
+  "op": "search",
+  "min_pattern": "^*$",
+  "min_string": "\n",
+  "tests": 13,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "pcre2": "err",
+   "re2": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   },
+   "node": "err"
+  }
+ },
+ {
+  "coarse": "span|re2",
+  "n_sigs": 18,
+  "pattern": "$+?",
+  "string": "0c0\n",
+  "op": "search",
+  "min_pattern": "$+",
+  "min_string": "\n",
+  "tests": 10,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "pcre2": "err",
+   "re2": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   },
+   "node": "err"
+  }
+ },
+ {
+  "coarse": "span|re2",
+  "n_sigs": 18,
+  "pattern": "$+\\!?|=+1]|-130",
+  "string": "a0  - \n",
+  "op": "search",
+  "min_pattern": "$+",
+  "min_string": "\n",
+  "tests": 16,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "pcre2": "err",
+   "re2": {
+    "m": true,
+    "span": [
+     1,
+     1
+    ],
+    "groups": []
+   },
+   "node": "err"
+  }
+ },
+ {
+  "coarse": "groups|pcre2",
+  "n_sigs": 18,
+  "pattern": "((?:a[a-za-z]*)){2}+\\1 |^[^bbc]{2,4}?(|a){1,3}",
+  "string": "0 .a",
+  "op": "fullmatch",
+  "min_pattern": "((a*)){2}+\\1[^c]{,4}?(|a){,3}",
+  "min_string": ".a",
+  "tests": 165,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "groups|pcre2",
+  "n_sigs": 18,
+  "pattern": "((\\W))(b{3,4}?\\.(?>aa))*(|\\2c){1,5}-",
+  "string": "\n\nc\nc\nc-",
+  "op": "fullmatch",
+  "min_pattern": "((\\W))((?))(|\\2c){,5}-",
+  "min_string": "\n\nc-",
+  "tests": 150,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": "err"
+  }
+ },
+ {
+  "coarse": "groups|pcre2",
+  "n_sigs": 18,
+  "pattern": "[ ]a*|[\\D](?<=([^cca]){0,1}?)a*",
+  "string": "\n",
+  "op": "fullmatch",
+  "min_pattern": "a|[\\D](?<=([^a]){0,1}?)",
+  "min_string": "\n",
+  "tests": 99,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     null
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "match|pcre2",
+  "n_sigs": 17,
+  "pattern": "(?<=[cb-c]?+)bc+?",
+  "string": "bcc",
+  "op": "fullmatch",
+  "min_pattern": "(?<=[b]?+)bc",
+  "min_string": "bc",
+  "tests": 77,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": false
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "match|pcre2",
+  "n_sigs": 17,
+  "pattern": "a(?<=a?+\\w).",
+  "string": "a0",
+  "op": "fullmatch",
+  "min_pattern": "a(?<=a?+\\w).",
+  "min_string": "a0",
+  "tests": 29,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": false
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "match|pcre2",
+  "n_sigs": 17,
+  "pattern": "\\Pc",
+  "string": " \n 0 .",
+  "op": "search",
+  "min_pattern": "\\Pc",
+  "min_string": ".",
+  "tests": 11,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": false
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "re2": "err",
+   "node": {
+    "m": false
+   }
+  }
+ },
+ {
+  "coarse": "groups|pcre2+re2",
+  "n_sigs": 14,
+  "pattern": "(\\D*?){3,5}",
+  "string": ".\nA\n-",
+  "op": "fullmatch",
+  "min_pattern": "(\\D*?){3,5}",
+  "min_string": "\n-",
+  "tests": 19,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|pcre2+re2",
+  "n_sigs": 14,
+  "pattern": "((-c)|c+c+|_)(b*?){2,4}?",
+  "string": "ccccbbbb",
+  "op": "fullmatch",
+  "min_pattern": "(()cc)(b*?){2,4}",
+  "min_string": "ccbb",
+  "tests": 86,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|pcre2+re2",
+  "n_sigs": 14,
+  "pattern": " {1}(( *?|[\\sb]c)){1,3}",
+  "string": "    ",
+  "op": "fullmatch",
+  "min_pattern": " {1}(( *?|c)){1,3}",
+  "min_string": "   ",
+  "tests": 55,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "span|pcre2",
+  "n_sigs": 8,
+  "pattern": ".{0}(?<!.?+\\b)",
+  "string": "c- -.",
+  "op": "search",
+  "min_pattern": ".{0}(?<!.?+\\b)",
+  "min_string": "c.",
+  "tests": 37,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     2,
+     2
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "span|pcre2",
+  "n_sigs": 8,
+  "pattern": "[ab-c\\s] |.(?<!a?+)|[_a]",
+  "string": "0a",
+  "op": "search",
+  "min_pattern": " |(?<!a?+)|[a]",
+  "min_string": "a",
+  "tests": 50,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": []
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "span|pcre2",
+  "n_sigs": 8,
+  "pattern": "(\\B(b*)|. \\2)+c+",
+  "string": "  _ cccc",
+  "op": "search",
+  "min_pattern": "(\\B()| \\2)+c",
+  "min_string": " cc",
+  "tests": 71,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     2,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|pcre2+re2+node",
+  "n_sigs": 8,
+  "pattern": "a(.*?){1,5}|\\Ba{4}?",
+  "string": "aaaa",
+  "op": "fullmatch",
+  "min_pattern": "(.*?){1,5}",
+  "min_string": "aa",
+  "tests": 60,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|pcre2+re2+node",
+  "n_sigs": 8,
+  "pattern": "\\S{0,2}[a-ca]([bc]*?){1,4}",
+  "string": "Abbbc",
+  "op": "fullmatch",
+  "min_pattern": "\\S{0,2}[a-c]([bc]*?){1,4}",
+  "min_string": "Abbbc",
+  "tests": 56,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      3,
+      5
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      3,
+      5
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      4,
+      5
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|pcre2+re2+node",
+  "n_sigs": 8,
+  "pattern": "-a[b\\w\\w]((?i: +)?.*?){1,5}",
+  "string": "-a_.  ",
+  "op": "fullmatch",
+  "min_pattern": "-[\\w](().*?){1,5}",
+  "min_string": "-a_.",
+  "tests": 148,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "re2": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|regex",
+  "n_sigs": 7,
+  "pattern": "bb(?<!..?\\.)|(A||c){0,3}-",
+  "string": "c-",
+  "op": "fullmatch",
+  "min_pattern": "(?<!.?)|(|c){0,3}-",
+  "min_string": "c-",
+  "tests": 115,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|regex",
+  "n_sigs": 7,
+  "pattern": "((.|-A|b*b+)b?)+b+-\\2+",
+  "string": "-Ab-Abbbb--A-A",
+  "op": "fullmatch",
+  "min_pattern": "((.+)b?)+b+-\\2",
+  "min_string": "b-Abb--A",
+  "tests": 114,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     8
+    ],
+    "groups": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     8
+    ],
+    "groups": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     8
+    ],
+    "groups": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     8
+    ],
+    "groups": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|regex",
+  "n_sigs": 7,
+  "pattern": "(?>[b.]b*?){0}?(c*a+|\\B\\-{3,4}?|c$)+\\1",
+  "string": "cccaaaccaaaccaaa",
+  "op": "fullmatch",
+  "min_pattern": "(?>[.]){0}(c*a+|{)+\\1",
+  "min_string": "ccaaaccaaa",
+  "tests": 209,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     10
+    ],
+    "groups": [
+     [
+      8,
+      9
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     10
+    ],
+    "groups": [
+     [
+      0,
+      5
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     10
+    ],
+    "groups": [
+     [
+      8,
+      9
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "match|re2",
+  "n_sigs": 5,
+  "pattern": ".$?$",
+  "string": "_0a \n",
+  "op": "search",
+  "min_pattern": ".$?$",
+  "min_string": " \n",
+  "tests": 16,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "pcre2": "err",
+   "re2": {
+    "m": false
+   },
+   "node": "err"
+  }
+ },
+ {
+  "coarse": "match|re2",
+  "n_sigs": 5,
+  "pattern": "3:^+0!|.$",
+  "string": ".c0-A\n",
+  "op": "search",
+  "min_pattern": "^+!|.$",
+  "min_string": "A\n",
+  "tests": 34,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "pcre2": "err",
+   "re2": {
+    "m": false
+   },
+   "node": "err"
+  }
+ },
+ {
+  "coarse": "match|re2",
+  "n_sigs": 5,
+  "pattern": "[(++?|c{!+Ac$,(.2]0*$?$",
+  "string": "0\nb.\n0c\n",
+  "op": "search",
+  "min_pattern": "[c]0*$?$",
+  "min_string": "c\n",
+  "tests": 57,
+  "outputs": {
+   "re": "err",
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     1
+    ],
+    "groups": []
+   },
+   "pcre2": "err",
+   "re2": {
+    "m": false
+   },
+   "node": "err"
+  }
+ },
+ {
+  "coarse": "span|re",
+  "n_sigs": 4,
+  "pattern": "\\w+?|(?P<g1>a* +){3}+b+|-",
+  "string": "    a    bbbb",
+  "op": "search",
+  "min_pattern": "\\w|(?P<g>a* +){3}+|-",
+  "min_string": "   b",
+  "tests": 116,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     3,
+     4
+    ],
+    "groups": [
+     null
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "span|re",
+  "n_sigs": 4,
+  "pattern": "[^a\\d]aa{3,5}|(?P<g1>(?!\\b)\\W?){3,3}+\\S+",
+  "string": "\n\n00",
+  "op": "search",
+  "min_pattern": "(?P<g>(?!\\b)\\W?){3}+\\S",
+  "min_string": "\n00",
+  "tests": 114,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     2,
+     3
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "span|re",
+  "n_sigs": 4,
+  "pattern": "((?:a{1,} )|(?:-a*)){2,}+",
+  "string": "-aaaaaa aaa -a-a",
+  "op": "search",
+  "min_pattern": "((?:a{1} )|(?:-a*)){2}+",
+  "min_string": "-a -",
+  "tests": 120,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     1,
+     4
+    ],
+    "groups": [
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     3
+    ],
+    "groups": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ },
+ {
+  "coarse": "groups|regex+node",
+  "n_sigs": 2,
+  "pattern": "(?:(\\BA+)|\\1{1,4}?c( ab)|[a-cA-c])*?a",
+  "string": "AAAAAc aba",
+  "op": "fullmatch",
+  "min_pattern": "(?:(A+)|\\1c( )|[A-c])*",
+  "min_string": "AAAc ",
+  "tests": 212,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     null,
+     [
+      4,
+      5
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|regex+node",
+  "n_sigs": 2,
+  "pattern": "(?:(aa{1,})|\\1\\w)*?((_)b)??[A ][.]*",
+  "string": "aaaaaaaaaab .",
+  "op": "fullmatch",
+  "min_pattern": "(?:(a{1,})|\\1\\w)*()[ ]",
+  "min_string": "aaaaaab ",
+  "tests": 242,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     8
+    ],
+    "groups": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      7
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     8
+    ],
+    "groups": [
+     [
+      0,
+      3
+     ],
+     [
+      7,
+      7
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     8
+    ],
+    "groups": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      7
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     8
+    ],
+    "groups": [
+     null,
+     [
+      7,
+      7
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "span|regex+node",
+  "n_sigs": 2,
+  "pattern": "c?b((.{0,}b)*a+\\2|\\*|[__]*)*(?:(?![\\Da_])a)?",
+  "string": "b___AA_baaaAA_ba",
+  "op": "search",
+  "min_pattern": "b((.{0,}b)*a\\2|_)*(())",
+  "min_string": "b_AA_baAA_ba",
+  "tests": 401,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     11
+    ],
+    "groups": [
+     [
+      2,
+      11
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      11,
+      11
+     ],
+     [
+      11,
+      11
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     null,
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     11
+    ],
+    "groups": [
+     [
+      2,
+      11
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      11,
+      11
+     ],
+     [
+      11,
+      11
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     12
+    ],
+    "groups": [
+     [
+      11,
+      12
+     ],
+     null,
+     [
+      12,
+      12
+     ],
+     [
+      12,
+      12
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "span|regex+node",
+  "n_sigs": 2,
+  "pattern": "(?:(\\..* {2,4}?)*?)\\1|",
+  "string": ".._  .-  .-  ",
+  "op": "search",
+  "min_pattern": "(?:(.* {2})*?)\\1",
+  "min_string": "  .-  .-  ",
+  "tests": 164,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     10
+    ],
+    "groups": [
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     2,
+     10
+    ],
+    "groups": [
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     10
+    ],
+    "groups": [
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     0
+    ],
+    "groups": [
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|regex+pcre2",
+  "n_sigs": 1,
+  "pattern": "([a]|c*?){1,4}[.]?(?:\\1\\Ba?)*?\\b",
+  "string": "aaccc.cccca",
+  "op": "search",
+  "min_pattern": "([a]|c*?){1,4}(\\1)?\\b",
+  "min_string": "accc",
+  "tests": 240,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      3,
+      4
+     ],
+     null
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      1,
+      4
+     ],
+     null
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     4
+    ],
+    "groups": [
+     [
+      3,
+      4
+     ],
+     null
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|pcre2+node",
+  "n_sigs": 1,
+  "pattern": "aa((?!\\SA)(|.)+){2,4}",
+  "string": "aac0",
+  "op": "fullmatch",
+  "min_pattern": "((?!A)(|.)+){2,4}",
+  "min_string": "c0",
+  "tests": 77,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": {
+    "m": true,
+    "span": [
+     0,
+     2
+    ],
+    "groups": [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "coarse": "groups|re",
+  "n_sigs": 1,
+  "pattern": "c*?c*+|b+|((?P<g2>aa?))+(a\\B|\\D??a+){3,3}+",
+  "string": "aaaaa aaaaaaaaa",
+  "op": "fullmatch",
+  "min_pattern": "((?P<g>a))+(a|\\D+){3}+",
+  "min_string": "aaa a",
+  "tests": 179,
+  "outputs": {
+   "re": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      3,
+      5
+     ]
+    ]
+   },
+   "regex": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "pcre2": {
+    "m": true,
+    "span": [
+     0,
+     5
+    ],
+    "groups": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "re2": "unsupported",
+   "node": "unsupported"
+  }
+ }
+]
