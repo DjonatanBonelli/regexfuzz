@@ -1,0 +1,748 @@
+{
+ "causas": {
+  "1": {
+   "a": 5.0,
+   "b": 9.37,
+   "c": 9.48,
+   "razao_b_a": 1.87
+  },
+  "2": {
+   "a": 5.0,
+   "b": 10.33,
+   "c": 10.5,
+   "razao_b_a": 2.07
+  },
+  "3": {
+   "a": 5.0,
+   "b": 11.0,
+   "c": 11.0,
+   "razao_b_a": 2.2
+  }
+ },
+ "metamorfico": {
+  "falhas": {
+   "node X04": 212,
+   "pcre2 X12": 5,
+   "pcre2 X13": 3,
+   "pcre2 X14": 2
+  },
+  "pcre2": [
+   {
+    "regex": "\\B ?(?:ca)?+\\W",
+    "variante": "\\B(?: |)(?:ca)?+\\W",
+    "string": " ",
+    "origem": "X12"
+   },
+   {
+    "regex": "[aA]b*(?>|\\.[_a-z])b",
+    "variante": "[aA](?:b*)*(?>|\\.[_a-z])b",
+    "string": "Abb",
+    "origem": "X13"
+   },
+   {
+    "regex": "(\\D ?|(?<!b\\W)(?=ab)){0}?^",
+    "variante": "((?<!b\\W)(?=ab)|\\D ?){0}?^",
+    "string": "",
+    "origem": "X14"
+   },
+   {
+    "regex": "(?:(?=\\.).(.*.*)|-{2}){0}[^b-cc]a{3}",
+    "variante": "(?:-{2}|(?=\\.).(.*.*)){0}[^b-cc]a{3}",
+    "string": "0aaa",
+    "origem": "X14"
+   },
+   {
+    "regex": "c*(?>[ab])?+c{2}",
+    "variante": "(?:c*)*(?>[ab])?+c{2}",
+    "string": "ccccc",
+    "origem": "X12"
+   },
+   {
+    "regex": "-*(?: .*)?+-",
+    "variante": "(?:-*)*(?: .*)?+-",
+    "string": "-",
+    "origem": "X12"
+   },
+   {
+    "regex": "[aA]?(\\d{3,3})?+a",
+    "variante": "(?:[aA]|)(\\d{3,3})?+a",
+    "string": "a",
+    "origem": "X12"
+   },
+   {
+    "regex": "[aA]?(\\d{3,3})?+a",
+    "variante": "(?:a|A)?(\\d{3,3})?+a",
+    "string": "a",
+    "origem": "X12"
+   },
+   {
+    "regex": "A*\\W*(?>(b)(-?Aa)_||_)A",
+    "variante": "(?:A*)*\\W*(?>(b)(-?Aa)_||_)A",
+    "string": "AAAA",
+    "origem": "X13"
+   },
+   {
+    "regex": "A*(?>c??|b)A",
+    "variante": "(?:A*)*(?>c??|b)A",
+    "string": "AAAA",
+    "origem": "X13"
+   }
+  ]
+ },
+ "rotulos": {
+  "amostra_100": {
+   "n": 100,
+   "mudam": {
+    "regex_corrigido": {
+     "classe negada que cobre tudo (regex)": 1
+    },
+    "sem_auto_possess": {
+     "PCRE2: auto-possessificação antes de grupo opcional possessivo (bug conhecido)": 1
+    }
+   }
+  },
+  "reducoes": {
+   "n": 1498,
+   "mudam": {
+    "jit": {
+     "direção do lookbehind nas capturas": 1,
+     "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)": 70,
+     "sintaxe {,n} ou {,}": 4
+    },
+    "jit_diverge": {
+     "direção do lookbehind nas capturas": 1,
+     "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)": 2
+    },
+    "regex_corrigido": {
+     "classe negada que cobre tudo (regex)": 114
+    },
+    "sem_auto_possess": {
+     "PCRE2: auto-possessificação antes de grupo opcional possessivo (bug conhecido)": 7,
+     "PCRE2: auto-possessificação antes de grupo atômico com ramo vazio (X13)": 6
+    },
+    "v8_corrigido": {
+     "classe negada que cobre tudo (regex)": 2,
+     "iteração vazia de quantificador": 2,
+     "backref para grupo aberto ou não participante": 1
+    }
+   }
+  },
+  "regras": {
+   "mudam": 205,
+   "causa_certa": 197,
+   "erradas": [
+    {
+     "regex": "(?<=(([\\w]){2,3})\\B)(){0}",
+     "string": "aaa",
+     "op": "search",
+     "classe": "groups|pcre2",
+     "regra": "direção do lookbehind nas capturas",
+     "muda_com": [
+      "jit",
+      "jit_diverge"
+     ]
+    },
+    {
+     "regex": "(?(?<!.?+)(?: )|(?=\\*))?a{,1}",
+     "string": " ",
+     "op": "search",
+     "classe": "span|pcre2",
+     "regra": "sintaxe {,n} ou {,}",
+     "muda_com": [
+      "jit"
+     ]
+    },
+    {
+     "regex": "(())((?i: |[^a]*))",
+     "string": "A",
+     "op": "search",
+     "classe": "span|node",
+     "regra": "iteração vazia de quantificador",
+     "muda_com": [
+      "v8_corrigido"
+     ]
+    },
+    {
+     "regex": "(?<=[\\D]?+)(?i:\\*{,3}b[_]{1})",
+     "string": "*B_",
+     "op": "search",
+     "classe": "span|pcre2",
+     "regra": "sintaxe {,n} ou {,}",
+     "muda_com": [
+      "jit"
+     ]
+    },
+    {
+     "regex": "(?<=(?>\\S{,1}\\D))",
+     "string": "bb",
+     "op": "search",
+     "classe": "span|pcre2",
+     "regra": "sintaxe {,n} ou {,}",
+     "muda_com": [
+      "jit"
+     ]
+    },
+    {
+     "regex": "(?i:]|[a]{2})",
+     "string": "AA",
+     "op": "search",
+     "classe": "match|node",
+     "regra": "iteração vazia de quantificador",
+     "muda_com": [
+      "v8_corrigido"
+     ]
+    },
+    {
+     "regex": "(?<! {0,4}+).{,3}",
+     "string": " ",
+     "op": "fullmatch",
+     "classe": "match|pcre2",
+     "regra": "sintaxe {,n} ou {,}",
+     "muda_com": [
+      "jit"
+     ]
+    },
+    {
+     "regex": "(-(?i:|[^A-Z])a)+\\1b(?=\\*?)",
+     "string": "-ba-.a-.ab",
+     "op": "fullmatch",
+     "classe": "match|node",
+     "regra": "backref para grupo aberto ou não participante",
+     "muda_com": [
+      "v8_corrigido"
+     ]
+    }
+   ]
+  },
+  "causas_corrigidas": {
+   "mediana": {
+    "a": 5.0,
+    "b": 11.0,
+    "c": 11.0
+   },
+   "total": {
+    "a": 6,
+    "b": 15,
+    "c": 18
+   }
+  }
+ },
+ "dialeto": {
+  "casos": 14,
+  "arquivo": "findings/exemplos_dialeto.md"
+ },
+ "cobertura": {
+  "por_arquivo": [
+   {
+    "arquivo": "_compiler.py",
+    "ramos": 324,
+    "ponto": "fim",
+    "pct_a": 45.5,
+    "pct_b": 66.4,
+    "pct_c": 66.4,
+    "p_holm_ab": 0.00018,
+    "A12_ab": 0.0
+   },
+   {
+    "arquivo": "_compiler.py",
+    "ramos": 324,
+    "ponto": "n_comum",
+    "pct_a": 44.4,
+    "pct_b": 66.4,
+    "pct_c": 66.4,
+    "p_holm_ab": 0.00018,
+    "A12_ab": 0.0
+   },
+   {
+    "arquivo": "_parser.py",
+    "ramos": 470,
+    "ponto": "fim",
+    "pct_a": 62.1,
+    "pct_b": 49.4,
+    "pct_c": 49.4,
+    "p_holm_ab": 0.00019,
+    "A12_ab": 1.0
+   },
+   {
+    "arquivo": "_parser.py",
+    "ramos": 470,
+    "ponto": "n_comum",
+    "pct_a": 59.9,
+    "pct_b": 49.4,
+    "pct_c": 49.4,
+    "p_holm_ab": 0.00019,
+    "A12_ab": 1.0
+   },
+   {
+    "arquivo": "_regex_core.py",
+    "ramos": 1092,
+    "ponto": "fim",
+    "pct_a": 44.7,
+    "pct_b": 36.6,
+    "pct_c": 36.6,
+    "p_holm_ab": 0.00019,
+    "A12_ab": 1.0
+   },
+   {
+    "arquivo": "_regex_core.py",
+    "ramos": 1092,
+    "ponto": "n_comum",
+    "pct_a": 43.2,
+    "pct_b": 36.6,
+    "pct_c": 36.6,
+    "p_holm_ab": 0.00019,
+    "A12_ab": 1.0
+   }
+  ],
+  "gramatica_mesmos_ramos": true,
+  "regex_core_so_baseline": {
+   "mediana": {
+    "so_baseline": 130.5,
+    "levam_a_erro": 28.0,
+    "sintaxe_fora_da_gramatica": 62.5,
+    "erro_ou_fora": 79.5
+   },
+   "runs": [
+    {
+     "run": "a_r1",
+     "so_baseline": 130,
+     "levam_a_erro": 28,
+     "sintaxe_fora_da_gramatica": 63,
+     "erro_ou_fora": 80
+    },
+    {
+     "run": "a_r2",
+     "so_baseline": 128,
+     "levam_a_erro": 28,
+     "sintaxe_fora_da_gramatica": 59,
+     "erro_ou_fora": 77
+    },
+    {
+     "run": "a_r3",
+     "so_baseline": 132,
+     "levam_a_erro": 29,
+     "sintaxe_fora_da_gramatica": 60,
+     "erro_ou_fora": 79
+    },
+    {
+     "run": "a_r4",
+     "so_baseline": 133,
+     "levam_a_erro": 29,
+     "sintaxe_fora_da_gramatica": 64,
+     "erro_ou_fora": 82
+    },
+    {
+     "run": "a_r5",
+     "so_baseline": 136,
+     "levam_a_erro": 29,
+     "sintaxe_fora_da_gramatica": 65,
+     "erro_ou_fora": 83
+    },
+    {
+     "run": "a_r6",
+     "so_baseline": 125,
+     "levam_a_erro": 27,
+     "sintaxe_fora_da_gramatica": 58,
+     "erro_ou_fora": 75
+    },
+    {
+     "run": "a_r7",
+     "so_baseline": 131,
+     "levam_a_erro": 28,
+     "sintaxe_fora_da_gramatica": 61,
+     "erro_ou_fora": 79
+    },
+    {
+     "run": "a_r8",
+     "so_baseline": 133,
+     "levam_a_erro": 30,
+     "sintaxe_fora_da_gramatica": 65,
+     "erro_ou_fora": 84
+    },
+    {
+     "run": "a_r9",
+     "so_baseline": 130,
+     "levam_a_erro": 27,
+     "sintaxe_fora_da_gramatica": 62,
+     "erro_ou_fora": 79
+    },
+    {
+     "run": "a_r10",
+     "so_baseline": 130,
+     "levam_a_erro": 28,
+     "sintaxe_fora_da_gramatica": 64,
+     "erro_ou_fora": 81
+    }
+   ]
+  }
+ },
+ "referencia": {
+  "amostra_100": {
+   "dialeto / de acordo": 98,
+   "suspeita / de acordo": 2
+  },
+  "reducoes": {
+   "n": 1498,
+   "modeladas": 1456,
+   "de acordo": 1413,
+   "sem modelo": 42,
+   "bug rotulado como dialeto": 23,
+   "dialeto rotulado como bug": 19,
+   "bug trocado": 1,
+   "classes_com_desvio": 18,
+   "classes": 34
+  },
+  "causas_corrigidas": {
+   "mediana": {
+    "a": 5.0,
+    "b": 11.0,
+    "c": 12.0
+   },
+   "razao_b_a": 2.2,
+   "total": {
+    "a": 6,
+    "b": 15,
+    "c": 18
+   }
+  },
+  "rotulos_corrigidos": [
+   {
+    "regex": "[c]*.*(?:(c){2}A{,}|[^s]+){2}+",
+    "string": "ccb",
+    "op": "fullmatch",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "re: {n}+ possessivo difere da forma atômica (X02)"
+   },
+   {
+    "regex": "(()){0}(?<=[^z]?+[\\D])",
+    "string": ".c",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "([b]*\\W*?){,3}a((\\1++)|)",
+    "string": "b-a",
+    "op": "fullmatch",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "regex: backref para grupo repetido (X01)"
+   },
+   {
+    "regex": "((?<=(\\S)?+[a-z])(b))?-",
+    "string": "bb-",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "(a{0}(\\D))*?([c]{,5}\\B)*\\2",
+    "string": "cc",
+    "op": "fullmatch",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "regex: backref para grupo repetido (X01)"
+   },
+   {
+    "regex": "[c](?<=(?:b|.)?+.)c",
+    "string": "cc",
+    "op": "fullmatch",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": ".+(?<=((?P<g>\\B[a]?))(\\1{5}+)[c])",
+    "string": "cc",
+    "op": "fullmatch",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": ".( {,4} ){3}+",
+    "string": "    ",
+    "op": "fullmatch",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "re: {n}+ possessivo difere da forma atômica (X02)"
+   },
+   {
+    "regex": "(a{0}(\\D))*?([A]+c{,5}\\B)*\\2",
+    "string": "AAA",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "regex: backref para grupo repetido (X01)"
+   },
+   {
+    "regex": "(?<=(?=()?+)\\1{4})",
+    "string": "",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "(?:(?<=(.){2}).{1})\\1",
+    "string": "_.-_",
+    "op": "search",
+    "regra": "regex: backref para grupo repetido (X01)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "[^c]{,3}(?:a|a-){3}+",
+    "string": "aaa-a",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "re: {n}+ possessivo difere da forma atômica (X02)"
+   },
+   {
+    "regex": "(?<=(?:b?+b{1}|_))",
+    "string": "b",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "(())((?i: |[^a]*))",
+    "string": "A",
+    "op": "search",
+    "regra": "iteração vazia de quantificador",
+    "corrigido": "X04"
+   },
+   {
+    "regex": "(?<= .{0,1}+)",
+    "string": " ",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "a(?>|\\1)(?P<g>c*[^a]*?){1}+",
+    "string": "a\n",
+    "op": "fullmatch",
+    "regra": "PCRE2: auto-possessificação antes de grupo atômico com ramo vazio (X13)",
+    "corrigido": "regex: {1}+ possessivo não é atômico"
+   },
+   {
+    "regex": "(?<=[\\D]?+)(?i:\\*{,3}b[_]{1})",
+    "string": "*B_",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)"
+   },
+   {
+    "regex": "(?>)[ ]|(([A-c]))(?i: .{,4}){3}+",
+    "string": "_   ",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "re: {n}+ possessivo difere da forma atômica (X02)"
+   },
+   {
+    "regex": "(c){2,}(?<=(\\1){4})",
+    "string": "cccc",
+    "op": "fullmatch",
+    "regra": "regex: backref para grupo repetido (X01)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "(c+(?<=c{1,3}+c|A)a)()-",
+    "string": "cca-",
+    "op": "fullmatch",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "((?<=c{1,3}+c|A)a)?()-",
+    "string": "cca-",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "b(?<=}?(.?+)b)|",
+    "string": "b",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "(?:([^A]?){,2}\\*)*\\1",
+    "string": "*\n*",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "regex: backref para grupo repetido (X01)"
+   },
+   {
+    "regex": "(?>(b\\b)(?<=b??(?P<g>.??)))",
+    "string": "b",
+    "op": "fullmatch",
+    "regra": "PCRE2: auto-possessificação antes de grupo atômico com ramo vazio (X13)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "$(()\\b())(?<=d{2}+|(\\b)\\4|.)",
+    "string": "0",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "(?<=(?>\\S{,1}\\D))",
+    "string": "bb",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)"
+   },
+   {
+    "regex": "(?: (?:|\\**a[W]{,3})){3}+",
+    "string": " a   ",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "re: {n}+ possessivo difere da forma atômica (X02)"
+   },
+   {
+    "regex": "(?i:]|[a]{2})",
+    "string": "AA",
+    "op": "search",
+    "regra": "iteração vazia de quantificador",
+    "corrigido": "X04"
+   },
+   {
+    "regex": "(?<! {0,4}+).{,3}",
+    "string": " ",
+    "op": "fullmatch",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)"
+   },
+   {
+    "regex": "c(?<!(\\S)?+c)",
+    "string": "c",
+    "op": "fullmatch",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "b{,5}((?:(..*)){2}+)*",
+    "string": "..",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "re: {n}+ possessivo difere da forma atômica (X02)"
+   },
+   {
+    "regex": "(\\W??){1,4}A(?=)\\1",
+    "string": "- A ",
+    "op": "search",
+    "regra": "iteração vazia em repetição contada ou preguiçosa",
+    "corrigido": "regex: backref para grupo repetido (X01)"
+   },
+   {
+    "regex": "(?i:]|a{,}-|(.{3})){2}+",
+    "string": "aaA-A0",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "re: {n}+ possessivo difere da forma atômica (X02)"
+   },
+   {
+    "regex": "(b?\\sa(?<=[\\w]?+a))()|\\B",
+    "string": " a",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "(-(?i:|[^A-Z])a)+\\1b(?=\\*?)",
+    "string": "-ba-.a-.ab",
+    "op": "fullmatch",
+    "regra": "backref para grupo aberto ou não participante",
+    "corrigido": "X04"
+   },
+   {
+    "regex": "[\\D](?<!.[^a]?+)",
+    "string": "A",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "\\s(?:(|-)){0,5}\\1",
+    "string": " ---",
+    "op": "fullmatch",
+    "regra": "iteração vazia em repetição contada ou preguiçosa",
+    "corrigido": "regex: backref para grupo repetido (X01)"
+   },
+   {
+    "regex": "\\.+(?<!(\\S){1}+\\1s?)",
+    "string": "..",
+    "op": "search",
+    "regra": "possessivo ou atômico dentro de lookbehind (PCRE2 x regex)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "[c](?<=(.??))[a](?>bc)",
+    "string": "cabc",
+    "op": "fullmatch",
+    "regra": "PCRE2: auto-possessificação antes de grupo atômico com ramo vazio (X13)",
+    "corrigido": "direção do lookbehind nas capturas"
+   },
+   {
+    "regex": "a(c*|-a+){0,5}\\1",
+    "string": "a-a-aa-aa",
+    "op": "fullmatch",
+    "regra": "iteração vazia em repetição contada ou preguiçosa",
+    "corrigido": "regex: backref para grupo repetido (X01)"
+   },
+   {
+    "regex": "\\b[_]{,}|( .*){2}+",
+    "string": " A ",
+    "op": "search",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "re: {n}+ possessivo difere da forma atômica (X02)"
+   },
+   {
+    "regex": "(c{,5}-.*|c){2}+",
+    "string": "c-",
+    "op": "fullmatch",
+    "regra": "sintaxe {,n} ou {,}",
+    "corrigido": "re: {n}+ possessivo difere da forma atômica (X02)"
+   },
+   {
+    "regex": "(?<!c?)*(cc?)*\\1{2}",
+    "string": "cccccc",
+    "op": "search",
+    "regra": "backref para grupo aberto ou não participante",
+    "corrigido": "regex: backref para grupo repetido (X01)"
+   }
+  ],
+  "tabela_4": {
+   "casos": 11,
+   "de_acordo": 11
+  },
+  "corpus": {
+   "regexes": 2000,
+   "resultados": 92190,
+   "iguais": 92186,
+   "regexes_com_desvio": 1,
+   "desvios": [
+    {
+     "motor": "re",
+     "regex": "(?:(?P<g1>c?bc|[\\Sa]*|)\\W).*(\\1+a*){2}+(?P=g1)??",
+     "string": "_aA. b__aA_aA_aA",
+     "op": "fullmatch"
+    },
+    {
+     "motor": "re",
+     "regex": "(?:(?P<g1>c?bc|[\\Sa]*|)\\W).*(\\1+a*){2}+(?P=g1)??",
+     "string": "_aA. b_aA_aA_aA",
+     "op": "fullmatch"
+    },
+    {
+     "motor": "re",
+     "regex": "(?:(?P<g1>c?bc|[\\Sa]*|)\\W).*(\\1+a*){2}+(?P=g1)??",
+     "string": "_aA. b__aA_aA_aA",
+     "op": "search"
+    },
+    {
+     "motor": "re",
+     "regex": "(?:(?P<g1>c?bc|[\\Sa]*|)\\W).*(\\1+a*){2}+(?P=g1)??",
+     "string": "_aA. b_aA_aA_aA",
+     "op": "search"
+    }
+   ]
+  }
+ }
+}

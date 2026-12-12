@@ -1,10 +1,14 @@
-"""English versions of the paper and slide figures, rebuilt from the package CSVs."""
+"""Paper figure (granularity.pdf) and, with --slides, the PNG figures of the slides.
+
+Usage: make_figs.py <results/processed> <output folder> [--slides]
+"""
 import csv
 import sys
 import statistics as st
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.ticker
 from matplotlib.patches import FancyBboxPatch
 
 DATA = sys.argv[1]   # .../pacote-claude-ai/dados
@@ -102,6 +106,42 @@ def fig_causes():
     fig.tight_layout()
     fig.savefig(f"{OUT}/fig9_causes.png", bbox_inches="tight", facecolor="white")
     plt.close(fig)
+
+
+# Paper figure 2: the same runs counted in three units (vector, at print size) --
+def fig_granularity():
+    r = rows("m5_causas.csv")
+    cfgs, names = ["a", "b", "c"], ["Random\n", "Grammar\n", "Grammar\n+MR"]
+    units = [("unique_div", "Signatures"), ("unique_coarse", "Classes"), ("causas", "Distinct causes")]
+    style = {"font.family": "STIXGeneral", "font.size": 9, "axes.titlesize": 9.5, "xtick.labelsize": 8,
+             "ytick.labelsize": 8, "pdf.fonttype": 42, "grid.linewidth": 0.5, "axes.linewidth": 0.6,
+             "xtick.major.width": 0.6, "ytick.major.width": 0.6}
+    with plt.rc_context(style):
+        fig, axes = plt.subplots(1, 3, figsize=(5.9, 1.85))
+        for ax, (key, title) in zip(axes, units):
+            groups = [[float(x[key]) for x in r if x["config"] == c] for c in cfgs]
+            med = [st.median(g) for g in groups]
+            for i, (g, c) in enumerate(zip(groups, cfgs)):
+                xs = []  # runs with the same value sit side by side; signatures never repeat, so run order
+                for j, v in enumerate(g):
+                    k, n = (j, len(g)) if key == "unique_div" else (g[:j].count(v), g.count(v))
+                    xs.append(i + (k - (n - 1) / 2) * 0.07)
+                ax.scatter(xs, g, s=13, color=CFG[c], edgecolor="white", linewidth=0.4, zorder=3)
+                ax.plot([i - 0.38, i + 0.38], [med[i]] * 2, color=INK, linewidth=1.1, zorder=2)
+                ax.annotate(fmt(med[i]), (i, max(g)), xytext=(0, 4), textcoords="offset points",
+                            ha="center", va="bottom", color=INK)
+            ratio = med[1] / med[0]
+            ax.set_title(f"{title}\nGrammar/Random = {ratio:.0f}" + ("" if ratio > 10 else f"{ratio % 1:.1f}"[1:]),
+                         color=INK, fontweight="normal", linespacing=1.3)
+            ax.set_xticks(range(3)); ax.set_xticklabels(names)
+            ax.set_xlim(-0.5, 2.5); ax.set_ylim(0, max(max(g) for g in groups) * 1.2)
+            ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{int(v):,}"))
+            ax.yaxis.set_major_locator(matplotlib.ticker.MaxNLocator(4, integer=True))
+            ax.grid(axis="x", visible=False); ax.tick_params(length=2)
+        axes[0].set_ylabel("per 30-minute run")
+        fig.tight_layout(pad=0.3, w_pad=1.2)
+        fig.savefig(f"{OUT}/granularity.pdf")
+        plt.close(fig)
 
 
 # Figure: same time vs same number of regexes (M3) -----------------------------
@@ -223,5 +263,8 @@ def fig_coverage():
     plt.close(fig)
 
 
-fig_approach(); fig_causes(); fig_same_n(); fig_mutants(); fig_triage(); fig_coverage()
-print("ok")
+if __name__ == "__main__":
+    fig_granularity()
+    if "--slides" in sys.argv:  # PNG versions used by the slides
+        fig_approach(); fig_causes(); fig_same_n(); fig_mutants(); fig_triage(); fig_coverage()
+    print("ok")

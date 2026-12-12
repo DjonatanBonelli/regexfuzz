@@ -1,8 +1,8 @@
 # regexfuzz: fuzzing diferencial e metamórfico de motores de regex
 
-> **English summary.** Artifact of the paper *Dialect or Bug? Grammar-Based Fuzzing, Differential
-> Testing and Metamorphic Testing of Five Regular Expression Engines* (final project, Software
-> Testing, PPGPCA/UFFS, 2026). It generates regexes from a grammar (and from a random baseline),
+> **English summary.** Artifact of the paper *Dialect or Bug? An Empirical Evaluation of Differential
+> and Metamorphic Oracles for Regular Expression Engines* (final project, Software Testing,
+> PPGPCA/UFFS, 2026). It generates regexes from a grammar (and from a random baseline),
 > runs them on Python `re`, PyPI `regex`, PCRE2, RE2 and V8 (Node), compares the results
 > (differential oracle), checks metamorphic relations inside each engine, and reduces failing
 > cases with delta debugging. Paper source and PDF: `paper/sbc-en/`. Seeds: `configs/campaign.json`.
@@ -65,6 +65,10 @@ scripts/
   kappa.py              M6: kappa de Cohen quando a planilha cega for preenchida
   minimal_cases.py      saída de cada motor para os casos mínimos de findings/suspeitas.csv
   analyze.py            tabelas, estatística e figuras (regenera results/processed e figures)
+  paper_checks.py       números do artigo que não saem do analyze.py (origem das falhas metamórficas,
+                        checagem dos rótulos, limite de reduções, cobertura por arquivo)
+  reference_matcher.py  casador de referência: o resultado esperado de cada motor segundo as regras do
+                        próprio dialeto (usado para checar os rótulos da triagem)
   demo.py               demonstração rápida: casos mínimos, fuzzer por alguns segundos e ddmin ao vivo
   reduce_classes.py     busca dirigida da fase 1 (não usada na fase 2)
 configs/campaign.json   configurações, seeds, duração, amostras e parâmetros de M1, M5 e M6
@@ -178,6 +182,10 @@ instalados nunca são alterados.
 - RQ2/M6: `rq2_classes.csv`, `rq2_triagem100_proporcoes.csv`, `rq2_triagem100_causas.csv`,
   `rq2_mr_unique.jsonl`, `kappa.json`; `findings/`.
 - RQ3: `rq3_ddmin.csv`. Validade: `validity.csv`.
+- `paper_checks.json` (gerado por `scripts/paper_checks.py`) e `findings/exemplos_dialeto.md`
+  (Tabela 1 do artigo).
+- Numeração das perguntas no artigo: RQ1 geração, RQ2 precisão do diferencial, RQ3 os dois oráculos
+  nas faltas injetadas (M1), RQ4 ddmin. Os nomes dos arquivos seguem a numeração antiga.
 - Figuras: `results/figures/fig0` a `fig10`.
 
 ## Desvios em relação ao plano

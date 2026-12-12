@@ -5,17 +5,31 @@
 \usepackage[english]{babel}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{booktabs}
-\usepackage{array}
+\usepackage{microtype}
+\usepackage{array,booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
 
 \sloppy
+\urlstyle{same}
+\setlength{\textfloatsep}{14pt plus 2pt minus 4pt}
+\setlength{\floatsep}{16pt plus 2pt minus 2pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
 
 \newcommand{\Atwelve}{\ensuremath{\hat{A}_{12}}}
+% SBC places table captions above the table
+\newcommand{\tabcaption}[1]{\caption{#1}\par\vspace{4pt}}
+\newcommand{\answer}[2]{%
+  \par\vspace{4pt}\noindent
+  \fbox{\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule}{\textbf{Answer to #1.} #2}}%
+  \par\vspace{4pt}}
 
-\title{Dialect or Bug? Grammar-Based Fuzzing, Differential Testing and Metamorphic Testing of Five Regular Expression Engines}
+\title{Dialect or Bug? An Empirical Evaluation of Differential and Metamorphic Oracles for Regular Expression Engines}
 
 \author{Djonatan Bonelli\inst{1}, Eduardo Porfírio\inst{1}, João Piva\inst{1}}
 
+% TODO (authors): the SBC template requires the e-mails, after the address:
+% \email{\{user1,user2,user3\}@domain}
 \address{Graduate Program in Applied Computing (PPGPCA)\\
 Federal University of Fronteira Sul (UFFS) -- Chapecó, SC -- Brazil}
 
@@ -24,337 +38,355 @@ Federal University of Fronteira Sul (UFFS) -- Chapecó, SC -- Brazil}
 \maketitle
 
 \begin{abstract}
-The same regular expression can match differently in different engines, partly because of documented dialects and partly because of defects. We combine grammar-based fuzzing, differential testing, metamorphic testing and delta debugging on five engines (Python \texttt{re}, \texttt{regex}, PCRE2, RE2 and V8) and evaluate three configurations over 10 runs of 30 minutes each. The grammar beats a random baseline in valid regexes (92\% to 100\% against 31\% to 33\%) and in unique divergences (median 15,510 against 228 per run), but the gap falls from 68 times in signatures to 2.2 times in distinct causes, and the baseline covers more branches of the \texttt{regex} parser. In a random sample of 100 divergences, 98 are dialect differences. With 600 injected faults, the differential oracle kills 98\% of the observable subtle mutants and the metamorphic oracle 46\%; with the same number of regexes, adding the metamorphic oracle finds nothing new. The fuzzer rediscovered three known or likely known bugs (V8 and PCRE2) and led to eight suspected bugs with no report found in the issue trackers.
+Regular expression engines implement different dialects, so differential testing mixes documented differences with defects. Metamorphic testing avoids this noise, but what it misses has not been measured. We compare both oracles on five engines (\texttt{re}, \texttt{regex}, PCRE2, RE2 and V8) in 30 fuzzing runs. A large language model labels 98 of 100 sampled divergences as dialect, and a reference matcher that models each dialect agrees. All 222 metamorphic failures trace to bugs, but this oracle detects 46\% of the observable injected faults, against 98\% for the differential one. The campaign exposed eleven reported or suspected bugs, six with no report found. Grammar-based generation finds 68 times as many unique divergences as random generation, but only 2.2 times as many causes.
 \end{abstract}
 
 \section{Introduction}
 
-Regular expressions (regexes) are part of almost every system that processes text: input validation, lightweight parsers, security filters and search tools. Although their syntax looks alike, the engines that run them do not behave identically, and whoever moves a pattern from one language to another inherits semantic differences without noticing. Davis et al.~\cite{davis2019} studied regex reuse across languages and showed that such portability problems are common in practice.
+Regular expressions (regexes) are available in most programming languages, where they are used to validate input, extract data and filter traffic. The engines that execute them accept similar notations but do not implement the same language. In a study based on a corpus of more than 500,000 regexes, most of them compiled across languages, but 15\% showed semantic differences~\cite{davis2019}. The same study found bugs in the engines of V8, Python, Ruby and Rust, which indicates that the engines themselves require systematic testing.
 
-A simple example shows the problem. The pattern \verb!$!, used in a search over the string made of a single newline, matches at position 0 in Python \texttt{re}, in the \texttt{regex} module and in PCRE2, and at position 1 in RE2 and V8. The difference is documented: in the first three, the dollar sign also matches before a final newline; in the other two, only at the end of the text~\cite{re2syntax,pythonre,pcre2doc}. This is dialect, not a defect. A differential fuzzer finds thousands of such cases, and the hard part is separating them from divergences that contradict an engine's own documentation, that is, from bugs.
+Testing an engine requires an oracle, that is, a procedure that decides whether an observed result is correct. Since many engines are available, differential testing is a natural choice~\cite{mckeeman1998}: the same regex and the same string are submitted to several engines, and a disagreement indicates a possible defect. This reasoning assumes that the engines should agree, which is often not the case. Consider a search for \verb!$! in a string that contains only a newline. Python's \texttt{re}, the \texttt{regex} module and PCRE2 find a match at position~0, whereas RE2 and V8 find it at position~1. Each result follows the documentation of the engine that produced it~\cite{pythonre,pcre2doc,re2syntax,ecma262}. The disagreement is a difference of \emph{dialect}, not a defect. A fuzzer finds thousands of such cases, and each one must be classified as dialect or bug before it is useful to a developer.
 
-This work measures that separation and the quality of the oracles that produce it. We generate regexes from a grammar, run each one on five engines, compare the answers with a differential oracle and with a metamorphic oracle, and reduce the cases with delta debugging. Beyond counting divergences, we ask how much of what the differential oracle reports is dialect (precision) and how many real defects each oracle detects (recall), using 600 faults injected by mutation.
+Metamorphic testing~\cite{chen2018} avoids the comparison between engines. It checks relations that must hold within a single engine, for example that \verb!r|s! and \verb!s|r! match the same strings. ReTest~\cite{retest} adopts this strategy because dialects cause false positives in differential testing, and its authors leave the comparison between the two oracles for future work. To the best of our knowledge, this trade-off has not been quantified. It is not known how much of the output of a differential oracle is dialect, nor which defects are missed when the comparison between engines is abandoned.
 
-Our contributions are empirical:
+This paper quantifies both sides of the trade-off. We built a fuzzer that generates regexes, executes them on five engines, applies the two oracles and reduces divergent cases by delta debugging. We evaluated the oracles from three perspectives: the triage of a random sample of the divergences found in 30 runs of 30 minutes, the detection of 600 faults injected into two engines, and the bugs behind the observed failures. Because an oracle can only judge the inputs it receives, we also compared a grammar-based generator with a random one. The contributions are:
 \begin{itemize}
-\item a campaign of 10 runs of 30 minutes per configuration, with the three configurations running together in each batch so that they share the same CPU contention, compared at three granularities (signatures, classes and causes) and in code coverage;
-\item a measurement of the precision of the differential oracle: 98 of 100 sampled divergences are dialect;
-\item a measurement of the recall of the differential and metamorphic oracles with 600 mutants of \texttt{re} and \texttt{regex}, and a separation between the cost and the effect of the metamorphic oracle at the same number of regexes;
-\item 11 minimal cases: three bugs already reported by third parties (V8 and PCRE2), rediscovered by the fuzzer, and eight suspected bugs with no report found (\texttt{re}, \texttt{regex} and PCRE2).
+\item an estimate of the precision of differential testing for regex engines: 98 of 100 sampled divergences are dialect, and five dialect differences explain all of them, a result checked with a reference matcher that models each dialect (Section~\ref{sec:rq2});
+\item a comparison of the two oracles on the same inputs: every metamorphic failure traces to a reported or suspected bug, but the metamorphic oracle detects less than half of the observable injected faults (Section~\ref{sec:rq3});
+\item evidence that the unit of counting changes the conclusions of a fuzzing experiment: grammar-based generation surpasses random generation by a factor of 68 in unique divergences, but of 2.2 in distinct causes (Section~\ref{sec:rq1});
+\item eleven minimal cases of reported or suspected bugs in four engines, and a public artifact with the tool, the data and the labels (Sections~\ref{sec:rq2} and~\ref{sec:data}).
 \end{itemize}
 
-Metamorphic testing of regex engines is not new to this work: ReTest~\cite{retest} also combines a grammar with metamorphic relations. Section~\ref{sec:back} discusses this relation. Sections~\ref{sec:rq} to~\ref{sec:setup} define the questions, the methodology and the setup. Section~\ref{sec:res} presents the results, discussed in Section~\ref{sec:disc}. Section~\ref{sec:threats} covers threats to validity and Section~\ref{sec:conc} concludes.
+\section{Background}\label{sec:back}
 
-\section{Background and Related Work}\label{sec:back}
+\subsection{Regular Expression Engines and Dialects}
 
-\subsection{Regular expression engines and dialects}
+Engines differ in how they match and in the language they accept. RE2 guarantees matching time linear in the size of the input and, for this reason, supports neither backreferences nor lookaround~\cite{re2syntax}. Python's \texttt{re}~\cite{pythonre}, the third-party Python module \texttt{regex}~\cite{mrabregex}, PCRE2~\cite{pcre2doc} and V8, the JavaScript engine that follows the ECMAScript specification~\cite{ecma262}, rely on backtracking and support both constructs, each with its own rules.
 
-The engines we evaluate belong to different families. RE2 avoids backtracking, guarantees time linear in the input size and therefore offers neither backreferences nor lookaround~\cite{re2syntax}. Python \texttt{re}~\cite{pythonre}, the \texttt{regex} module~\cite{mrabregex}, PCRE2~\cite{pcre2doc} and V8, which follows ECMAScript~\cite{ecma262}, use backtracking and offer more features, each with its own rules. Some documented differences show up throughout this study:
-\begin{itemize}
-\item \textbf{The \texttt{\$} anchor.} In RE2 and JavaScript, the dollar sign matches only at the end of the text; in Python and PCRE2, also before a final newline~\cite{re2syntax,pythonre,pcre2doc}.
-\item \textbf{Backreference to a group that did not capture.} In ECMAScript, a backreference to a still undefined group matches the empty string (BackreferenceMatcher~\cite{ecma262}); in PCRE2, it fails~\cite{pcre2doc}; \texttt{re} and \texttt{regex} reject at compile time a backreference to a group that is still open.
-\item \textbf{Empty iteration.} ECMAScript rejects an iteration of a quantifier that consumes nothing and resets captures on each iteration (RepeatMatcher~\cite{ecma262}); PCRE2 accepts the empty iteration and moves on~\cite{pcre2doc}.
-\item \textbf{Syntax.} \verb!{,n}! means \verb!{0,n}! in Python and is literal in JavaScript, and \verb!{,}! is literal in PCRE2~\cite{pcre2doc}; \texttt{re} requires fixed-width lookbehind, unlike \texttt{regex} and V8.
-\end{itemize}
+Table~\ref{tab:dialect} shows the dialect differences that were most relevant in this study. Each of them follows from a documented rule of at least one engine. In ECMAScript, for instance, a backreference to a group that has not captured anything matches the empty string, captures are erased at each iteration of a quantifier, and an iteration that consumes no character is rejected~\cite{ecma262}. In PCRE2, such a backreference fails, and the empty iteration is accepted~\cite{pcre2doc}.
 
-\subsection{Testing techniques}
+\begin{table}[!htb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\tabcaption{Dialect differences between the engines (n/s: construct not supported).}
+\label{tab:dialect}
+\begin{tabular}{@{}lllllllll@{}}
+\toprule
+Difference & Regex & String & Observed & \texttt{re} & \texttt{regex} & PCRE2 & RE2 & V8 \\
+\midrule
+End anchor & \verb!$! & \verb!\n! & position & 0 & 0 & 0 & 1 & 1 \\
+Backreference, unset group & \verb!(a)?\1b! & \verb!b! & full match & no & no & no & n/s & yes \\
+Backreference, open group & \verb!(a\1)! & \verb!a! & full match & error & error & no & n/s & yes \\
+Empty iteration & \verb!(a?)*! & \verb!a! & group 1 & empty & empty & empty & \verb!a! & \verb!a! \\
+Capture reset & \verb!(?:(a)|b)*! & \verb!ab! & group 1 & \verb!a! & \verb!a! & \verb!a! & \verb!a! & unset \\
+Omitted lower bound & \verb!a{,2}! & \verb!aa! & full match & yes & yes & yes & no & no \\
+Variable-length lookbehind & \verb!(?<=a+)b! & \verb!ab! & search & error & yes & error & n/s & yes \\
+\bottomrule
+\end{tabular}
+\end{table}
 
-In \textbf{grammar-based fuzzing}, inputs are derived from a grammar of the expected format, which keeps most of them syntactically valid~\cite{fuzzingbook}. In \textbf{differential testing}, the same input runs on implementations of the same contract, and disagreements are candidate defects~\cite{mckeeman1998}. \textbf{Metamorphic testing} needs no external oracle: it checks relations between executions on related inputs, such as two regexes that must accept the same language~\cite{chen2018}. \textbf{Delta debugging} (ddmin) reduces a failing input to a minimal case that still reproduces the failure~\cite{zeller2002}. Finally, \textbf{mutation testing} injects small synthetic faults into the code and measures how many of them the tests detect~\cite{jia2011}; here it serves to measure the recall of the oracles.
+\subsection{Test Oracles in the Absence of a Common Specification}
 
-\subsection{Related work}
+The oracle problem is the difficulty of deciding whether the output of a program is correct for a given input~\cite{barr2015}. Both oracles studied here replace the specification with a comparison. \emph{Differential testing} compares independent implementations of the same functionality~\cite{mckeeman1998}. It can reveal any defect that changes the result of a minority of the implementations, but it also reports every legitimate difference between them. \emph{Metamorphic testing} compares executions of one implementation on related inputs~\cite{chen2018}. If the relation holds in every dialect, a failure always indicates a defect, but a defect that affects both executions in the same way remains hidden. Our study measures how much each limitation weighs in practice.
 
-Davis et al.~\cite{davis2019} show that regexes are not portable across languages, in semantics or in performance, and Davis et al.~\cite{davis2018} measure the impact of ReDoS (denial of service by catastrophic backtracking) across a package ecosystem. The closest work to ours is ReTest~\cite{retest}, which also combines grammar-based generation and metamorphic testing to test regex engines. Our study does not propose the technique; its contribution is measurement: five engines from the Python ecosystem plus V8, the fraction of the differential oracle's reports that are dialect, the recall of both oracles with injected faults, and a comparison of the two at the same number of regexes. In the evaluation we follow Klees et al.~\cite{klees2018} (repeated runs, a baseline, more than one metric) and Arcuri and Briand~\cite{arcuri2011} (non-parametric tests and effect sizes).
+\section{Related Work}\label{sec:related}
 
-\section{Research Questions and Objectives}\label{sec:rq}
+\textbf{Regular expression engines.} Previous studies examined the portability of regexes across languages~\cite{davis2019}, their worst-case matching time~\cite{davis2018} and the bugs that developers introduce when they write regexes~\cite{wang2022}. They focus on the regexes, whereas we test the engines. The closest work is ReTest~\cite{retest}. Its authors surveyed 22 engines, 11 of which are tested differentially, and analyzed 1,007 engine bugs, only 5\% of which were found by differential testing. They propose a grammar-aware fuzzer with 16 metamorphic relations derived from Kleene algebra, and plan to compare the false positive rate of its oracle with that of differential testing. We carry out such a comparison on five engines and add its counterpart, the faults that each oracle detects.
 
-Our goal is to measure the effectiveness and the oracle quality of a combination of grammar-based fuzzing, differential testing, metamorphic testing and ddmin applied to five regex engines.
+\textbf{Language implementations.} Differential testing of compilers depends on programs whose meaning does not vary from one compiler to another. Csmith generates C programs free of undefined and unspecified behavior~\cite{yang2011}, and equivalence modulo inputs compares variants of a program in the same compiler~\cite{le2014}. For JavaScript engines, JEST treats the language specification as an additional implementation~\cite{park2021}, and JIT-Picking compares the interpreter and the just-in-time (JIT) compiler of the same engine~\cite{bernhard2022}. Database systems face a problem similar to ours: the small common core of SQL dialects limits differential testing~\cite{slutz1998}, and metamorphic oracles that need a single system are an alternative~\cite{rigger2020}. These approaches circumvent legitimate differences by restricting the inputs or by replacing the oracle. We measure how large the problem is and what the replacement costs.
 
-\begin{description}
-\item[RQ1 (effectiveness).] With the same time, does the grammar find more divergences and exercise more code than a random generator? Does the metamorphic oracle help find more, or does it only cost time?
-\item[RQ2 (oracles).] How much of what the differential oracle reports is dialect? How many real defects does each oracle detect?
-\item[RQ3 (reduction).] How much does ddmin shrink the regex and the string, and with how many executions?
-\end{description}
+\textbf{Evaluation of fuzzers.} Random inputs are often rejected by the parser of the program under test, which motivates grammar-based generation~\cite{holler2012}. Methodological studies recommend repeated runs, statistical tests and counting bugs instead of raw failures~\cite{klees2018}, because distinct failures often share a cause~\cite{chen2013}. Coverage and bug finding are correlated, but they may rank fuzzers differently~\cite{bohme2022}. Mutation analysis provides an alternative measure of detection~\cite{gorz2023}, supported by evidence that the detection of mutants correlates with the detection of real faults~\cite{just2014}. We follow these recommendations and report divergences at three levels of granularity.
 
-\section{Methodology}\label{sec:met}
+\section{Testing Approach}\label{sec:approach}
 
-Figure~\ref{fig:approach} summarizes the pipeline: generator, harness, oracles and ddmin, followed by manual triage.
+Figure~\ref{fig:approach} shows the testing approach, whose steps are described below.
 
 \begin{figure}[!htb]
 \centering
-\includegraphics[width=0.88\textwidth]{fig/fig0_approach.png}
-\caption{Overview of the approach.}
+\begin{tikzpicture}[
+  node distance=4.5mm and 5.5mm,
+  box/.style={draw=black!55, line width=0.5pt, rounded corners=1.5pt, align=center,
+              font=\footnotesize, inner sep=3pt, minimum height=15mm},
+  ora/.style={box, minimum height=12mm, text width=33mm},
+  arr/.style={-{Stealth[length=4.5pt]}, line width=0.6pt, draw=black!70}]
+\node[box, text width=30mm] (gen) {\textbf{Generation}\\ regexes and strings,\\ from a grammar\\ or at random};
+\node[box, text width=23mm, right=of gen] (exe) {\textbf{Execution}\\ five engines,\\ normalized results};
+\node[ora, above right=-5mm and 6.5mm of exe] (dif) {\textbf{Differential oracle}\\ same input,\\ different engines};
+\node[ora, below right=-5mm and 6.5mm of exe] (met) {\textbf{Metamorphic oracle}\\ equivalent regexes,\\ same engine};
+\node[box, text width=17mm, minimum height=12mm, right=of dif] (red) {\textbf{Reduction}\\ \textit{ddmin}};
+\node[box, text width=17mm, minimum height=12mm, right=of met] (tri) {\textbf{Triage}\\ dialect\\ or bug};
+\draw[arr] (gen) -- (exe);
+\draw[arr] (exe.east) -- ++(3mm,0) |- (dif.west);
+\draw[arr] (exe.east) -- ++(3mm,0) |- (met.west);
+\draw[arr] (dif) -- (red);
+\draw[arr] (red) -- (tri);
+\draw[arr] (met) -- (tri);
+\end{tikzpicture}
+\caption{Overview of the testing approach.}
 \label{fig:approach}
 \end{figure}
 
-\subsection{Generation and execution}
+\subsection{Input Generation}
 
-The main generator starts from a grammar that produces an abstract syntax tree (AST) and renders it in Python syntax. Each engine receives a translation, and an engine that lacks a feature (for example, lookbehind in RE2) is marked as ``unsupported'' instead of producing a false divergence. We track 31 lexical features (classes, greedy, lazy and possessive quantifiers, groups, anchors, lookaround, backreferences, local flags and others). The baseline draws characters and metacharacters with the same length distribution as the grammar (13.5 against 13.7 characters on average). For each regex we generate up to six ASCII strings of at most 16 characters: three derived from the AST, two derived and mutated, and one random, each tested with \texttt{fullmatch} and with \texttt{search}. Each engine runs in its own process with a 1~s timeout per call; timeouts do not count as divergences.
+The \emph{grammar-based} generator derives an abstract syntax tree (AST) and renders it in the syntax of Python's \texttt{re}. The grammar covers literals, character classes, anchors, alternation, greedy, lazy and possessive quantifiers, capturing, named and atomic groups, lookaround, backreferences and groups with a local case-insensitive flag. We distinguish 31 lexical features among these constructs and use them to characterize each regex. To limit matching time, the generator bounds the depth of the tree (3), the length of the regex (48 characters), counted repetitions (5) and the nesting of quantifiers (3). The \emph{random} generator, which serves as the baseline, concatenates characters and metacharacters. It draws the length of each regex from the lengths produced by the grammar, so that both generators produce regexes of similar size (13.5 characters on average, against 13.7).
 
-\subsection{Oracles and signatures}
+For each regex, the fuzzer produces up to six strings of at most 16 characters over an alphabet of ten ASCII characters that includes the newline. The grammar-based generator derives three strings from the AST, obtains two by mutating derived strings and draws one at random. The random generator has no AST, so its six strings are random, with a bias toward the characters of the regex.
 
-The \textbf{differential oracle} compares, among the engines that compiled the regex, whether there was a match, the matched span and the groups, in this order. The first level at which the engines differ gives the divergence kind (\texttt{match}, \texttt{span} or \texttt{groups}). When one engine accepts the regex and another rejects it, the divergence is a compile divergence and is counted separately. The deduplication \textbf{signature} is the triple (kind, engines outside the majority class, lexical features of the regex); the \textbf{class} is the pair (kind, engines). This definition was fixed before the pilot campaign and never changed.
+\subsection{Execution and Normalization}
 
-The \textbf{metamorphic oracle} applies five equivalence relations to the AST and compares, within each engine, only the \texttt{fullmatch} boolean of the regex and of the variant, since spans and groups can legitimately change between the two forms. The relations are \verb!r|s! $\equiv$ \verb!s|r!, \verb!(?:r*)*! $\equiv$ \verb!r*!, \verb!r?! $\equiv$ \verb!(?:r|)!, \verb!r{n}! $\equiv$ \verb!rr...r! and \verb![ab]! $\equiv$ \verb!(?:a|b)!, with restrictions that avoid applying them where they do not hold in some engine. Before the campaign, each relation was checked on 200 cases in \texttt{re} with no false positives.
+Each engine runs in a separate process, with a limit of one second per call. Every string is submitted to two operations: a \emph{full match}, in which the regex must match the entire string, and a \emph{search}, which returns the first match. The fuzzer translates each regex to the syntax of the engine, and an engine that does not support one of its constructs, such as RE2 for lookaround, is excluded from the comparison. The result of a call is normalized to the existence of a match, its position, and the position of each captured group. Calls that exceed the time limit or raise a runtime error are discarded.
 
-\subsection{Cost and effect of the metamorphic oracle}
+\subsection{Differential Oracle}
 
-The configuration with the metamorphic oracle spends time on variants and processes fewer regexes. To separate cost from effect, we cut each run of the differential-only configuration at the number of regexes processed by the metamorphic run of the same batch. Since each signature records the index of the regex that produced it first, the cut reproduces exactly what the run would have found had it stopped there.
+The differential oracle compares the normalized results of all engines that support the regex. A \emph{matching divergence} occurs when the engines disagree on the existence of a match, on its position or on the captured groups. These levels are checked in this order, and the first disagreement defines the \emph{kind} of the divergence. A \emph{compilation divergence} occurs when one engine accepts a regex and another rejects it. The two types are analyzed separately, because the latter concerns the accepted syntax rather than the result of a match.
 
-\subsection{Code coverage}
+A single dialect rule can produce thousands of divergences, so we group them at two levels. The \emph{class} of a divergence combines its kind with the set of engines that differ from the majority. The \emph{signature} adds the lexical features of the regex to the class. Both definitions were fixed before the campaign. Neither of them identifies the cause of a divergence, which is determined by triage.
 
-We measure line and branch coverage with \texttt{coverage.py} on the parser and compiler of \texttt{re} (\texttt{re/\_parser.py} and \texttt{re/\_compiler.py}, 794 branches) and on the Python core of \texttt{regex} (\texttt{regex/\_regex\_core.py}, 1,092 branches), recompiling the regexes from each run's log in their original order. The matching code of both engines is written in C and is not measured. We report coverage at two points: at the ``common N'', the smallest number of regexes among the 30 runs (225,749), and at the end of each run.
+\subsection{Metamorphic Oracle}
 
-\subsection{Distinct causes}
+The metamorphic oracle rewrites one part of a regex into an equivalent form and checks whether the engine gives the same answer to both. We defined five relations: \hbox{(i)~\verb!r|s! $\equiv$ \verb!s|r!}; \hbox{(ii)~\verb!(?:r*)*! $\equiv$ \verb!r*!}; \hbox{(iii)~\verb!r?! $\equiv$ \verb!(?:r|)!}; \hbox{(iv)~\verb!r{n}! $\equiv$ \verb!rr...r!}, for $n \leq 4$; and \hbox{(v)~\verb![ab]! $\equiv$ \verb!(?:a|b)!}. The first two are also part of ReTest. Only the existence of a full match is compared, since equivalent forms may legitimately differ in the position of the match and in the captured groups.
 
-Signatures count combinations of features, not causes. For each run and each class, we sample up to three signatures and reduce them with ddmin while preserving the class. The plan was to deduplicate by the normalized minimal regex; since that did not work (Section~\ref{sec:res-rq1}), we assign each reduction a cause through rules written from the manual triage labels and validated against them.
+These equivalences can fail when a construct depends on the order in which alternatives are tried or on what a group has captured. The relations are therefore not applied inside atomic groups or possessive quantifiers, relation~(iv) requires an expression without captures, and only relation~(v) is applied to regexes with backreferences. Before the campaign, we checked each relation on 200 regexes in \texttt{re} and observed no failure.
 
-\subsection{Injected faults}
+\subsection{Reduction and Triage}\label{sec:triage}
 
-To measure oracle recall, we inject faults into the Python code of two engines: the parser and compiler of \texttt{re} and \texttt{\_regex\_core.py} of \texttt{regex}. The operators are classic~\cite{jia2011}: relational operator replacement (ROR), arithmetic or bitwise operator replacement (AOR), integer constant $\pm1$ (CRP), condition negation (NEG), \texttt{and}/\texttt{or} replacement (LCR) and removal of \texttt{return}, \texttt{break} or \texttt{continue} (SDL). Each mutant is an isolated copy of the package, loaded by the harness as one more engine. We sample 300 mutants per engine, stratified by file and operator, among the sites executed by the corpus.
+Divergent cases are reduced by delta debugging, which removes parts of an input while the failure persists~\cite{zeller2002}. Its \textit{ddmin} algorithm is applied to the string, to the regex and again to the string. The reduced case must preserve the class of the original divergence and may not contain a lexical feature that the original lacks, which lowers the risk of drifting to a different cause.
 
-The corpus is fixed: 2,000 grammar regexes, their strings and one variant per applicable metamorphic relation (1,889 variants). For each mutant, only the mutant runs, in place of the original engine, and the kill rules always discount the original's behavior on the same input, because \texttt{re} and \texttt{regex} already diverge from the other engines by dialect. The \textbf{differential} oracle kills a mutant when a divergence appears that the original did not have; the \textbf{metamorphic} oracle, when some relation fails on the mutant and not on the original for the same regex, variant and string; and the \textbf{crash/error} oracle, when an exception outside the engine's documented error class, a runtime error or a new timeout appears, discounting inputs on which the original itself is slow.
+Each reduced case is then labeled as \emph{dialect}, if the documentation or the specification of at least one engine explains the difference; \emph{suspected bug}, if the result of an engine contradicts its own documentation or its own result for an equivalent regex; \emph{harness error}; or \emph{undetermined}. We use the term \emph{reported bug} when third parties have reported or fixed the defect. The labels were assigned by a large language model (LLM), Claude Opus 5.5, used through Claude Code. The model examined the reduced case, the results of all engines and their documentation, and recorded the cause of the divergence and a justification for the label. The labels were not validated by human annotators, a limitation discussed in Section~\ref{sec:threats}.
 
-A mutant is \textbf{trivial} when it changes the result even for the regex \verb!a! (six short strings, both operations); the others are \textbf{subtle}. A mutant is \textbf{observable} when some of its outputs on the corpus differ from the original's; an unobservable mutant cannot be killed by any oracle with this corpus. An unmutated copy of each engine went through the same process and was not killed.
+\section{Experimental Design}\label{sec:design}
 
-\subsection{Triage}
+The study answers four research questions:
+\begin{description}
+\item[RQ1 (generation).] How does grammar-based generation compare with random generation in the divergences found, in their distinct causes and in the code covered?
+\item[RQ2 (precision).] How many of the divergences reported by the differential oracle are explained by dialect, and which bugs remain?
+\item[RQ3 (oracles).] Which faults does each oracle detect, and what does the metamorphic oracle add to the differential one, at what cost?
+\item[RQ4 (reduction).] To what extent does delta debugging reduce divergent cases, and at what cost?
+\end{description}
 
-We sampled 100 non-compile signatures from the campaign's universe of unique signatures, reduced all 100 with ddmin and labeled each one as \textbf{dialect} (a difference explained by the documentation or specification of at least one engine), \textbf{suspect} (a minimal case that contradicts the engine's own documentation, with nothing that explains it), \textbf{harness} (our error) or \textbf{undetermined}, with a justification. ``Suspect'' does not mean a confirmed bug; suspects already reported by third parties are called known bugs. To cover every class, we also labeled the causes from the previous subsection, and searched for each suspect in the issue trackers and on the web, read-only.
+\subsection{Engines and Configurations}
 
-\section{Experimental Setup}\label{sec:setup}
+We tested \texttt{re} from Python 3.14.10, \texttt{regex} 2026.11.30, PCRE2 10.49, RE2 (google-re2 1.1.20251105) and V8 14.6 (Node.js 26.13.1) on a Linux machine with 8 cores and 5.7~GB of memory. The campaign compared three configurations. \emph{Random} combines the random generator with the differential oracle. \emph{Grammar} combines the grammar-based generator with the differential oracle. \emph{Grammar+MR} extends Grammar with the metamorphic oracle, which checks up to two variants of each regex.
 
-\subsection{Engines, machine and campaign}
+Each configuration was executed ten times for 30 minutes, with fixed seeds, on 1 and 2 December 2026. The runs were organized in ten batches, each with one simultaneous run of every configuration, so that all of them were exposed to the same machine load. In total, the campaign processed 15.2 million regexes. Since Grammar and Grammar+MR share the generator and the differential oracle, they differ only in the time spent on variants. To isolate this effect, we also truncated each Grammar run at the number of regexes processed by the Grammar+MR run of the same batch.
 
-Table~\ref{tab:engines} lists the versions. The machine has 8 cores and 5.7~GB of RAM.
+\subsection{Divergences, Causes and Coverage}\label{sec:measures}
 
-\begin{table}[!htb]
-\centering
-\small
-\begin{tabular}{ll}
-\toprule
-Engine & Version \\
-\midrule
-Python \texttt{re} & Python 3.14.10 \\
-\texttt{regex} & 2026.11.30 \\
-PCRE2 & 10.49 (2026-09-28) \\
-RE2 & google-re2 1.1.20251105 \\
-V8 & Node v26.13.1 (V8 14.6.202.34) \\
-\bottomrule
-\end{tabular}
-\caption{Engines and versions.}
-\label{tab:engines}
-\end{table}
+To answer RQ1, we counted the unique signatures, the classes and the distinct causes found in each run. To count causes, we sampled up to three signatures of each class in each run, reduced them and assigned a cause to each of the 2,305 reduced cases by means of rules derived from the triage described below and extended to the causes absent from it. The rules agree with the triage in 95 of its 100 cases. We also measured the branch coverage of the Python code of two engines, namely the parser and the compiler of \texttt{re} and the core module of \texttt{regex}. The matchers of both engines are written in C and were not measured. We report coverage at the end of each run and at 225,749 regexes, the smallest number processed by any run.
 
-We compare three configurations: (a) baseline with the differential oracle; (b) grammar with the differential oracle; (c) grammar with the differential and metamorphic oracles, with up to two relations sampled per regex and the variants also going through the differential oracle. The campaign has 10 runs of 30 minutes per configuration, with fixed seeds. Each batch runs one repetition of each configuration at the same time, and the next batch only starts when the previous one ends, so that the three share the same CPU contention. A 2-minute pilot settled the parallelism: with 3 processes, the configurations processed 40,574, 25,755 and 14,770 regexes; with 6, 39,474, 25,912 and 14,786 combined, with the CPU at 99\% against 88\%. Since total throughput did not change, we use 3 processes per batch. The campaign took about 5 hours, with median CPU utilization of 77\% and at least 1,961~MB of free RAM, and executed 8,165,838 regexes in (a), 4,688,716 in (b) and 2,388,162 in (c). Mutants, coverage and reductions ran afterwards.
+To answer RQ2, we drew a random sample of 100 unique signatures of matching divergences from the union of all runs and submitted it to triage. The precision of the oracle is the share of these signatures that trace to a bug. A sample of this size is unlikely to contain rare bugs. We therefore also inspected the reduced cases of every class, and searched the issue trackers and the web for reports of each suspected bug, most recently on 11 December 2026.
 
-\subsection{Statistics}
+To check the labels, we wrote a \emph{reference matcher}, which computes the result that each engine should give in its own dialect. It is a backtracking interpreter (for RE2, an automaton simulation) parameterized by the rules of each dialect, such as those of Table~\ref{tab:dialect} and the direction in which lookbehinds are evaluated. The rules come from the documentation or, where it is silent, from the observed behavior, as for empty iterations in \texttt{re} and \texttt{regex}. On the 2,000 regexes of Section~\ref{sec:faults}, which were not used to write it, the matcher reproduced all but four of the 92,190 results of the engines. These four come from a single regex that exposes a bug of \texttt{re} (B6 in Table~\ref{tab:bugs}).
 
-We compare configurations pairwise with the two-sided Mann-Whitney U test~\cite{mann1947}, with Holm's correction~\cite{holm1979} across pairs, and with the Vargha-Delaney \Atwelve{} effect size~\cite{vargha2000}, as recommended by Arcuri and Briand~\cite{arcuri2011}. \Atwelve{} is the probability that a run of the first group beats a run of the second, and 0 or 1 mean complete separation. For the comparison at the same number of regexes, which is paired by batch, we also report the Wilcoxon test. Triage proportions have 95\% Wilson confidence intervals~\cite{wilson1927}. We report medians and, where useful, quartiles (Q1 to Q3).
+To answer RQ4, we applied \textit{ddmin} to a second random sample of 100 unique signatures, which also includes compilation divergences.
 
-\subsection{Artifact availability}
+\subsection{Injected Faults}\label{sec:faults}
 
-The code, configurations, seeds, raw data, triage labels and the scripts that generate every table and figure are available at \url{https://github.com/DjonatanBonelli/regexfuzz}.
+To answer RQ3, we used mutation analysis, which injects small syntactic faults into a program and measures how many of them are detected~\cite{jia2011}. We mutated the Python code of \texttt{re} and \texttt{regex} with six classical operators: replacement of relational, arithmetic (or bitwise) and logical operators, change of integer constants by one, negation of conditions, and deletion of \texttt{return}, \texttt{break} and \texttt{continue} statements. We sampled 300 mutants per engine, stratified by file and operator, from the locations executed by a fixed corpus of 2,000 grammar-based regexes. The oracles then examined the results of each mutant, in place of the original engine, on this corpus and on 1,889 metamorphic variants.
 
-\section{Results}\label{sec:res}
+The differential oracle \emph{detects} a mutant when a divergence appears that the original engine does not cause. The metamorphic oracle detects it when a relation fails in the mutant but holds in the original engine. We also recorded an \emph{implicit} oracle~\cite{barr2015}, which detects internal exceptions, runtime errors and timeouts that do not occur in the original. The behavior of the original engine must be discounted because \texttt{re} and \texttt{regex} already diverge from the other engines by dialect. We discarded 51 trivial mutants, which change the result even for the regex~\verb!a!, and call a remaining mutant \emph{observable} if at least one of its results on the corpus differs from that of the original. No oracle can detect an unobservable mutant.
 
-\subsection{Throughput and parallelism}
+\subsection{Statistical Analysis}
 
-Median throughput was 5,358 executions per second in (a), 2,678 in (b) and 1,374 in (c), with a coefficient of variation across batches of 2.3\%, 2.0\% and 3.6\%. The throughput ratio between (b) and (c) in the same batch ranged from 1.85 to 2.12 (coefficient of variation of 3.7\%). With fair batches, the throughput difference between configurations is stable and does not depend on the batch each run fell into, which fixes a problem of the pilot, where the last batch had fewer processes and higher throughput.
+We report medians over the ten runs. As recommended for randomized algorithms~\cite{arcuri2011}, we compared configurations with the two-sided Mann-Whitney U test~\cite{mann1947} and the Vargha-Delaney effect size \Atwelve{}~\cite{vargha2000}. \Atwelve{} estimates the probability that a run of the first configuration yields a higher value than a run of the second; values of 0 and 1 indicate that the runs do not overlap. We adjusted the $p$-values of the three pairwise comparisons with the method of Holm~\cite{holm1979}. For the comparison at the same number of regexes, which is paired by batch, we also applied the Wilcoxon signed-rank test. Proportions are accompanied by 95\% Wilson confidence intervals (CI)~\cite{wilson1927}.
 
-\subsection{RQ1: grammar versus baseline}\label{sec:res-rq1}
+\subsection{Data Availability}\label{sec:data}
 
-Table~\ref{tab:rq1} summarizes the three configurations. In a sample of 1,000 regexes from each generator, the compile rate per engine was 92\% to 100\% for the grammar and 31\% to 33\% for the baseline, and the grammar covers all 31 lexical features in every run, against 23 for the baseline. The baseline is twice as fast, but spends most of its time on regexes that do not compile.
+The fuzzer, the reference matcher, the seeds, the raw data, the labels with their justifications and the analysis scripts are available at \url{https://github.com/DjonatanBonelli/regexfuzz}.
+
+\section{Results}\label{sec:results}
+
+\subsection{RQ1: Grammar-Based versus Random Generation}\label{sec:rq1}
+
+\textbf{Divergences and causes.} The grammar-based generator finds more than the random one at every granularity, but the size of its advantage depends on the unit of counting (Table~\ref{tab:rq1} and Figure~\ref{fig:granularity}). In matching divergences, Grammar surpasses Random by a factor of 68 in unique signatures (15,510.5 against 228), of 2.4 in classes (23.5 against 10) and of 2.2 in distinct causes (11 against 5). The three differences are significant (adjusted $p < 0.001$), and the runs of the two configurations do not overlap (\Atwelve{} = 0 for Random). Signatures inflate the advantage because they include the features of the regex, so the same dialect rule produces a new signature whenever it occurs in a new combination of constructs.
 
 \begin{table}[!htb]
 \centering
 \footnotesize
-\begin{tabular}{>{\raggedright\arraybackslash}p{5.6cm}rrr}
-\toprule
-Per 30-minute run (median) & (a) baseline & (b) grammar & (c) gram.+metam. \\
-\midrule
-Unique signatures, no compile & 228 & 15,510.5 & 8,458 \\
-Unique signatures, with compile & 5,339 & 48,836 & 26,369 \\
-Classes (kind and engines), no compile & 10 & 23.5 & 22 \\
-Labeled causes, no compile & 5 & 11 & 11 \\
-Labeled causes, with compile & 14 & 15.5 & 16 \\
-Lexical features covered (of 31) & 23 & 31 & 31 \\
-Regexes that compile on every engine that supports them & 33.2\% & 91.6\% & 91.6\% \\
-Regexes processed & 820,827 & 467,890 & 240,339 \\
-Executions per second & 5,357.5 & 2,677.6 & 1,373.9 \\
-Time to first divergence (s) & 3.0 & 0.43 & 0.54 \\
-\bottomrule
-\end{tabular}
-\caption{RQ1: results per configuration (10 runs of 30 minutes).}
+\tabcaption{Results per configuration (medians of ten runs of 30 minutes).}
 \label{tab:rq1}
-\end{table}
-
-\textbf{Signatures and classes.} In all three pairs, unique signatures differ with an adjusted $p$ of 0.0005 and \Atwelve{} of 0 or 1, that is, with no overlap between runs. In classes, (a) is also below (b) and (c) (adjusted $p$ of 0.0005, \Atwelve{} = 0), and (b) beats (c) by a small margin ($p = 0.014$, \Atwelve{} = 0.82). The signature curves of (b) and (c) are still growing almost linearly at 30 minutes, which is expected, since the signature includes the regex's combination of features.
-
-\textbf{Causes.} The planned deduplication, by normalized minimal regex, did not work as a measure of causes: 92.8\% of the non-compile reductions became distinct ``causes'', because ddmin leaves different leftovers in each reduction. We replaced it with rule-assigned causes, which agree with the manual label in 95 of the 100 triage cases (the 5 disagreements have two causes at once). With them, the baseline is below the grammar (adjusted $p$ of 0.0004, \Atwelve{} = 0), and (b) and (c) do not differ ($p = 0.51$). Summing the 10 runs, (a) reaches 6 non-compile causes, (b) 14 and (c) 17; none of the baseline's causes is a suspect, against 7 in (b) and 9 in (c). With compile divergences, the difference between (a) and (b) is no longer significant after correction (adjusted $p$ of 0.072). Figure~\ref{fig:causes} shows the same comparison at the three granularities: the grammar's advantage drops from 68 times in signatures to 2.2 times in causes.
-
-\begin{figure}[!htb]
-\centering
-\includegraphics[width=0.9\textwidth]{fig/fig9_causes.png}
-\caption{RQ1: the same comparison in signatures, classes and labeled causes (no compile divergences, 10 runs per configuration).}
-\label{fig:causes}
-\end{figure}
-
-\textbf{Code coverage.} In \texttt{re}, the grammar covers 56.3\% of the branches, both at the common N and at the end of the run, and the baseline 53.8\% at the common N and 55.6\% at the end (adjusted $p$ of 0.0002 and \Atwelve{} = 0 at both points). In \texttt{regex}, the result is reversed: the baseline covers 43.2\% of the branches at the common N and 44.7\% at the end, and the grammar 36.6\% (\Atwelve{} = 1). In \texttt{re} lines, the baseline also overtakes the grammar at the end of the run (54.9\% against 54.3\%, \Atwelve{} = 0.95). Figure~\ref{fig:coverage} shows the final values. The grammar saturates early: it reaches its final \texttt{regex} coverage with about 5,000 regexes and its final \texttt{re} coverage with 20,000 to 50,000, while the baseline is still growing at the end of the run. The 20 runs of (b) and (c) end at exactly the same coverage, and the metamorphic variants add no branch. By generating invalid regexes, the baseline exercises error paths of the parser that the grammar never visits.
-
-\begin{figure}[!htb]
-\centering
-\includegraphics[width=0.84\textwidth]{fig/fig8_coverage.png}
-\caption{RQ1: branch coverage at the common N and at the end of each run (median of 10 runs).}
-\label{fig:coverage}
-\end{figure}
-
-\subsection{RQ1: does the metamorphic oracle cost or help?}
-
-Within the same time, (c) processed half as many regexes as (b) (240,339 against 467,890, medians) and found fewer signatures. Cutting each run of (b) at the number of regexes of the (c) run in the same batch, the medians become 8,430 for (b) and 8,458 for (c), with $p = 0.79$ and \Atwelve{} = 0.46; in classes, 21.5 against 22, with $p = 0.73$ (Figure~\ref{fig:samen}). The paired Wilcoxon test gives the same reading ($p = 0.375$ for signatures). The difference between (b) and (c) is therefore only cost: at the same number of regexes, both find the same. What (c) adds are metamorphic failures, a median of 23.5 signatures per run, and none of the campaign's 222 metamorphic failure signatures was seen only by the metamorphic oracle: in every one of them, the differential oracle also reported a divergence on the regex or on the variant.
-
-\begin{figure}[!htb]
-\centering
-\includegraphics[width=0.66\textwidth]{fig/fig7_same_n.png}
-\caption{RQ1: unique signatures of (b) and (c) with the same time and with the same number of regexes.}
-\label{fig:samen}
-\end{figure}
-
-\subsection{RQ2: recall with injected faults}
-
-Of the 1,837 mutation sites in \texttt{re}, 1,019 are on lines the corpus executes; in \texttt{regex}, 1,097 of 2,444. Of the 600 mutants evaluated, 51 are trivial and 549 subtle; of the subtle ones, 364 are observable and 185 change no output on the corpus. Table~\ref{tab:m1} and Figure~\ref{fig:m1} show how many each oracle kills. Twenty-three mutants stopped before the end of the corpus because of too many timeouts, all of them already killed by the crash oracle.
-
-\begin{table}[!htb]
-\centering
-\small
-\begin{tabular}{lrrrrr}
+\begin{tabular}{@{}lrrr@{}}
 \toprule
-Group & $n$ & Differential & Metamorphic & Crash/error & Any \\
+Measure & Random & Grammar & Grammar+MR \\
 \midrule
-Trivial & 51 & 51 & 12 & 49 & 51 \\
-Subtle & 549 & 358 (65\%) & 168 (31\%) & 182 (33\%) & 364 (66\%) \\
-Subtle observable & 364 & 358 (98\%) & 168 (46\%) & 182 (50\%) & 364 (100\%) \\
+Regexes processed & 820,827 & 467,890 & 240,339 \\
+Regexes accepted by all engines that support their constructs & 33.2\% & 91.6\% & 91.6\% \\
+Lexical features exercised (of 31) & 23 & 31 & 31 \\
+\midrule
+Matching divergences: signatures & 228 & 15,510.5 & 8,458 \\
+Matching divergences: classes & 10 & 23.5 & 22 \\
+Matching divergences: distinct causes & 5 & 11 & 11 \\
+\midrule
+All divergences: signatures & 5,339 & 48,836 & 26,369 \\
+All divergences: classes & 25 & 29.5 & 28 \\
+All divergences: distinct causes & 14 & 15.5 & 16 \\
 \bottomrule
 \end{tabular}
-\caption{RQ2: mutants killed by each oracle (300 from \texttt{re} and 300 from \texttt{regex}).}
-\label{tab:m1}
 \end{table}
 
-Among the subtle mutants, the differential oracle alone kills 107, the metamorphic oracle 2 and the crash oracle 3. The metamorphic oracle kills 3 mutants that the differential oracle does not, and none when the differential oracle also runs on the variants, that is, on the same inputs the metamorphic oracle uses. Per engine, among the subtle observable mutants, the differential oracle kills 188 of 190 in \texttt{re} and 170 of 174 in \texttt{regex}, and the metamorphic oracle 70 and 98. Per relation, among the 549 subtle mutants, \verb!r{n}! $\equiv$ \verb!rr...r! and \verb![ab]! $\equiv$ \verb!(?:a|b)! kill 95 each, \verb!r?! $\equiv$ \verb!(?:r|)! 92, \verb!(?:r*)*! $\equiv$ \verb!r*! 49 and \verb!r|s! $\equiv$ \verb!s|r! 37. The fraction of observable mutants ranges from 44\% (LCR in \texttt{regex}, 8 of 18) to 82\% (SDL in \texttt{re}, 18 of 22).
-
 \begin{figure}[!htb]
 \centering
-\includegraphics[width=0.9\textwidth]{fig/fig10_mutants.png}
-\caption{RQ2: oracle recall on the subtle observable mutants and, for the metamorphic oracle, by relation.}
-\label{fig:m1}
+\includegraphics{fig/granularity.pdf}
+\caption{Matching divergences per run at three granularities. Each dot is one run, and horizontal lines and labels indicate medians.}
+\label{fig:granularity}
 \end{figure}
 
-None of the 185 survivors produces an output different from the original's on the corpus, so none escaped the oracles: the corpus cannot tell them apart. In a manual inspection of 10 sampled survivors, 8 are equivalent (they only change optimizations, warnings or paths with no effect on ASCII strings), 1 is probably equivalent and 1 only changes behavior with a construct the grammar does not generate.
+The causes also differ in nature. Over its ten runs, Random reached six distinct causes of matching divergences, none of them a reported or suspected bug, whereas seven of the 14 causes reached by Grammar are. Random generation is more competitive when compilation divergences are included: the medians become 14 and 15.5 causes, and the difference is no longer significant (adjusted $p = 0.072$). Two thirds of its regexes are rejected by at least one engine, which exposes disagreements about syntax but rarely exercises the matcher.
 
-\subsection{RQ2: dialect or bug?}
-
-The campaign produced 509,388 unique signatures, 155,461 of them non-compile, in 49 classes (34 non-compile). In the random sample of 100 non-compile signatures, 98 are dialect (95\% CI from 93\% to 99\%), 2 are suspects (1\% to 7\%) and none is a harness error (0\% to 4\%) or undetermined. Figure~\ref{fig:triage} shows the causes: a backreference to a group that is open or did not participate (44), empty quantifier iteration (38), \verb!$! before the final \verb!\n! (11), captures reset on each iteration in JavaScript (3) and the \verb!{,n}! or \verb!{,}! syntax (2). Both suspects belong to causes in Table~\ref{tab:cases} (X03 and X12).
-
-\begin{figure}[!htb]
-\centering
-\includegraphics[width=0.82\textwidth]{fig/fig3_triage.png}
-\caption{RQ2: causes of the divergences in the random sample of 100 (no compile divergences).}
-\label{fig:triage}
-\end{figure}
-
-The sample estimates the oracle's precision; to find rare causes, we labeled every class through the 2,305 reductions of the cause measurement. In this taxonomy, 16 of the 34 non-compile classes have at least one cause labeled as suspect, and the 15 compile classes are all dialect, except for two undetermined reductions. The difference between the sample (2\%) and the taxonomy (16 classes) comes from suspects occupying few signatures inside many classes.
-
-The metamorphic oracle had 329 raw failures over 2,031,289 variants, which correspond to 222 unique signatures: 212 on V8, all with \verb!(?i:! (case X04), and 10 on PCRE2, in the X09, X12, X13 and X14 families.
-
-\textbf{Minimal cases.} Table~\ref{tab:cases} lists the cases with distinct causes and the output of each engine. Three are bugs already reported by third parties. In X04, V8 does not match \verb!(?i:x|[a])! against \verb!A!, but does match \verb!(?i:[a]|x)!, although the flag applies to the whole group~\cite{tc39mod}; the problem is reported and fixed in V8 15.4~\cite{node66277}, and Node v26.13.1 still ships V8 14.6. In X12, PCRE2 auto-possessifies \verb!a*! before an optional possessive group~\cite{pcre1100}, in an open report. In X05, the PCRE2 interpreter matches and the JIT does not, as in the open issue about atomic groups inside lookbehind~\cite{pcre1105}; we therefore treat it as a likely bug.
+\textbf{Code coverage.} Neither generator covers more code in every module (Table~\ref{tab:coverage}). Grammar covers more branches of the compiler of \texttt{re}, whereas Random covers more branches of its parser and of the core module of \texttt{regex}. All these differences are significant (adjusted $p < 0.001$, \Atwelve{} of 0 or 1). The totals for \texttt{re}, 55.6\% for Random and 56.3\% for Grammar, hide this contrast. In the core module of \texttt{regex}, a median of 130.5 branches were reached only by Random. Of these, 79.5 lead to a syntax error or belong to functions that parse constructs absent from our grammar, such as Unicode properties, conditionals and approximate matching.
 
 \begin{table}[!htb]
 \centering
 \footnotesize
-\begin{tabular}{lllllllll}
+\tabcaption{Branch coverage of the Python code of two engines (medians of ten runs). The values of Grammar also hold for Grammar+MR.}
+\label{tab:coverage}
+\begin{tabular}{@{}lrrrrr@{}}
 \toprule
-Id & Regex & String & Op. & \texttt{re} & \texttt{regex} & PCRE2 & RE2 & V8 \\
+ & & \multicolumn{2}{c}{At 225,749 regexes} & \multicolumn{2}{c}{At the end of the run} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Module & Branches & Random & Grammar & Random & Grammar \\
 \midrule
-\multicolumn{9}{l}{\textit{Known or likely bugs (reported by third parties)}} \\
-X04 & \verb!(?i:x|[a])! & \verb!A! & full & match & match & match & match & \textbf{no} \\
-X12 & \verb!a*(?:b)?+a! & \verb!aa! & full & match & match & \textbf{no} & n/s & n/s \\
-X05 & \verb|(?<!.?+)b| & \verb!b! & search & error & no & \textbf{match} & n/s & n/s \\
-\midrule
-\multicolumn{9}{l}{\textit{Suspects with no report found}} \\
-X01 & \verb!(a+)*b\1! & \verb!aaba! & full & match & \textbf{no} & match & n/s & match \\
-X02 & \verb!(?:a?a){3}+! & \verb!aaaa! & full & \textbf{no} & match & match & n/s & n/s \\
-X03 & \verb![^\s\S]! & space & search & no & \textbf{match} & no & no & no \\
-X09 & \verb!(a|^){0}b! & \verb!ab! & search & match & match & \textbf{no} & match & match \\
-X10 & \verb!(?:a*){1}+a! & \verb!aa! & full & no & \textbf{match} & no & n/s & n/s \\
-X11 & \verb!(?:(?i:_)|[^ab])! & \verb!A! & full & match & \textbf{no} & match & match & match \\
-X13 & \verb!b*(?>|c)b! & \verb!b! & search & match & match & \textbf{no} & n/s & n/s \\
-X14 & \verb!(?:z|(?=x)y){0}a! & \verb!a! & search & match & match & \textbf{no} & n/s & match \\
+\texttt{re}, parser & 470 & 59.9\% & 49.4\% & 62.1\% & 49.4\% \\
+\texttt{re}, compiler & 324 & 44.4\% & 66.4\% & 45.5\% & 66.4\% \\
+\texttt{regex}, core module & 1,092 & 43.2\% & 36.6\% & 44.7\% & 36.6\% \\
 \bottomrule
 \end{tabular}
-\caption{Minimal cases (full = \texttt{fullmatch}; n/s = unsupported; error = compile error). The suspect engine is in bold.}
-\label{tab:cases}
 \end{table}
 
-The eight suspects contradict the documentation, or the behavior of an equivalent form, in the engine itself:
-\begin{itemize}
-\item \textbf{X02 (\texttt{re}).} The documentation states that \verb!x{m,n}+! is equivalent to \verb!(?>x{m,n})!~\cite{pythonre}, but \verb!(?>(?:a?a){3})! matches \verb!aaaa! and \verb!(?:a?a){3}+! does not.
-\item \textbf{X01, X03, X10 and X11 (\texttt{regex}).} In X01, a backreference to a repeated group keeps the capture of an earlier iteration. In X03, the class \verb![^\s\S]!, which should be empty, matches any character. In X10, the possessive \verb!{1}+! backtracks, although the atomic form \verb!(?>(?:a*){1})a! matches on no engine. In X11, a negated class next to \verb!(?i:_)! starts ignoring case; it is a variant, with a caseless character, of a recently fixed problem~\cite{mrab642}.
-\item \textbf{X09, X13 and X14 (PCRE2).} According to the documentation, \verb!{0}! makes the item behave as if it were not present~\cite{pcre2doc}, but in X09 the group \verb!(a|^){0}! makes the whole pattern anchored, and in X14 a lookahead inside a group quantified with \verb!{0}! sets the first character of the match. In X13, auto-possessification before an atomic group with an empty branch prevents the match, a mechanism similar to that of X12; the \verb!(*NO_AUTO_POSSESS)! option fixes it.
-\end{itemize}
-Nothing was reported to the maintainers. Three more cases are undetermined and are not counted, such as empty iteration in a counted repetition, whose behavior in \texttt{re} and \texttt{regex} is not documented.
+\answer{RQ1}{Grammar-based generation finds more divergences and more causes, and only its causes include bugs. In distinct causes, however, its advantage is a factor of 2.2, not the 68 that unique divergences suggest, and random generation covers parser code that the grammar does not reach.}
 
-\subsection{RQ3: reduction with ddmin}
+\subsection{RQ2: Precision of the Differential Oracle}\label{sec:rq2}
 
-In 100 sampled divergences (71 compile and 29 \texttt{match}, \texttt{span} or \texttt{groups}), all reproduced, ddmin reduced the regex from 29.5 to 11 characters and the string from 4 to 1.5 (medians). It needed a median of 78.5 executions per case (quartiles 55 and 110.25, maximum 225), about 0.1~s per case.
+\textbf{Sampled divergences.} The campaign produced 155,461 unique signatures of matching divergences. Of the 100 sampled, 98 were labeled as dialect (CI: 93\% to 99\%) and two as suspected bugs (CI: 1\% to 7\%). None was attributed to the harness or left undetermined. Five differences of Table~\ref{tab:dialect} explain the 98 dialect cases: backreferences to unset or open groups (44 cases), empty iterations (38), the end anchor (11), the reset of captures (3) and omitted bounds (2).
 
-\subsection{Comparison with the pilot}
+Two observations support the labels. First, third parties confirmed both suspected bugs: one had been reported days before the campaign (B2), and the other was fixed days after we labeled it (B4). Second, the reference matcher agrees with the 100 labels. In the 98 dialect cases, every engine gives the result computed for its dialect, and in the other two only the engine under suspicion deviates from it.
 
-Table~\ref{tab:pilot} compares the campaign with the pilot of 5 runs of 5 minutes, which used the same signature definition. The proportion of dialect held, and the larger campaign brought a significant difference between (b) and (c) in classes, which the pilot lacked the power to show, and more minimal cases.
+\textbf{Reported and suspected bugs.} The inspection of all classes led to the eleven cases of Table~\ref{tab:bugs}. Three of them had been reported before the campaign, two were reported or fixed by third parties in the week after it, and we found no report of the other six. Bugs are scattered but infrequent: 18 of the 34 classes of matching divergences contain a reduced case in which an engine deviates from the reference matcher, but only two of the 100 sampled signatures do. The inspection also left two causes undetermined, because the documentation of the engines does not settle them: the groups captured after an empty iteration in counted or lazy repetitions, and the negated property \verb!\Pc!. They explain 251 of the 1,498 reduced matching cases, but none of the sampled ones, and we do not count them as bugs.
 
 \begin{table}[!htb]
 \centering
 \footnotesize
-\begin{tabular}{>{\raggedright\arraybackslash}p{6.3cm}ll}
+\setlength{\tabcolsep}{3.6pt}
+\tabcaption{Minimal cases of reported and suspected bugs. The result considered incorrect is in bold (n/s: not supported; error: rejected at compilation).}
+\label{tab:bugs}
+\begin{tabular}{@{}lllllllllll@{}}
 \toprule
-Measure & Pilot (5 $\times$ 5 min) & Campaign (10 $\times$ 30 min) \\
+ID & Regex & String & Operation & \texttt{re} & \texttt{regex} & PCRE2 & RE2 & V8 & Report$^{*}$ \\
 \midrule
-Non-compile signatures per run, (a)/(b)/(c) & 49 / 1,752 / 1,019 & 228 / 15,510.5 / 8,458 \\
-Classes per run, (a)/(b)/(c) & 7 / 17 / 15 & 10 / 23.5 / 22 \\
-(b) versus (c) in classes & $p = 0.16$ & $p = 0.014$, \Atwelve{} = 0.82 \\
-Total unique signatures & 44,852 & 509,388 \\
-Triage: dialect & 29 of 30 & 98 of 100 \\
-Known bugs / suspects with no report & 1 / 3 & 3 / 8 \\
-Metamorphic failure signatures & 10 & 222 \\
-ddmin: regex, string, executions (medians) & 27$\to$9, 4$\to$1, 69.5 & 29.5$\to$11, 4$\to$1.5, 78.5 \\
+\multicolumn{10}{@{}l}{\textit{Reported before the campaign}} \\
+B1 & \verb!(?i:x|[a])! & \verb!A! & full match & yes & yes & yes & yes & \textbf{no} & node\#66277 \\
+B2 & \verb!a*(?:b)?+a! & \verb!aa! & full match & yes & yes & \textbf{no} & n/s & n/s & pcre2\#1100 \\
+B3 & \verb|(?<!.?+)b| & \verb!b! & search & error & no & \textbf{yes} & n/s & n/s & pcre2\#1105 \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{Reported or fixed by third parties after the campaign}} \\
+B4 & \verb![^\s\S]! & space & search & no & \textbf{yes} & no & no & no & mrab-regex\#660 \\
+B5 & \verb!b*(?>|c)b! & \verb!b! & search & yes & yes & \textbf{no} & n/s & n/s & pcre2\#1123 \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{No report found}} \\
+B6 & \verb!(?:a?a){3}+! & \verb!aaaa! & full match & \textbf{no} & yes & yes & n/s & n/s & \\
+B7 & \verb!(a+)*b\1! & \verb!aaba! & full match & yes & \textbf{no} & yes & n/s & yes & \\
+B8 & \verb!(?:a*){1}+a! & \verb!aa! & full match & no & \textbf{yes} & no & n/s & n/s & \\
+B9 & \verb!(?:(?i:_)|[^ab])! & \verb!A! & full match & yes & \textbf{no} & yes & yes & yes & \\
+B10 & \verb!(a|^){0}b! & \verb!ab! & search & yes & yes & \textbf{no} & yes & yes & \\
+B11 & \verb!(?:z|(?=x)y){0}a! & \verb!a! & search & yes & yes & \textbf{no} & n/s & yes & \\
 \bottomrule
+\multicolumn{10}{@{}l}{$^{*}$Issues and pull requests on GitHub: nodejs/node, PCRE2Project/pcre2 and mrabarnett/mrab-regex.}
 \end{tabular}
-\caption{Pilot and campaign.}
-\label{tab:pilot}
 \end{table}
 
-\section{Discussion}\label{sec:disc}
+In each case, the result in bold contradicts the documentation of the engine or its own result for an equivalent regex, and only this engine deviates from the reference matcher. In V8, the case-insensitive flag does not reach a character class in the second alternative of the group (B1). Four of the five PCRE2 bugs originate in analyses that the engine performs at compile time to speed up matching. It makes a repetition possessive without noticing that the next group may match the empty string (B2 and B5), and it determines how a match can start as if a group quantified by \verb!{0}! were present (B10 and B11), although its documentation states that such a group behaves as if it were absent~\cite{pcre2doc}. In B3, the interpreter finds a match that the JIT compiler of the same engine does not find.
 
-\textbf{The differential oracle does the work.} The differential oracle kills 98\% of the subtle observable mutants and, in the campaign, saw every failure the metamorphic oracle saw. The metamorphic oracle has lower recall (46\%), and the little it adds on mutants comes from the new inputs the variants create, not from the relation itself: when the differential oracle also runs on the variants, the metamorphic gain drops to zero. In the campaign, the metamorphic oracle only cost time, since at the same number of regexes (b) and (c) find the same. Its strength lies elsewhere: it does not depend on a second engine. That does not show here because we have five, and it would be its advantage on an engine with no reference implementation.
+The documentation of \texttt{re} states that \verb!x{m,n}+! and \verb!(?>x{m,n})! are equivalent~\cite{pythonre}, but only the second form matches the string of B6. The remaining cases belong to \texttt{regex}. A class that excludes every character matches any character (B4). The regex of B7 fails, although \verb!(a+)+b\1! and \verb!(a+){2}b\1! match the same string. A possessive quantifier gives back characters that its atomic equivalent retains (B8). Finally, a negated class becomes case-insensitive when a neighboring group has that flag (B9), a regression introduced in the tested release.
 
-\textbf{High recall, low precision.} The same oracle that catches almost every observable defect reports, in 98\% of the cases, dialect differences. This is why ddmin and triage are part of the method rather than an add-on: without them, the fuzzer's output would be a list of hundreds of thousands of signatures, almost all of them legitimate. Dialect causes concentrate in a few mechanisms (backreferences to groups that did not capture and empty iteration explain 82 of the 100 cases), which suggests that a list of accepted differences, applied before triage, would remove most of the noise.
+\answer{RQ2}{About 2\% of the unique matching divergences trace to a bug (CI: 1\% to 7\%), and five dialect differences explain all the others in the sample. Even so, the differential oracle led to eleven reported or suspected bugs in four engines, six of them with no report found.}
 
-\textbf{Counting signatures exaggerates.} The grammar has 68 times the baseline's signatures, but only about twice its causes, and only the grammar reached suspect causes. Code coverage shows the other side: the grammar saturates within a few thousand regexes and never visits the error paths of the \texttt{regex} parser that the baseline visits. A grammar that also generated invalid regexes on purpose could combine both.
+\subsection{RQ3: Differential versus Metamorphic Oracle}\label{sec:rq3}
 
-\textbf{Where the defects are.} The findings concentrate in rare, combined constructs: possessive quantifiers and atomic groups, \verb!{0}!, scoped flags and backreferences to repeated groups. Three of the cases relate to recent third-party reports (PCRE2 \#1100 and \#1105 and mrab-regex \#642), which indicates that these regions are being exercised by other fuzzers and still have defects.
+\textbf{Injected faults.} The differential oracle detects 98\% of the observable faults, and the metamorphic oracle detects 46\% (Table~\ref{tab:mutants}). Of the 549 non-trivial mutants, 364 were observable. In a sample of ten of the remaining ones, eight were equivalent to the original engine for the inputs considered, one was probably equivalent, and one required a construct absent from our grammar. The differential oracle missed six observable mutants, three of which the metamorphic oracle detected. However, the differential oracle also detects these three when it examines the metamorphic variants, so the gain comes from the additional inputs and not from the relations. The relations differ in strength: (iv) and (v) detected 95 mutants each, (iii) detected 92, (ii) 49 and (i) 37.
 
-\section{Threats to Validity and Limitations}\label{sec:threats}
+\begin{table}[!htb]
+\centering
+\footnotesize
+\tabcaption{Observable injected faults detected by each oracle.}
+\label{tab:mutants}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Engine & Observable & Differential & Metamorphic & Implicit & Any oracle \\
+\midrule
+\texttt{re} & 190 & 188 (99\%) & 70 (37\%) & 100 (53\%) & 190 (100\%) \\
+\texttt{regex} & 174 & 170 (98\%) & 98 (56\%) & 82 (47\%) & 174 (100\%) \\
+\midrule
+Total & 364 & 358 (98\%) & 168 (46\%) & 182 (50\%) & 364 (100\%) \\
+Detected only by this oracle & & 107 & 2 & 3 & \\
+\bottomrule
+\end{tabular}
+\end{table}
 
-\textbf{Internal validity.} The labels for the sample of 100 and for the causes were produced by an AI agent, case by case and with a recorded justification, and were not validated by people. The cause rules agree with the manual labels in 95 of 100 cases, but the cause counts depend on them, and the planned normalization did not work. The sample of 100 has a wide interval for the rare categories (suspect: 1\% to 7\%). In the mutant measurement, two fixes were made during the measurement and are recorded: the slow-input rule, after which 26 mutants were re-evaluated, and redirecting the debug output of \texttt{re}, which broke the worker protocol. Timeouts depend on machine load; re-running the original and the slow-input rule reduce, but do not remove, this effect.
+\textbf{Campaign failures.} Every failure of the metamorphic oracle traces to a bug. The oracle checked 2.03 million variants and reported 222 unique failures (distinct combinations of relation, engine and lexical features), whose origin we determined by re-execution. The 212 failures in V8 disappear in the release that fixes B1, and the ten in PCRE2 disappear when the optimization responsible for B2 (5~failures), B5 (3) or B11 (2) is disabled. No failure was exclusive to the metamorphic oracle: in every case, the differential oracle also reported a divergence for the same string, on the original regex or on its variant. Conversely, seven of the eleven bugs were exposed only by the differential oracle.
 
-\textbf{Construct validity.} The signature includes the regex's features and inflates counts; this is why we also report classes and causes. The mutants cover only the Python code of \texttt{re} and \texttt{regex}: the matching code of these engines, written in C, and the other three engines were not mutated, and the operators are classic and simple. The recall holds for this kind of fault and for a corpus of 2,000 regexes from our own grammar, on which 185 mutants are unobservable. The definition of a trivial mutant, through the regex \verb!a!, is narrow.
+\textbf{Cost.} The metamorphic oracle halves the throughput. In the same batch, Grammar processed between 1.9 and 2.1 times as many regexes as Grammar+MR. It also found more signatures (15,510.5 against 8,458, adjusted $p < 0.001$) and slightly more classes (23.5 against 22, $p = 0.014$). These differences follow from the number of regexes: when the Grammar runs are truncated at the number processed by Grammar+MR, the medians become 8,430 signatures and 21.5 classes, and neither difference is significant ($p = 0.79$ and $p = 0.73$; Wilcoxon: $p = 0.38$ and $p = 0.91$).
 
-\textbf{External validity.} The results hold for the versions in Table~\ref{tab:engines}, for ASCII strings of up to 16 characters, without global flags and without measuring performance (ReDoS). The campaign ran on a single machine; absolute throughput depends on it, but the comparison between configurations does not, because they always ran together.
+\answer{RQ3}{The differential oracle detects about twice as many injected faults as the metamorphic one (98\% against 46\%) and exposed every bug that the latter found. With five engines available, the metamorphic relations themselves add no detection and halve the throughput, but every failure that they report traces to a bug.}
 
-\textbf{Conclusion validity.} There are 10 runs per configuration. The large differences have \Atwelve{} of 0 or 1; the small one, (b) versus (c) in classes, depends on a few classes and disappears at the same number of regexes. ``Suspect'' is not a bug confirmed by the maintainers, and not finding a report in the trackers does not prove that none exists.
+\subsection{RQ4: Reduction of Divergent Cases}\label{sec:rq4}
 
-\section{Conclusion and Future Work}\label{sec:conc}
+All 100 sampled cases (71 compilation and 29 matching divergences) were reproduced and reduced. The median length fell from 29.5 to 11 characters for the regex and from 4 to 1.5 for the string. A reduction required a median of 78.5 executions (quartiles 55 and 110.25, maximum 225) and about 0.1~second.
 
-We studied grammar-based fuzzing, differential testing, metamorphic testing and ddmin on five regex engines. The grammar beats the baseline in valid regexes, covered features and distinct causes, but its advantage is much smaller than signature counts suggest, and the baseline exercises more error-handling code in \texttt{regex}. The differential oracle has high recall (98\% of the subtle observable mutants) and low precision (98\% dialect). At the same number of regexes, the metamorphic oracle added nothing to the differential oracle with five engines available. ddmin made triage feasible, and the combination rediscovered three already reported bugs and led to eight suspects with no report.
+Reduction does not eliminate duplicates. In the sample used to count causes, 93\% of the reduced matching cases remained textually distinct within their run, even after literals and group names were normalized, because \textit{ddmin} stops at different local minima for the same cause.
 
-As future work, we plan to: report the suspects to the maintainers, with X09 and X14 together and X11 as a follow-up to issue \#642; inject faults into the C code and into the other engines; generate invalid regexes on purpose to reach error paths; use Unicode strings and global flags; add more metamorphic relations, such as those of ReTest~\cite{retest}; and measure ReDoS~\cite{davis2018}, with RE2 as a linear-time control.
+\answer{RQ4}{Delta debugging shortens regexes by a median of 60\% in about 0.1~second. The reduced cases are small enough for triage, but they still need to be grouped by cause.}
+
+\section{Discussion}\label{sec:discussion}
+
+\textbf{Choice of oracle.} Table~\ref{tab:oracles} summarizes the trade-off that motivated this study. The differential oracle detects almost every observable fault, but a developer has to examine about 50 unique divergences to find one caused by a bug. A metamorphic failure can be investigated directly as a defect, but this oracle misses more than half of the faults and seven of the eleven bugs. When comparable engines exist, the differential oracle should therefore be the main one, and metamorphic variants may serve as additional inputs. The metamorphic oracle is preferable when an engine has no comparable implementation or when nobody is available to triage the divergences.
+
+\begin{table}[!htb]
+\centering
+\footnotesize
+\tabcaption{Comparison of the two oracles.}
+\label{tab:oracles}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Criterion & Differential & Metamorphic \\
+\midrule
+Requires other engines & yes & no \\
+Unique reports per Grammar+MR run (median) & 8,458 & 23.5 \\
+Reports that trace to a bug & 2 of 100 sampled & 222 of 222 (four bugs) \\
+Observable injected faults detected & 358 of 364 (98\%) & 168 of 364 (46\%) \\
+Bugs of Table~\ref{tab:bugs} exposed & 11 & 4 \\
+Cost & triage of dialect differences & halved throughput \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Dialect noise.} Backreferences to unset or open groups and empty iterations explain 82 of the 98 dialect cases, so a list of accepted differences would remove most of the noise before triage. The list must be specific, because the same constructs also occur in bugs: B7, for instance, involves a backreference to a repeated group. The reference matcher suggests an alternative: comparing each engine with a model of its own dialect, as JEST does with the ECMAScript specification~\cite{park2021}, removes this noise at the cost of writing and maintaining the rules of every engine. Since we wrote the matcher after the campaign, its ability to find new bugs remains to be evaluated.
+
+\textbf{Unit of counting.} Unique divergences are a poor basis for comparing fuzzers of regex engines. Classes, which also require no triage, give a ratio close to that of causes (2.4 and 2.2, against 68 for signatures) and are a better alternative. Coverage also requires care, since the generator that exposed no bug covered more branches in two of the three modules.
+
+\textbf{Location of the bugs.} Most of the eleven bugs involve uncommon constructs, such as possessive quantifiers, atomic groups, \verb!{0}! and local flags, often in combination with an optimization. Tests of regex engines should therefore exercise combinations of these constructs, and not only each one in isolation.
+
+\section{Threats to Validity}\label{sec:threats}
+
+\textbf{Internal validity.} The main threat is that an LLM produced the triage labels and the rules that assign causes, without validation by human annotators. LLMs reach human-level agreement in some annotation tasks of software engineering, but not in all of them~\cite{ahmed2025}. Three facts reduce this threat: each label cites the rule that justifies it, third parties confirmed both suspected bugs of the sample, and the reference matcher agrees with all the labels. The matcher does not eliminate the threat, because it was written with the same LLM and after the divergences were known. A defect that it reproduces as a dialect rule would go unnoticed, so the 2\% should be read as a lower estimate of the share of bugs.
+
+The rules were derived in part from the same 100 cases on which they reach 95\% agreement, which makes this value optimistic. The reference matcher covers 1,456 of the 1,498 reduced matching cases, and the rules agree with it in 1,413 of them (97\%). In the others, the rules labeled a bug as dialect (23 cases), dialect as a bug (19) or one bug as another (1). Correcting these labels adds one cause to the median of Grammar+MR and to the totals of Grammar (15) and Grammar+MR (18), but the factor of 2.2 between Grammar and Random does not change. The limit of three reductions per class also matters: with a limit of one, this factor would be 1.9. In addition, the generators differ in the strings they produce, so RQ1 compares complete generators and not only their regexes. In the mutation analysis, a rule for slow inputs was introduced after the first execution, and the 26 affected mutants were re-evaluated.
+
+\textbf{Construct validity.} Faults were injected only into Python code, whereas several bugs of Table~\ref{tab:bugs} lie in optimizations and matchers written in other languages. The detection rate of the differential oracle is an upper bound, because the behavior of the original engine was discounted, whereas in practice a new divergence must be found among those caused by dialect. The detection rate of the metamorphic oracle depends on our five relations and on the comparison of full matches only, and a larger set of relations, such as that of ReTest, could detect more faults. Suspected bugs reflect our interpretation of the documentation and have not been evaluated by the maintainers, and the fact that we found no report does not prove that none exists.
+
+\textbf{Conclusion validity.} The sample of 100 signatures gives a wide interval for rare labels (1\% to 7\% for suspected bugs), and only 0.6\% of the sampled population occurs in Random runs, so the precision estimate refers to grammar-based generation. The metamorphic failures are not independent, since 212 of the 222 stem from a single bug.
+
+\textbf{External validity.} The results refer to the tested versions, to ASCII strings of at most 16 characters and to regexes without global flags. PCRE2 was executed by its interpreter, so bugs of its JIT compiler are out of scope, as are performance problems such as catastrophic backtracking. Absolute throughput depends on the machine that we used, but the configurations always ran at the same time.
+
+\section{Conclusion}\label{sec:conclusion}
+
+This paper measured the trade-off between differential and metamorphic testing of regular expression engines. The differential oracle detects almost all observable injected faults, but only about 2\% of its unique matching divergences trace to a bug. The metamorphic oracle raises no alarm caused by dialect, but it detects less than half of the faults and, with five engines available, found no bug that the differential oracle had not found. The campaign exposed eleven reported or suspected bugs in four engines. It also showed that unique divergences overstate the advantage of a generator by more than an order of magnitude in comparison with distinct causes.
+
+As future work, we intend to report the remaining suspected bugs to the maintainers, to evaluate the reference matcher as an oracle and to inject faults into the matchers written in C. We also plan to extend the grammar with invalid regexes and with the constructs that only the random generator reached, and the metamorphic oracle with the remaining relations of ReTest.
+
+\section*{Use of Generative Artificial Intelligence}
+
+In compliance with the code of conduct of the Brazilian Computer Society (SBC), we declare that generative artificial intelligence was used in this work. Claude Code, with the model Claude Opus 5.5 (Anthropic), was used to write the code of the fuzzer, the reference matcher, the tests and the analysis scripts; to label the sampled divergences, derive the rules that assign causes, identify the suspected bugs and inspect a sample of mutants; to search for existing bug reports; and to draft and revise the text and the figures of this paper. The authors are responsible for its content.
 
 \bibliographystyle{sbc}
 \bibliography{refs}

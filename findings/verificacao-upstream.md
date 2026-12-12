@@ -55,3 +55,48 @@ Node v26.13.1 (V8 14.6.202.34). Casos e saídas: `findings/suspeitas.csv` e
   suspeitas sem relato encontrado: X01, X02, X03 (fase 1) e X09, X10, X11, X13, X14 (fase 2).
 - A decisão de reportar é do grupo. Se o grupo reportar, X09 e X14 podem ir juntas (mesma
   análise de início de casamento), e X11 cabe como comentário de regressão parcial na #642.
+
+## Rechecagem de 2026-12-11
+
+Só leitura, desta vez incluindo pull requests (a busca anterior olhava só issues). O artigo usa os
+números B1 a B11; a coluna `id` liga cada um aos arquivos deste repositório.
+
+| artigo | id | situação em 2026-12-11 |
+|---|---|---|
+| B1 | X04 | Corrigido também no Node: [nodejs/node#67207](https://github.com/nodejs/node/pull/67207) saiu no v26.14.0 (2026-11-30). No v26.14.0 o caso casa |
+| B2 | X12 | [#1100](https://github.com/PCRE2Project/pcre2/issues/1100) segue aberta; correção proposta em [#1123](https://github.com/PCRE2Project/pcre2/pull/1123) (2026-12-03, aberta) |
+| B3 | X05 | [#1105](https://github.com/PCRE2Project/pcre2/issues/1105) segue aberta; um comentário de 2026-12-01 mostra a mesma diferença entre interpretador e JIT para quantificador possessivo em lookbehind. Deixa de ser "provável" e passa a conhecido |
+| B4 | X03 | **Corrigido por terceiros depois da campanha**: [mrab-regex#660](https://github.com/mrabarnett/mrab-regex/pull/660), na versão 2026.12.6 (2026.12.2 ainda erra) |
+| B5 | X13 | **Descrito por terceiros depois da campanha**: a [#1123](https://github.com/PCRE2Project/pcre2/pull/1123) dá `x?(?>\|y)x` como causa comum com a #1100 |
+| B6 | X02 | Sem relato encontrado |
+| B7 | X01 | Sem relato encontrado; continua no `regex` 2026.12.10. `(a+)+b\1` e `(a+){2}b\1` casam e `(a+)*b\1` não (`exemplos_dialeto.md`) |
+| B8 | X10 | Sem relato encontrado; continua no 2026.12.10 |
+| B9 | X11 | Sem relato encontrado; continua no 2026.12.10. É **regressão**: certo nas versões 2026.11.23 a 2026.11.25 (depois da correção da #642) e errado a partir da 2026.11.30 (mudança da [#651](https://github.com/mrabarnett/mrab-regex/pull/651)) |
+| B10 | X09 | Sem relato encontrado; a 10.49 ainda é a última versão do PCRE2 |
+| B11 | X14 | Sem relato encontrado |
+
+Correção ao que está acima: as 10 falhas metamórficas do PCRE2 vêm de X12 (5), X13 (3) e X14 (2).
+Nenhuma é de X09 (`results/processed/paper_checks.json`, parte `metamorfico`).
+
+### Checagem com o casador de referência
+
+`scripts/reference_matcher.py` calcula o resultado que cada motor deveria dar segundo as regras do
+próprio dialeto; `scripts/paper_checks.py referencia` compara com as saídas gravadas
+(`results/processed/paper_checks.json`, parte `referencia`).
+
+- Amostra de 100: nos 98 casos de dialeto todos os motores seguem o modelo; nos 2 suspeitos só o
+  motor apontado se desvia. Nos 11 casos mínimos (B1 a B11) também.
+- 2.000 regexes do corpus da análise de mutação: 92.186 de 92.190 resultados iguais; os 4 desvios são
+  de uma regex só, com `(\1+a*){2}+` no `re`, que é o X02.
+- Reduções: as regras de `classify_causes.py` concordam com o casador em 1.413 de 1.456. As 43
+  divergências estão listadas em `rotulos_corrigidos`: 23 bugs rotulados como dialeto (a regra de
+  `{,n}` vem antes), 19 casos de direção de avaliação do lookbehind rotulados como bug (15 deles X05)
+  e 1 X10 rotulado como X13. Os arquivos de rótulos não foram alterados.
+- As regras de iteração vazia do `re` e do `regex` e a direção do lookbehind vieram do comportamento
+  observado, não da documentação.
+
+Sobre o JIT do PCRE2 (fora do escopo do artigo): ele trata o ponto da asserção como fim do texto para
+`$`, `\b` e `\B` em lookbehind de tamanho variável; `(?<=b?$)a` casa em `ba` só com JIT. Já é conhecido:
+[#358](https://github.com/PCRE2Project/pcre2/issues/358) e
+[#1004](https://github.com/PCRE2Project/pcre2/pull/1004). A #1004 faz o JIT ler até o fim real do
+texto, o que pode levá-lo ao comportamento do interpretador no B3; vale acompanhar.
